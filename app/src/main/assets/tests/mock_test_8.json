@@ -1,0 +1,1155 @@
+{
+  "id": "mock_test_8",
+  "title": "Mock Test 8",
+  "sourceLabel": "Mock Test Paper 4",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "When a body does not rotate or rotates with a constant angular velocity (ω), it is said to be in:",
+      "options": [
+        "Rotational Equilibrium",
+        "Stable Equilibrium",
+        "Translation Equilibrium",
+        "Neutral Equilibrium"
+      ],
+      "correctAnswer": "A",
+      "solution": "When net torque τ = 0, angular acceleration is zero, so the body either does not rotate or rotates with constant angular velocity — this is rotational equilibrium.",
+      "questionImageAsset": "diagrams/m8_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Photoelectrons are observed to just emit out of a material surface when light of 620 nm falls on it with intensity 100 W m⁻². If light of wavelength 400 nm is incident on the same material with intensity 1 W m⁻², what would be the minimum reverse potential needed to stop the outflow of electrons?",
+      "options": [
+        "1 V",
+        "2 V",
+        "1.2 V",
+        "1.9 V"
+      ],
+      "correctAnswer": "C",
+      "solution": "φ = 1240/620 = 2.0 eV. E = 1240/400 = 3.1 eV. Stopping potential V_s = 3.1 − 2.0 = 1.1 V ≈ 1.2 V (closest option).",
+      "questionImageAsset": "diagrams/m8_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Displacement current is:",
+      "options": [
+        "Due to flow of free electrons.",
+        "Due to flow of positive ions.",
+        "Due to flow of both positive and negative ions.",
+        "Due to time-varying electric field."
+      ],
+      "correctAnswer": "D",
+      "solution": "Maxwell's displacement current I_d = ε₀ dΦ_E/dt arises purely from a time-varying electric field.",
+      "questionImageAsset": "diagrams/m8_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Find the binding energy of a hydrogen atom in the state n = 2:",
+      "options": [
+        "2.1 eV",
+        "3.4 eV",
+        "4.2 eV",
+        "2.8 eV"
+      ],
+      "correctAnswer": "B",
+      "solution": "Binding energy BE = |−13.6/n²| = 13.6/4 = 3.4 eV.",
+      "questionImageAsset": "diagrams/m8_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A square carries charges +q, +q on its top two corners and −q, −q on its bottom two corners. P and Q are midpoints of the top and bottom sides, A and C are midpoints of the left and right sides, and B is the centre of the square. Then the electric potential will be zero at points:",
+      "options": [
+        "A, B, C, P and Q",
+        "A, B and C",
+        "A, P, C and Q",
+        "P, B and Q"
+      ],
+      "correctAnswer": "B",
+      "solution": "Points A, B, and C lie on the horizontal perpendicular bisector between the +q and −q pairs, so V = 0 at A, B, and C.",
+      "questionImageAsset": "diagrams/m8_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The r.m.s. value of alternating current is 10 A, having frequency of 50 Hz. The time taken by the current to increase from zero to maximum and the maximum value of current will be:",
+      "options": [
+        "2 × 10⁻² s and 14.14 A",
+        "1 × 10⁻² s and 7.07 A",
+        "5 × 10⁻³ s and 7.07 A",
+        "5 × 10⁻³ s and 14.14 A"
+      ],
+      "correctAnswer": "D",
+      "solution": "t = T/4 = 1/(4×50) = 5 × 10⁻³ s. I₀ = I_rms √2 = 10√2 = 14.14 A.",
+      "questionImageAsset": "diagrams/m8_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a Young's double slit experiment, the fringe width is found to be 0.4 mm. If the whole apparatus is immersed in water of refractive index 4/3 without disturbing the geometrical arrangement, the new fringe width will be:",
+      "options": [
+        "0.30 mm",
+        "0.40 mm",
+        "0.53 mm",
+        "450 microns"
+      ],
+      "correctAnswer": "A",
+      "solution": "β' = β/μ = 0.4 / (4/3) = 0.30 mm.",
+      "questionImageAsset": "diagrams/m8_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A convex lens made of material of refractive index 1.5 and having a focal length of 10 cm is immersed in a liquid of refractive index 3.0. The lens will behave as:",
+      "options": [
+        "converging lens of focal length 10 cm",
+        "diverging lens of focal length 10 cm",
+        "converging lens of focal length 10/3 cm",
+        "diverging lens of focal length 30 cm"
+      ],
+      "correctAnswer": "B",
+      "solution": "f_L / f_a = (μ_g − 1) / (μ_g/μ_L − 1) = (1.5 − 1)/(0.5 − 1) = −1 ⇒ f_L = −10 cm (diverging lens).",
+      "questionImageAsset": "diagrams/m8_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Dispersive power of crown glass, given that μ_v = 1.5230 and μ_r = 1.5145, is:",
+      "options": [
+        "2°",
+        "3°",
+        "0.0163",
+        "2.5°"
+      ],
+      "correctAnswer": "C",
+      "solution": "μ_y = (μ_v + μ_r)/2 = 1.51875. ω = (μ_v − μ_r)/(μ_y − 1) = 0.0085/0.51875 ≈ 0.0163.",
+      "questionImageAsset": "diagrams/m8_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "An air bubble in a glass slab (μ = 1.5), when viewed from one side, appears to be at 6 cm and from the opposite side 4 cm. The thickness of the glass slab is:",
+      "options": [
+        "10 cm",
+        "6.67 cm",
+        "15 cm",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solution": "t = μ(d₁ + d₂) = 1.5 × (6 + 4) = 15 cm.",
+      "questionImageAsset": "diagrams/m8_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A copper block of mass 2.5 kg is heated in a furnace to a temperature of 500°C and then placed on a large ice block. The maximum amount of ice that can melt is (specific heat of copper = 0.39 J g⁻¹ °C⁻¹, latent heat of fusion of water = 335 J g⁻¹):",
+      "options": [
+        "1.2 kg",
+        "1.455 kg",
+        "1 kg",
+        "2.5 kg"
+      ],
+      "correctAnswer": "B",
+      "solution": "m_ice = m_c s_c ΔT / L_f = (2500 × 0.39 × 500) / 335 = 1455 g = 1.455 kg.",
+      "questionImageAsset": "diagrams/m8_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The number of molecules in 1 cm³ of an ideal gas at 0°C and at a pressure of 10⁻⁵ mm of mercury is:",
+      "options": [
+        "2.7 × 10¹¹",
+        "3.5 × 10¹¹",
+        "6.0 × 10²³",
+        "6 × 10¹²"
+      ],
+      "correctAnswer": "B",
+      "solution": "N = PVN_A / (RT) = [(10⁻⁵/760) × 10⁵ × 10⁻⁶ × 6 × 10²³] / (8.3 × 273) ≈ 3.5 × 10¹¹.",
+      "questionImageAsset": "diagrams/m8_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a P–V cyclic process ACBA forming a right triangle with vertices A(V₀, 3P₀), C(V₀, P₀), and B(3V₀, P₀) traversed anticlockwise (A → C → B → A), the work done is:",
+      "options": [
+        "4P₀V₀",
+        "6P₀V₀",
+        "−2P₀V₀",
+        "−4P₀V₀"
+      ],
+      "correctAnswer": "C",
+      "solution": "Since the cycle is anticlockwise, work done is negative: W = −(1/2)(3P₀ − P₀)(3V₀ − V₀) = −2P₀V₀.",
+      "questionImageAsset": "diagrams/m8_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A slab consists of two parallel layers of copper and brass of the same thickness and having thermal conductivities in the ratio 1 : 4. If the free face of brass is at 100°C and that of copper at 0°C, the temperature of the interface is:",
+      "options": [
+        "80°C",
+        "20°C",
+        "60°C",
+        "40°C"
+      ],
+      "correctAnswer": "A",
+      "solution": "k_Cu(T − 0) = k_Br(100 − T) ⇒ 1·T = 4(100 − T) ⇒ 5T = 400 ⇒ T = 80°C.",
+      "questionImageAsset": "diagrams/m8_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If the length of a cylinder on heating increases by 2%, the area of its base will increase by:",
+      "options": [
+        "0.5%",
+        "2%",
+        "1%",
+        "4%"
+      ],
+      "correctAnswer": "D",
+      "solution": "β = 2α ⇒ ΔA/A × 100 = 2(Δl/l × 100) = 2 × 2% = 4%.",
+      "questionImageAsset": "diagrams/m8_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A long string, having a cross-sectional area 0.80 mm² and density 12.5 g/cm³, is subjected to a tension of 64 N along the x-axis. One end is attached to a vibrator moving transversely. Find the speed of the wave travelling on the string:",
+      "options": [
+        "40 m/s",
+        "80 m/s",
+        "20 m/s",
+        "100 m/s"
+      ],
+      "correctAnswer": "B",
+      "solution": "μ = ρA = (12.5 × 10³)(0.80 × 10⁻⁶) = 0.01 kg/m. v = √(T/μ) = √(64/0.01) = 80 m/s.",
+      "questionImageAsset": "diagrams/m8_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If at the same temperature and pressure, the densities of two diatomic gases are respectively d₁ and d₂, then the ratio of velocities of sound in these gases (v₁/v₂) will be:",
+      "options": [
+        "√(d₂/d₁)",
+        "√(d₁/d₂)",
+        "d₁d₂",
+        "√(d₁d₂)"
+      ],
+      "correctAnswer": "A",
+      "solution": "v = √(γP/d) ⇒ v ∝ 1/√d, so v₁/v₂ = √(d₂/d₁).",
+      "questionImageAsset": "diagrams/m8_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The SI unit of displacement current is:",
+      "options": [
+        "Henry",
+        "Coulomb",
+        "Ampere",
+        "Faraday"
+      ],
+      "correctAnswer": "C",
+      "solution": "Displacement current has the same SI unit as conduction current: Ampere (A).",
+      "questionImageAsset": "diagrams/m8_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A wooden object floats in water kept in a beaker near one side wall. Let P₁, P₂, P₃ be the pressures at three points A, B and C on the flat horizontal bottom of the beaker. Then:",
+      "options": [
+        "P₁ = P₂ = P₃",
+        "P₁ < P₂ < P₃",
+        "P₁ > P₂ > P₃",
+        "P₂ = P₃ ≠ P₁"
+      ],
+      "correctAnswer": "A",
+      "solution": "All three points are at the same depth h in the static fluid, so by Pascal's law P₁ = P₂ = P₃.",
+      "questionImageAsset": "diagrams/m8_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The work done in bringing a 20 coulomb charge from point A to point B over a distance of 0.2 m is 2 joule. The potential difference between the two points will be (in volt):",
+      "options": [
+        "8",
+        "0.2",
+        "0.1",
+        "0.4"
+      ],
+      "correctAnswer": "C",
+      "solution": "ΔV = W/q = 2/20 = 0.1 V.",
+      "questionImageAsset": "diagrams/m8_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A capacitor of capacity 2 μF is charged to a potential difference of 12 V. It is then connected across an inductor of inductance 0.6 mH. The current in the circuit at the time when the potential difference across the capacitor is 6.0 V is ______ × 10⁻¹ A.",
+      "options": [],
+      "correctAnswer": "6",
+      "solution": "(1/2)CV₀² = (1/2)LI² + (1/2)CV² ⇒ 2×10⁻⁶(144 − 36) = 6×10⁻⁴ I² ⇒ I² = 0.36 ⇒ I = 0.6 A = 6 × 10⁻¹ A.",
+      "questionImageAsset": "diagrams/m8_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A 30 V storage battery is charged from 120 V direct current supply mains with a resistor connected in series with the battery to limit the charging current to 15 A. If all the heat produced in the resistor could be used to heat 1 kg of water from 15°C to 100°C, the time taken is ______ minutes. [Neglect internal resistance of battery]",
+      "options": [],
+      "correctAnswer": "4.4",
+      "solution": "V_R = 120 − 30 = 90 V, P = 90 × 15 = 1350 W. Heat needed = 1000 × 4.2 × 85 = 357000 J. t = 357000/1350 = 264.4 s = 4.4 min.",
+      "questionImageAsset": "diagrams/m8_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "Two conducting rails are connected to a source of emf and form an incline of angle θ = 37°. A bar of mass 50 g slides without friction down the incline through a vertical magnetic field B. If the length of the bar is 50 cm and a current of 2.5 A is provided by the battery, the value of B for which the bar slides at constant velocity is ______ × 10⁻¹ Tesla. [g = 10 m/s²]",
+      "options": [],
+      "correctAnswer": "3",
+      "solution": "BIL cos θ = mg sin θ ⇒ B = (mg/IL) tan θ = (0.05×10)/(2.5×0.5) × (3/4) = 0.3 T = 3 × 10⁻¹ T.",
+      "questionImageAsset": "diagrams/m8_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A conductor ABCD is bent symmetrically as A–B–O–C–D (with AB = CD = 1 m along velocity and BO = OC = 1 m meeting at 90° at O) and moves along its bisector with velocity 1 m/s through a perpendicular uniform magnetic field of 1 Wb/m². The induced emf between A and D in approx. is ______ V.",
+      "options": [],
+      "correctAnswer": "1.414",
+      "solution": "Effective length perpendicular to velocity: l_eff = l sin 45° + l sin 45° = √2 m. Induced emf = Bvl_eff = 1 × 1 × √2 ≈ 1.414 V.",
+      "questionImageAsset": "diagrams/m8_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A capacitor connected to a constant-voltage battery has charge 50 μC. When the gap between the plates is filled with glass wool, the total charge becomes 120 μC (per solution diagram). The dielectric constant of glass wool is ______.",
+      "options": [],
+      "correctAnswer": "2.4",
+      "solution": "At constant V, Q_air = CV = 50 μC and Q_medium = KCV = 120 μC ⇒ K = 120/50 = 2.4.",
+      "questionImageAsset": "diagrams/m8_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "A hydrated salt of Na₂SO₃ loses 22.22% of its mass on strong heating. The hydrated salt is:",
+      "options": [
+        "Na₂SO₃·4H₂O",
+        "Na₂SO₃·6H₂O",
+        "Na₂SO₃·H₂O",
+        "Na₂SO₃·2H₂O"
+      ],
+      "correctAnswer": "D",
+      "solution": "Mass of H₂O per 126 g Na₂SO₃ = (22.22/77.78) × 126 = 36 g ⇒ n = 36/18 = 2. Formula: Na₂SO₃·2H₂O.",
+      "questionImageAsset": "diagrams/m8_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which one of the following is the correct set of hybridisation and shape with respect to the molecule?",
+      "options": [
+        "BeCl₂: sp², linear",
+        "BeCl₂: sp², triangular planar",
+        "BCl₃: sp², triangular planar",
+        "BCl₃: sp³, tetrahedral"
+      ],
+      "correctAnswer": "C",
+      "solution": "BCl₃ has 3 bond pairs and 0 lone pairs around boron, giving sp² hybridisation and triangular planar shape.",
+      "questionImageAsset": "diagrams/m8_q32.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The number of secondary carbon atoms present in cyclohexane, 1,3-dimethylcyclohexane, and methylcyclohexane respectively are:",
+      "options": [
+        "6, 4, 5",
+        "4, 5, 6",
+        "5, 4, 6",
+        "6, 2, 1"
+      ],
+      "correctAnswer": "A",
+      "solution": "Cyclohexane has 6 secondary (2°) carbons, 1,3-dimethylcyclohexane has 4 (2°), and methylcyclohexane has 5 (2°).",
+      "questionImageAsset": "diagrams/m8_q33.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which type of isomerism can be shown by benzaldoxime?",
+      "options": [
+        "Optical isomerism",
+        "Functional group isomerism",
+        "Geometrical isomerism",
+        "Configuration isomerism"
+      ],
+      "correctAnswer": "C",
+      "solution": "Benzaldoxime (Ph–CH=N–OH) exhibits syn and anti geometrical isomerism about the C=N double bond.",
+      "questionImageAsset": "diagrams/m8_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 30,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following is an example of a conjugated diketone?",
+      "options": [
+        "CH₃–CO–CH₂–CH₂–CH₂–CO–CH₃",
+        "CH₃–CO–CH₂–(cyclohexyl=O)",
+        "p-Benzoquinone (O=C₆H₄=O)",
+        "C₆H₅–CO–CH₂–CH₂–CO–CH₃"
+      ],
+      "correctAnswer": "C",
+      "solution": "p-Benzoquinone has two C=O groups in full conjugation with the ring double bonds.",
+      "questionImageAsset": "diagrams/m8_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Match List I with List II and choose the correct answer:",
+      "options": [
+        "A–II, B–III, C–I, D–IV",
+        "A–II, B–III, C–IV, D–I",
+        "A–III, B–II, C–IV, D–I",
+        "A–III, B–II, C–I, D–IV"
+      ],
+      "correctAnswer": "B",
+      "solution": "Zymase is from yeast (II), diastase from malt (III), urease from soyabean (IV), and pepsin from stomach (I).",
+      "tableHeaders": [
+        "List I (Enzyme)",
+        "List II (Source)"
+      ],
+      "tableRows": [
+        [
+          "A. Zymase",
+          "I. Stomach"
+        ],
+        [
+          "B. Diastase",
+          "II. Yeast"
+        ],
+        [
+          "C. Urease",
+          "III. Malt"
+        ],
+        [
+          "D. Pepsin",
+          "IV. Soyabean"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m8_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The conversion of propan-1-ol to n-butylamine involves the sequential addition of reagents. The correct sequential order is:",
+      "options": [
+        "(i) SOCl₂  (ii) KCN  (iii) H₂/Ni, Na(Hg)/C₂H₅OH",
+        "(i) HCl  (ii) H₂/Ni, Na(Hg)/C₂H₅OH",
+        "(i) SOCl₂  (ii) KCN  (iii) CH₃NH₂",
+        "(i) HCl  (ii) CH₃NH₂"
+      ],
+      "correctAnswer": "A",
+      "solution": "Propan-1-ol —(SOCl₂)→ 1-chloropropane —(KCN)→ butanenitrile —(H₂/Ni)→ n-butylamine.",
+      "questionImageAsset": "diagrams/m8_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 33,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "At 90°C pure water has [H₃O⁺] = 10⁻⁶ M. What is the value of K_w at this temperature?",
+      "options": [
+        "10⁻⁶",
+        "10⁻¹²",
+        "10⁻¹³",
+        "10⁻¹⁴"
+      ],
+      "correctAnswer": "B",
+      "solution": "For pure water [H₃O⁺] = [OH⁻] = 10⁻⁶ M ⇒ K_w = [H₃O⁺][OH⁻] = 10⁻¹².",
+      "questionImageAsset": "diagrams/m8_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 34,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "An equilibrium system for the reaction between hydrogen and iodine to give hydrogen iodide at 765 K in a 5 L vessel contains 0.4 mol H₂, 0.4 mol I₂ and 2.4 mol HI. The equilibrium constant K_c for H₂ + I₂ ⇌ 2HI is:",
+      "options": [
+        "36.0",
+        "15.0",
+        "0.067",
+        "0.028"
+      ],
+      "correctAnswer": "A",
+      "solution": "K_c = (2.4/5)² / [(0.4/5)(0.4/5)] = 2.4² / 0.4² = 6² = 36.0.",
+      "questionImageAsset": "diagrams/m8_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In which of the following species is the oxidation number of the underlined central element (C in [N=C=S]⁻) equal to +4?",
+      "options": [
+        "[N=C=S]⁻",
+        "[H–O–H]⁺·H",
+        "NO₂⁺",
+        "C₂H₂"
+      ],
+      "correctAnswer": "A",
+      "solution": "Since N and S are more electronegative than C, in [N=C=S]⁻ both N and S take −2, giving C an oxidation state of +4.",
+      "questionImageAsset": "diagrams/m8_q40.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The order of stability of the following resonating structures of acrolein is:\n(I) CH₂=CH–CH=O   (II) CH₂⁻–CH=CH–O⁺   (III) CH₂⁺–CH=CH–O⁻",
+      "options": [
+        "II > I > III",
+        "I > III > II",
+        "I > II > III",
+        "III > II > I"
+      ],
+      "correctAnswer": "B",
+      "solution": "Neutral structure (I) is most stable; (III) places negative charge on electronegative O and is more stable than (II) which has positive charge on O.",
+      "questionImageAsset": "diagrams/m8_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "CH≡CH —(NH₄Cl, Cu₂Cl₂)→ Product. The product is:",
+      "options": [
+        "Cu–C≡C–Cu",
+        "CH₂=CH–C≡CH",
+        "CH=C–Cu",
+        "Cu–C≡C–NH₄"
+      ],
+      "correctAnswer": "B",
+      "solution": "Dimerisation of acetylene in the presence of Cu₂Cl₂/NH₄Cl yields vinylacetylene (CH₂=CH–C≡CH).",
+      "questionImageAsset": "diagrams/m8_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Benzene + CH₃CH₂CH₂CH₂Cl —(AlCl₃)→ X (major product). Hydrocarbon X is:",
+      "options": [
+        "Isobutylbenzene",
+        "tert-Butylbenzene",
+        "n-Butylbenzene",
+        "sec-Butylbenzene"
+      ],
+      "correctAnswer": "D",
+      "solution": "The primary 1-butyl carbocation undergoes a 1,2-hydride shift to the more stable 2° sec-butyl carbocation, forming sec-butylbenzene.",
+      "questionImageAsset": "diagrams/m8_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "For CH₃Br + OH⁻ → CH₃OH + Br⁻, the rate of reaction is given by the expression:",
+      "options": [
+        "rate = k[CH₃Br]",
+        "rate = k[OH⁻]",
+        "rate = k[CH₃Br][OH⁻]",
+        "rate = k[CH₃Br]⁰[OH⁻]⁰"
+      ],
+      "correctAnswer": "C",
+      "solution": "A methyl halide undergoes an S_N2 reaction, which is second order overall: rate = k[CH₃Br][OH⁻].",
+      "questionImageAsset": "diagrams/m8_q44.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "For converting Ph–CH=CH₂ to:\n• A: Ph–CH₂–CH₂OH (anti-Markovnikov)\n• B: Ph–CH(OH)–CH₃ (via acid hydration)\n• C: Ph–CH(OH)–CH₃ (via oxymercuration-demercuration)\nWhat are the reagents A, B and C?",
+      "options": [
+        "A = H₂O/H⁺; B = BH₃/H₂O₂, NaOH; C = Hg(OAc)₂/H₂O, NaBH₄",
+        "A = BH₃/H₂O₂, NaOH; B = H₂O/H⁺; C = Hg(OAc)₂/H₂O, NaBH₄",
+        "A = B = C = BH₃/H₂O₂",
+        "A = B = BH₃/H₂O₂; C = H₂O/H⁺"
+      ],
+      "correctAnswer": "B",
+      "solution": "Hydroboration-oxidation (A) gives the anti-Markovnikov alcohol, while acid hydration (B) and oxymercuration-demercuration (C) give the Markovnikov alcohol.",
+      "questionImageAsset": "diagrams/m8_q45.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 41,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "An aldehyde (propanal) isomeric with allyl alcohol gives a phenyl hydrazone. Pick out a ketone that also gives a phenyl hydrazone containing the same percentage of nitrogen:",
+      "options": [
+        "Methyl ethyl ketone",
+        "Dimethyl ketone",
+        "2-Butanone",
+        "2-Methyl propanone"
+      ],
+      "correctAnswer": "B",
+      "solution": "Propanal (C₃H₆O) is isomeric with dimethyl ketone / acetone (CH₃COCH₃, C₃H₆O), so both phenyl hydrazones have the same molecular formula and %N.",
+      "questionImageAsset": "diagrams/m8_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The end product Y in the sequence RX —(CN⁻)→ X —(NaOH, Δ)→ Y is:",
+      "options": [
+        "An alkene",
+        "A carboxylic acid",
+        "Sodium salt of carboxylic acid",
+        "A ketone"
+      ],
+      "correctAnswer": "C",
+      "solution": "Alkaline hydrolysis of nitrile RCN with NaOH yields the sodium salt of the carboxylic acid (RCOONa).",
+      "questionImageAsset": "diagrams/m8_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Methyl amine on reaction with chloroform in the presence of NaOH gives:",
+      "options": [
+        "Methyl isocyanide",
+        "Methyl chloride",
+        "N-Methylchloramine",
+        "Chloramine"
+      ],
+      "correctAnswer": "A",
+      "solution": "By the carbylamine reaction, a 1° amine + CHCl₃ + NaOH yields an isocyanide (CH₃NC).",
+      "questionImageAsset": "diagrams/m8_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The major product for the reaction CH₂=CH–COOH —(LiAlH₄)→ is:",
+      "options": [
+        "CH₂=CH–CH₂OH",
+        "CH₃CH₂CHOH",
+        "CH₃CHCHO",
+        "CH₃CH₂COOH"
+      ],
+      "correctAnswer": "A",
+      "solution": "LiAlH₄ reduces the –COOH group to –CH₂OH without reducing the isolated C=C double bond.",
+      "questionImageAsset": "diagrams/m8_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 45,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Two solutions A and B are prepared by dissolving 1 g of non-volatile solutes X and Y, respectively, in 1 kg of water. The ratio of depression in freezing points for A and B is found to be 1 : 4. The ratio of molar masses of X and Y is:",
+      "options": [
+        "1 : 4",
+        "1 : 0.25",
+        "1 : 0.20",
+        "1 : 5"
+      ],
+      "correctAnswer": "B",
+      "solution": "Since ΔT_f = K_f · (w / M) · (1/W_solvent) and w and W_solvent are equal for both solutions, ΔT_f ∝ 1/M. Therefore M_X / M_Y = ΔT_f(B) / ΔT_f(A) = 4 / 1 = 1 : 0.25.",
+      "questionImageAsset": "diagrams/m8_q50.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 46,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The specific rate constant of the decomposition of N₂O₅ is 0.008 min⁻¹. The volume of O₂ collected after 20 minutes is 16 mL. The volume that would be collected at the end of reaction is ______ mL. (NO₂ formed is dissolved in CCl₄)",
+      "options": [],
+      "correctAnswer": "108.21",
+      "solution": "For a first-order reaction, k = (1/t) ln[V∞/(V∞ − Vₜ)]. With k = 0.008 min⁻¹, t = 20 min, and Vₜ = 16 mL: ln[V∞/(V∞ − 16)] = 0.16 ⇒ V∞/(V∞ − 16) = e⁰·¹⁶ ≈ 1.17351 ⇒ V∞ ≈ 108.21 mL.",
+      "questionImageAsset": "diagrams/m8_q51.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "A sample of U²³⁸ (half life = 4.5 × 10⁹ years) ore is found to contain 23.8 g of U²³⁸ and 20.6 g of Pb²⁰⁶. The age of the ore is ______ × 10⁹ years.",
+      "options": [],
+      "correctAnswer": "4.5",
+      "solution": "Moles of U remaining = 23.8/238 = 0.1. Moles of Pb formed = 20.6/206 = 0.1. Thus N₀/N = 0.2/0.1 = 2 ⇒ t = t₁/₂ = 4.5 × 10⁹ years.",
+      "questionImageAsset": "diagrams/m8_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The equilibrium constant at 25°C for the cell Zn | Zn²⁺(1 M) || Ag⁺(1 M) | Ag is ______ × 10⁵². (Given E°_Zn/Zn²⁺ = 0.76 V and E°_Ag/Ag⁺ = −0.80 V)",
+      "options": [],
+      "correctAnswer": "6.17",
+      "solution": "E°_cell = 0.76 + 0.80 = 1.56 V. log K = nE°/0.0591 = (2×1.56)/0.0591 = 52.79 ⇒ K = 6.17 × 10⁵².",
+      "questionImageAsset": "diagrams/m8_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "A solution of Fe₂(SO₄)₃ is electrolysed for 'x' min with a current of 1.5 A to deposit 0.3482 g of Fe. The value of x is ______ (nearest integer). (1 F = 96500 C mol⁻¹, atomic mass of Fe = 56 g mol⁻¹)",
+      "options": [],
+      "correctAnswer": "20",
+      "solution": "For Fe³⁺ + 3e⁻ → Fe: Q = (0.3482/56) × 3 × 96500 = 1800 C. t = 1800/1.5 = 1200 s = 20 min.",
+      "questionImageAsset": "diagrams/m8_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "1000 g of 1 m sucrose solution in water is cooled to −3.534°C. What weight of ice would be separated out at this temperature? (K_f = 1.86 K mol⁻¹ kg)",
+      "options": [],
+      "correctAnswer": "353",
+      "solution": "Initial water = 745.16 g, sucrose = 254.84 g. At −3.534°C, liquid water remaining W₁ = (1.86×1000×254.84)/(342×3.534) = 392.18 g. Ice separated = 745.16 − 392.18 ≈ 353 g.",
+      "questionImageAsset": "diagrams/m8_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 51,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If z₁, z₂, z₃ are complex numbers such that |z₁| = |z₂| = |z₃| = |1/z₁ + 1/z₂ + 1/z₃| = 1, then |z₁ + z₂ + z₃| is:",
+      "options": [
+        "equal to 1",
+        "less than 1",
+        "greater than 3",
+        "equal to 3"
+      ],
+      "correctAnswer": "A",
+      "solution": "Since |z_k| = 1, 1/z_k = z̄_k. Therefore |z̄₁ + z̄₂ + z̄₃| = |z₁ + z₂ + z₃| = 1.",
+      "questionImageAsset": "diagrams/m8_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 52,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "∫ (log x)² dx equals:",
+      "options": [
+        "(x log x)² − 2x log x + 2x + c",
+        "x(log x)² − 2x log x + 2x + c",
+        "x(log x)² + 2x log x + 2x + c",
+        "x(log x)² + 2x log x − 2x + c"
+      ],
+      "correctAnswer": "B",
+      "solution": "Integrating by parts twice yields x(log x)² − 2x log x + 2x + c.",
+      "questionImageAsset": "diagrams/m8_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The probability that in a randomly selected 3-digit number at least two digits are odd is:",
+      "options": [
+        "19/36",
+        "15/36",
+        "13/36",
+        "23/36"
+      ],
+      "correctAnswer": "A",
+      "solution": "Total 3-digit numbers = 900. All 3 odd = 125; exactly 2 odd = 300 + 50 = 350. P = 475/900 = 19/36.",
+      "questionImageAsset": "diagrams/m8_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The value of a for which the area between the curves y² = 4ax and x² = 4ay is 1 square unit is:",
+      "options": [
+        "√3",
+        "4",
+        "4√3",
+        "√3/4"
+      ],
+      "correctAnswer": "D",
+      "solution": "Area = 16a²/3 = 1 ⇒ a² = 3/16 ⇒ a = √3/4.",
+      "questionImageAsset": "diagrams/m8_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If y = y(x) is the solution of the differential equation 2x² dy/dx − 2xy + 3y² = 0 such that y(e) = e/3, then y(1) is equal to:",
+      "options": [
+        "1/3",
+        "2/3",
+        "3/2",
+        "3"
+      ],
+      "correctAnswer": "B",
+      "solution": "Homogeneous substitution y = vx gives log x − c = 2x/(3y). At (e, e/3), c = −1, so y = 2x/[3(log x + 1)] ⇒ y(1) = 2/3.",
+      "questionImageAsset": "diagrams/m8_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the function y = (ax + b)/[(x − 4)(x − 1)] has an extremum at P(2, −1), then the values of a and b are:",
+      "options": [
+        "a = 0, b = 1",
+        "a = 0, b = −1",
+        "a = 1, b = 0",
+        "a = −1, b = 0"
+      ],
+      "correctAnswer": "C",
+      "solution": "P(2, −1) on the curve gives 2a + b = 2. Setting y'(2) = 0 gives b = 0 ⇒ a = 1.",
+      "questionImageAsset": "diagrams/m8_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If f(x) = x³ + 4x² + λx + 1 (λ ∈ R) is a monotonically decreasing function of x in the largest possible interval (−2, −2/3), then:",
+      "options": [
+        "λ = 4",
+        "λ = 2",
+        "λ = −1",
+        "λ has no real value"
+      ],
+      "correctAnswer": "A",
+      "solution": "f'(x) = 3x² + 8x + λ < 0 on (−2, −2/3). Roots product = λ/3 = (−2)(−2/3) = 4/3 ⇒ λ = 4.",
+      "questionImageAsset": "diagrams/m8_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "d/dx (x^(log x)) equals:",
+      "options": [
+        "x^(log x) · (2 log x / x)",
+        "x^(log x) · (2 log x)",
+        "x^(log x) · (log x / x)",
+        "x^(log x) · (log x)"
+      ],
+      "correctAnswer": "A",
+      "solution": "log y = (log x)² ⇒ y'/y = 2(log x)/x ⇒ y' = x^(log x) · (2 log x / x).",
+      "questionImageAsset": "diagrams/m8_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Number of values of x ∈ (2, 4) where f(x) is discontinuous, given f(x) = [tan x · log(x − 2)] / (x² − 4x + 3) for x ∈ (2, 4) − {3, π} and f(x) = (1/6)tan x for x = 3, π, is:",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "Infinitely many"
+      ],
+      "correctAnswer": "B",
+      "solution": "At x = π, lim = 0 = f(π) (continuous). At x = 3, lim = (1/2)tan 3 ≠ (1/6)tan 3 (discontinuous). Only 1 point.",
+      "questionImageAsset": "diagrams/m8_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "lim_{x→∞} [(x + 7)/(x + 2)]^(x + 4) equals:",
+      "options": [
+        "e²",
+        "e³",
+        "e⁴",
+        "e⁵"
+      ],
+      "correctAnswer": "D",
+      "solution": "Limit = exp[lim_{x→∞} 5(x + 4)/(x + 2)] = e⁵.",
+      "questionImageAsset": "diagrams/m8_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If f(x) = x³ − 1 and domain of f is {0, 1, 2, 3}, then domain of f⁻¹ is:",
+      "options": [
+        "{0, 1, 2, 3}",
+        "{1, 0, −7, −26}",
+        "{−1, 0, 7, 26}",
+        "{0, −1, −2, −3}"
+      ],
+      "correctAnswer": "C",
+      "solution": "Domain(f⁻¹) = Range(f) = {−1, 0, 7, 26}.",
+      "questionImageAsset": "diagrams/m8_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The solution set of the inequation log_{1/3}(x² + x + 1) + 1 > 0 is:",
+      "options": [
+        "(−∞, −2) ∪ (1, +∞)",
+        "[−1, 2]",
+        "(−2, 1)",
+        "(−∞, +∞)"
+      ],
+      "correctAnswer": "C",
+      "solution": "log_{1/3}(x² + x + 1) > −1 ⇒ x² + x + 1 < 3 ⇒ (x + 2)(x − 1) < 0 ⇒ x ∈ (−2, 1).",
+      "questionImageAsset": "diagrams/m8_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The coefficient of y⁴⁹ in (y − 1)(y − 3)(y − 5) ··· (y − 99) is:",
+      "options": [
+        "2500",
+        "−2500",
+        "−99 × 50",
+        "99 × 50"
+      ],
+      "correctAnswer": "B",
+      "solution": "There are 50 factors. Coefficient of y⁴⁹ = −(1 + 3 + 5 + … + 99) = −50² = −2500.",
+      "questionImageAsset": "diagrams/m8_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If α, β are roots of x² + px − q = 0 and γ, δ are roots of x² + px + r = 0, then the value of (α − γ)(α − δ) is:",
+      "options": [
+        "p + r",
+        "p − r",
+        "q − r",
+        "q + r"
+      ],
+      "correctAnswer": "D",
+      "solution": "(α − γ)(α − δ) = α² − (γ + δ)α + γδ = α² + pα + r = q + r.",
+      "questionImageAsset": "diagrams/m8_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If n arithmetic means are inserted between 1 and 31 and the ratio of the 7th and (n − 1)th A.M. is 5 : 9, then n equals:",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "correctAnswer": "C",
+      "solution": "d = 30/(n + 1). [1 + 7d]/[1 + (n − 1)d] = 5/9 ⇒ 146n = 2044 ⇒ n = 14.",
+      "questionImageAsset": "diagrams/m8_q75.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The line segment joining the points (1, 2) and (−2, 1) is divided by the line 3x + 4y = 7 in the ratio:",
+      "options": [
+        "3 : 4",
+        "4 : 3",
+        "9 : 4",
+        "4 : 9"
+      ],
+      "correctAnswer": "D",
+      "solution": "Ratio = −(3·1 + 4·2 − 7)/(3·(−2) + 4·1 − 7) = −4/(−9) = 4 : 9.",
+      "questionImageAsset": "diagrams/m8_q76.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the mean of the data 7, 7, 9, 7, 8, 7, λ, 8 is 7, then the variance of this data is:",
+      "options": [
+        "5/4",
+        "7/4",
+        "1/4",
+        "11/4"
+      ],
+      "correctAnswer": "D",
+      "solution": "Sum = 53 + λ = 56 ⇒ λ = 3. Variance = (0+0+4+0+1+0+16+1)/8 = 22/8 = 11/4.",
+      "questionImageAsset": "diagrams/m8_q77.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the normal at the point (1, 2) on the parabola y² = 4x meets the parabola again at the point (t², 2t), then t is equal to:",
+      "options": [
+        "1",
+        "−1",
+        "3",
+        "−3"
+      ],
+      "correctAnswer": "D",
+      "solution": "Here a = 1, t₁ = 1. Using t₂ = −t₁ − 2/t₁ = −1 − 2 = −3.",
+      "questionImageAsset": "diagrams/m8_q78.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "An ellipse is described by using an endless string which is passed over two pins. If the axes are 6 cm and 4 cm, the necessary length of the string and the distance between the pins respectively, in cms, are:",
+      "options": [
+        "6, 2√5",
+        "6, √5",
+        "4, 2√5",
+        "6 + 2√5, 2√5"
+      ],
+      "correctAnswer": "D",
+      "solution": "a = 3, b = 2 ⇒ ae = √(9 − 4) = √5. Pin distance = 2ae = 2√5; string length = 2a + 2ae = 6 + 2√5.",
+      "questionImageAsset": "diagrams/m8_q79.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The foci of a hyperbola coincide with the foci of the ellipse x²/25 + y²/9 = 1. Find the equation of the hyperbola if its eccentricity is 2:",
+      "options": [
+        "x²/4 − y²/12 = 1",
+        "x²/4 − y²/12 = 2",
+        "x²/9 − y²/45 = 1",
+        "x²/2 − y²/10 = 1"
+      ],
+      "correctAnswer": "A",
+      "solution": "Foci of ellipse are (±4, 0). For hyperbola, ae = 4 with e = 2 ⇒ a = 2, a² = 4, b² = 12 ⇒ x²/4 − y²/12 = 1.",
+      "questionImageAsset": "diagrams/m8_q80.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let f(x) = sin x·cos³x and g(x) = cos x·sin³x, then the value of 7·[(f(π/7) + g(π/7)) / (g(5π/14) + f(5π/14))] is ______.",
+      "options": [],
+      "correctAnswer": "7",
+      "solution": "f(x) + g(x) = sin x cos x. Since π/7 + 5π/14 = π/2, f(π/7) + g(π/7) = f(5π/14) + g(5π/14). Ratio = 1 ⇒ 7 × 1 = 7.",
+      "questionImageAsset": "diagrams/m8_q81.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let y = sin²θ + cos²θ + tan²θ + sec²θ + cosec²θ + cot²θ attain its least value for θ ∈ [0, 4π]. Then the number of such possible values of θ is ______.",
+      "options": [],
+      "correctAnswer": "8",
+      "solution": "y = 8 cosec²(2θ) − 1, minimized when sin²(2θ) = 1. On [0, 4π], 2θ ∈ (0, 8π) has 8 odd multiples of π/2.",
+      "questionImageAsset": "diagrams/m8_q82.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "In triangle ABC, a = 4, b = 3 and ∠A = 60°. If 'c' is a root of the equation c² − 3c − k = 0, then k = ______.",
+      "options": [],
+      "correctAnswer": "7",
+      "solution": "By cosine rule, a² = b² + c² − 2bc cos 60° ⇒ 16 = 9 + c² − 3c ⇒ c² − 3c − 7 = 0 ⇒ k = 7.",
+      "questionImageAsset": "diagrams/m8_q83.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If θ = sin⁻¹(2x/(1 + x²)) + cos⁻¹((1 − x²)/(1 + x²)) for x ≥ 3/2, then the absolute value of (cos θ + tan θ + 4) / sec θ is ______.",
+      "options": [],
+      "correctAnswer": "3",
+      "solution": "For x > 1, θ = (π − 2 tan⁻¹x) + 2 tan⁻¹x = π. Thus |(cos π + tan π + 4)/sec π| = |(−1 + 0 + 4)/(−1)| = 3.",
+      "questionImageAsset": "diagrams/m8_q84.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If the number of arrangements of letters of the word \"DHARAMSHALA\" taken all at a time so that no two alike letters appear together is (4^a · 5^b · 6^c · 7^d), where a, b, c, d ∈ N, then a + b + c + d is equal to ______.",
+      "options": [],
+      "correctAnswer": "7",
+      "solution": "Arrangements = (7!/2!)·⁸C₄ − 6!·⁷C₄ = 4¹·5²·6³·7¹ ⇒ a + b + c + d = 1 + 2 + 3 + 1 = 7.",
+      "questionImageAsset": "diagrams/m8_q85.png",
+      "diagramAsset": null
+    }
+  ]
+}

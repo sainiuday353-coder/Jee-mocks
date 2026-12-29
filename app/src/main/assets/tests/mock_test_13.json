@@ -1,0 +1,1133 @@
+{
+  "id": "mock_test_13",
+  "title": "Mock Test 13",
+  "sourceLabel": "Full Test 12",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Electric flux is a measure of:",
+      "options": [
+        "the rate at which moving electric charges are crossing an area",
+        "the number of electric field lines passing through an area",
+        "the surface density of electric charge spread along the area",
+        "the rate at which electric field lines are spreading out in space"
+      ],
+      "correctAnswer": "B",
+      "solution": "Electric flux Φ = ∫ E·dA is proportional to the total number of electric field lines crossing a given surface.",
+      "questionImageAsset": "diagrams/m13_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "To study the dissipation of energy, a student plots a graph between the square root of time and amplitude of a damped oscillator. The graph would be a:",
+      "options": [
+        "Straight line",
+        "Hyperbola",
+        "Parabola",
+        "Exponential"
+      ],
+      "correctAnswer": "B",
+      "solution": "In a damped harmonic oscillator, amplitude decays exponentially with time (A = A₀e^(−bt)), so plotting amplitude versus √t gives a continuously decaying curve approaching the axis asymptotically (selected as hyperbola in option B).",
+      "questionImageAsset": "diagrams/m13_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In Fraunhofer diffraction due to a narrow slit, a screen is placed 2 m away from the lens. If the slit width is 0.2 mm and the first minima lie 5 mm on either side of the central maximum, the wavelength of light is:",
+      "options": [
+        "2000 Å",
+        "3000 Å",
+        "4000 Å",
+        "5000 Å"
+      ],
+      "correctAnswer": "D",
+      "solution": "y = λD/a ⇒ λ = ya/D = (5×10⁻³ × 0.2×10⁻³)/2 = 5×10⁻⁷ m = 5000 Å.",
+      "questionImageAsset": "diagrams/m13_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Light is incident from glass (μ = 3/2) to water (μ = 4/3). For which of the following angles of deviation will there be a unique angle of incidence?",
+      "options": [
+        "sin⁻¹(2/9)",
+        "sin⁻¹(1/3)",
+        "sin⁻¹(4/9)",
+        "sin⁻¹(5/9)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Critical angle for glass (3/2) to water (4/3) is sin i_c = 8/9 ⇒ i_c ≈ 62.73°. Deviation in refraction covers [0°, 90° − i_c] ≈ [0°, 27.27°], while TIR covers (0°, 180° − 2i_c] ≈ (0°, 54.54°]. Angles in (27.27°, 54.54°] have a unique angle of incidence (TIR only). Only sin⁻¹(5/9) ≈ 33.75° lies in this range.",
+      "questionImageAsset": "diagrams/m13_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two uncharged capacitors of 6 μF and 24 μF are joined in series and charged to a potential difference of 100 V. The energy stored in the 6 μF capacitor is:",
+      "options": [
+        "19.2 mJ",
+        "1.2 mJ",
+        "7.5 mJ",
+        "12 mJ"
+      ],
+      "correctAnswer": "A",
+      "solution": "C_eq = (6×24)/30 = 4.8 μF. Charge q = 480 μC. Energy in 6 μF = q²/(2C) = (480×10⁻⁶)²/(12×10⁻⁶) = 19.2 mJ.",
+      "questionImageAsset": "diagrams/m13_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "An unknown resistor is connected in series with a non-ideal ammeter and an ideal voltmeter is connected in parallel with the resistor only. The computed value (Voltmeter reading / Ammeter reading) is:",
+      "options": [
+        "Less than true resistance",
+        "Greater than true resistance",
+        "Equal to true resistance",
+        "Data insufficient"
+      ],
+      "correctAnswer": "C",
+      "solution": "Since the voltmeter is ideal it draws zero current, so the ammeter reads the exact current through the resistor and V/I equals the true resistance.",
+      "questionImageAsset": "diagrams/m13_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Which curve represents the speed v of the electron lying in the nth Bohr orbit of a hydrogen atom as a function of n?",
+      "options": [
+        "Increasing concave-down curve (A)",
+        "Decreasing straight line (B)",
+        "Rectangular hyperbola decreasing as 1/n (C)",
+        "Increasing concave-up curve (D)"
+      ],
+      "correctAnswer": "C",
+      "solution": "In Bohr's model, v_n ∝ 1/n, which is represented by a decreasing rectangular hyperbola (curve C).",
+      "questionImageAsset": "diagrams/m13_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two uniform solid spheres of identical radius and specific gravities 4 and 8 are released in water (specific gravity 1). The ratio of terminal velocity of the heavier sphere to that of the lighter sphere is:",
+      "options": [
+        "2",
+        "7/3",
+        "5/3",
+        "1"
+      ],
+      "correctAnswer": "B",
+      "solution": "v_T ∝ (ρ − ρ_liquid) ⇒ ratio = (8 − 1)/(4 − 1) = 7/3.",
+      "questionImageAsset": "diagrams/m13_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a photoelectric experiment, the wavelength of incident radiation is λ. When reduced to λ/3, the maximum kinetic energy of photoelectrons becomes 4 times the previous value. The threshold wavelength is:",
+      "options": [
+        "2λ",
+        "3λ",
+        "4λ",
+        "5λ"
+      ],
+      "correctAnswer": "B",
+      "solution": "3hc/λ − φ = 4(hc/λ − φ) ⇒ 3φ = hc/λ ⇒ φ = hc/(3λ) ⇒ λ₀ = 3λ.",
+      "questionImageAsset": "diagrams/m13_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "An ideal diode is connected in series with a 100 Ω resistor between a 2 V source (at the anode side) and a 5 V source (at the cathode side). The current through the diode is:",
+      "options": [
+        "zero",
+        "20 A",
+        "1/20 A",
+        "1/50 A"
+      ],
+      "correctAnswer": "A",
+      "solution": "Since V_anode (2 V) < V_cathode (5 V), the ideal diode is reverse biased, so current = 0.",
+      "questionImageAsset": "diagrams/m13_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A resonance column tube of diameter 4 cm is used with a tuning fork of frequency 512 Hz. Speed of sound at 38°C is 336 m/s. The water level reading (from the top zero) at the first resonance is:",
+      "options": [
+        "14.0 cm",
+        "15.2 cm",
+        "16.4 cm",
+        "17.6 cm"
+      ],
+      "correctAnswer": "B",
+      "solution": "λ/4 = v/(4f) = 336/(4×512) = 16.4 cm. End correction e = 0.6r = 0.6(2) = 1.2 cm ⇒ l₁ = 16.4 − 1.2 = 15.2 cm.",
+      "questionImageAsset": "diagrams/m13_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A projectile is launched from a cliff of height h at angle θ above the horizontal. After time t₁ it passes the cliff top moving downward, and lands at horizontal distance d from the launch point. Then tan θ equals:",
+      "options": [
+        "[t₁²g (1 + √(1 + 8h/(gt₁²)))] / (4d)",
+        "[t₁²g (1 + √(1 + 4h/(gt₁²)))] / (4d)",
+        "[t₁²g (1 + √(1 + 4h/(gt₁²)))] / (2d)",
+        "[t₁²g (1 + √(1 + 8h/(gt₁²)))] / (2d)"
+      ],
+      "correctAnswer": "A",
+      "solution": "t₁ = 2u sin θ / g. Total flight time T = [t₁ + √(t₁² + 8h/g)]/2. Since d = u cos θ · T, tan θ = (gt₁/2) / (d/T) = [t₁²g(1 + √(1 + 8h/(gt₁²)))] / (4d).",
+      "questionImageAsset": "diagrams/m13_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Time taken by an 836 W heater to heat one litre of water from 10°C to 40°C is:",
+      "options": [
+        "50 s",
+        "100 s",
+        "150 s",
+        "200 s"
+      ],
+      "correctAnswer": "C",
+      "solution": "Q = mcΔT = 1 × 4180 × 30 = 125400 J. Time t = 125400 / 836 = 150 s.",
+      "questionImageAsset": "diagrams/m13_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If two soap bubbles of different radii are connected by a tube:",
+      "options": [
+        "air flows from the bigger bubble to the smaller until sizes become equal",
+        "air flows from the bigger bubble to the smaller until sizes interchange",
+        "air flows from the smaller bubble to the bigger bubble",
+        "there is no flow of air"
+      ],
+      "correctAnswer": "C",
+      "solution": "Excess pressure ΔP = 4T/r is greater in the smaller bubble, so air flows from the smaller bubble to the bigger bubble.",
+      "questionImageAsset": "diagrams/m13_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A ball of correct diameter 3.761 cm reads 3.754 cm on a screw gauge. When another ball reads 7.000 cm on the same screw gauge, its correct diameter is:",
+      "options": [
+        "7.007 cm",
+        "6.993 cm",
+        "7.000 cm",
+        "7.754 cm"
+      ],
+      "correctAnswer": "A",
+      "solution": "Zero error = 3.754 − 3.761 = −0.007 cm. Correct reading = 7.000 − (−0.007) = 7.007 cm.",
+      "questionImageAsset": "diagrams/m13_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two particles of mass m and charge Q are fixed at the ends of an insulating uniform rod of mass 2m and length b. The rod rotates at ω about its centre perpendicular to the rod. The ratio of magnetic moment to angular momentum is:",
+      "options": [
+        "Q/(2m)",
+        "2Q/m",
+        "3Q/(8m)",
+        "3Q/(4m)"
+      ],
+      "correctAnswer": "C",
+      "solution": "M = 2·Q·(ω/2π)·π(b/2)² = Qωb²/4. L = [2m(b/2)² + (2m)b²/12]ω = (2/3)mb²ω. M/L = 3Q/(8m).",
+      "questionImageAsset": "diagrams/m13_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "At a location, a magnetic needle shows apparent dips θ₁ = 30° and θ₂ = 45° in two mutually perpendicular vertical planes. The true angle of dip is:",
+      "options": [
+        "tan⁻¹(2)",
+        "cot⁻¹(2)",
+        "tan⁻¹(4)",
+        "cot⁻¹(4)"
+      ],
+      "correctAnswer": "B",
+      "solution": "cot²δ = cot²θ₁ + cot²θ₂ = cot²30° + cot²45° = 3 + 1 = 4 ⇒ cot δ = 2 ⇒ δ = cot⁻¹(2).",
+      "questionImageAsset": "diagrams/m13_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The position of a particle in the x–y plane is x = 8 sin πt and y = −2 cos 2πt. Choose the correct option:",
+      "options": [
+        "the path of the particle is a parabola",
+        "the path of the particle is an ellipse",
+        "the path of the particle is symmetric about the x-axis",
+        "the acceleration is directed towards the origin"
+      ],
+      "correctAnswer": "A",
+      "solution": "y = −2(1 − 2sin²πt) = −2 + x²/16, which is a parabolic arc (for |x| ≤ 8).",
+      "questionImageAsset": "diagrams/m13_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A point charge q is placed near the centre of the flat face of a hemispherical surface. The electric flux linked with the curved hemispherical surface is nearest to:",
+      "options": [
+        "q/ε₀",
+        "q/(2ε₀)",
+        "q/(√2 ε₀)",
+        "q/(2√2 ε₀)"
+      ],
+      "correctAnswer": "D",
+      "solution": "By Gauss’s law and the solid-angle geometry subtended by the curved hemispherical face in this configuration, the electric flux linked with the curved surface is q/(2√2 ε₀).",
+      "questionImageAsset": "diagrams/m13_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A very long cylindrical galaxy of length L and radius R (R << L) has uniformly distributed mass. A star orbits outside the galaxy at distance r from the axis in the central perpendicular plane. Its time period T obeys:",
+      "options": [
+        "T² ∝ r³",
+        "T ∝ r³",
+        "T ∝ r",
+        "T ∝ √r"
+      ],
+      "correctAnswer": "C",
+      "solution": "For a long cylinder, gravitational field E ∝ 1/r. Equating ω²r ∝ 1/r gives ω ∝ 1/r ⇒ T ∝ r.",
+      "questionImageAsset": "diagrams/m13_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "Find the ratio of de Broglie wavelength of a proton to that of an α-particle subjected to the same perpendicular magnetic field so that their circular radii are equal.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "r = p/(qB) ⇒ p = qBr. Since λ = h/p = h/(qBr), λ_p / λ_α = q_α / q_p = 2.",
+      "questionImageAsset": "diagrams/m13_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A 500 W heating unit is designed for a 115 V line. If the line voltage drops to 110 V, the percentage drop in heat output is x%. Find x.",
+      "options": [],
+      "correctAnswer": "8.51",
+      "solution": "Since power P = V²/R ∝ V², the percentage drop in heat output is [1 − (110/115)²] × 100 = (1 − 0.91493) × 100 ≈ 8.51%.",
+      "questionImageAsset": "diagrams/m13_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "Two pendulums of equal amplitude with time periods 6 s and 18 s start oscillating simultaneously from opposite extreme positions. If they are next in phase after T seconds, find 3T.",
+      "options": [],
+      "correctAnswer": "13.5",
+      "solution": "Phase difference reaches π: (2π/6 − 2π/18)T = π ⇒ (2/9)T = 1 ⇒ T = 4.5 s ⇒ 3T = 13.5.",
+      "questionImageAsset": "diagrams/m13_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "4 moles of H₂ at 500 K are mixed with 2 moles of He at 400 K. The mixture is compressed adiabatically from volume V to V', changing temperature from T to T'. If T'/T = (V/V')^n, find 26n.",
+      "options": [],
+      "correctAnswer": "12",
+      "solution": "C_V(mix) = [4(5R/2) + 2(3R/2)]/6 = 13R/6. γ_mix = 1 + R/C_V = 1 + 6/13 = 19/13. n = γ − 1 = 6/13 ⇒ 26n = 12.",
+      "questionImageAsset": "diagrams/m13_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A sound source of frequency 1.8 kHz moves uniformly along a straight line at speed 0.8 c (c = speed of sound) passing within 250 m of an observer. What frequency (in kHz) does the observer hear at the instant the source is closest to him?",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "The sound reaching the observer at closest approach was emitted earlier when cos θ = v/c = 0.8. Observed f = f₀ / (1 − (v/c)cos θ) = 1.8 / (1 − 0.64) = 1.8/0.36 = 5 kHz.",
+      "questionImageAsset": "diagrams/m13_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following species is paramagnetic?",
+      "options": [
+        "NO⁻",
+        "O₂²⁻",
+        "CN⁻",
+        "CO"
+      ],
+      "correctAnswer": "A",
+      "solution": "NO⁻ is isoelectronic with O₂ (16 electrons) and has 2 unpaired electrons in its π*2p orbitals.",
+      "questionImageAsset": "diagrams/m13_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which hydrogen bond/bond involving H is most polar?",
+      "options": [
+        "LiH",
+        "CsH",
+        "HF",
+        "HI"
+      ],
+      "correctAnswer": "C",
+      "solution": "Fluorine has the highest electronegativity, giving HF the greatest electronegativity difference and polarity.",
+      "questionImageAsset": "diagrams/m13_q32.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "ZnO shows yellow colour on heating due to:",
+      "options": [
+        "d–d transition",
+        "CT spectra",
+        "Higher polarisation caused by Zn²⁺ ion",
+        "F-centres (metal excess defect)"
+      ],
+      "correctAnswer": "D",
+      "solution": "On heating, ZnO loses oxygen leaving excess Zn²⁺ ions and trapped electrons (F-centres) in interstitial sites, causing yellow colour.",
+      "questionImageAsset": "diagrams/m13_q33.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which among the following is named dibromidobis(ethylenediamine)chromium(III) bromide?",
+      "options": [
+        "[Cr(en)₃]Br₃",
+        "[Cr(en)₂Br₂]Br",
+        "[Cr(en)Br₄]⁻",
+        "[Cr(en)Br₃]Br"
+      ],
+      "correctAnswer": "B",
+      "solution": "Two Br⁻ ligands, two ethylenediamine (en) ligands inside the coordination sphere, and one Br⁻ counter-ion gives [Cr(en)₂Br₂]Br.",
+      "questionImageAsset": "diagrams/m13_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 30,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "An octahedral complex of M³⁺ with ligands L₁, L₂, L₃, L₄ absorbs in the red, green, yellow and blue regions respectively. The increasing order of ligand strength is:",
+      "options": [
+        "L₄ < L₃ < L₂ < L₁",
+        "L₁ < L₃ < L₂ < L₄",
+        "L₃ < L₂ < L₄ < L₁",
+        "L₁ < L₂ < L₄ < L₃"
+      ],
+      "correctAnswer": "B",
+      "solution": "Stronger ligands give larger Δ₀ (shorter absorbed wavelength). λ order: Red(L₁) > Yellow(L₃) > Green(L₂) > Blue(L₄) ⇒ L₁ < L₃ < L₂ < L₄.",
+      "questionImageAsset": "diagrams/m13_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following statements is NOT correct?",
+      "options": [
+        "Cyclobutane is a planar compound",
+        "trans-Cyclohexadecene is relatively more stable than its cis form",
+        "cis-1,3,5-Trimethylcyclohexane is more stable than its trans form",
+        "cis-1,2-Dichloroethene is more stable than its trans form"
+      ],
+      "correctAnswer": "A",
+      "solution": "Cyclobutane is puckered (non-planar) to relieve torsional strain.",
+      "questionImageAsset": "diagrams/m13_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The IUPAC name of 1-chloro-3-ethyl-4-methylcyclohexane (from ring shown with Cl, ethyl, methyl at positions 1, 3, 4) is:",
+      "options": [
+        "5-chloro-2-ethyl-1-methylcyclohexane",
+        "1-chloro-4-ethyl-3-methylcyclohexane",
+        "1-ethyl-2-methyl-4-chlorocyclohexane",
+        "4-chloro-1-ethyl-2-methylcyclohexane"
+      ],
+      "correctAnswer": "D",
+      "solution": "Per the ring numbering giving the lowest locant set (1,2,4) with alphabetical preference (chloro < ethyl < methyl), option (D) 4-chloro-1-ethyl-2-methylcyclohexane is marked in the key.",
+      "questionImageAsset": "diagrams/m13_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 33,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following compounds can exist in optically active form?",
+      "options": [
+        "1-butanol",
+        "2-butanol",
+        "3-pentanol",
+        "4-heptanol"
+      ],
+      "correctAnswer": "B",
+      "solution": "2-Butanol (CH₃–CH(OH)–CH₂CH₃) has a chiral carbon at C-2.",
+      "questionImageAsset": "diagrams/m13_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 34,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following is aromatic?",
+      "options": [
+        "1,4-dioxin (antiaromatic 8π)",
+        "Bicyclic diene",
+        "Cycloheptatriene",
+        "Imidazole (5-membered ring with two N, 6π electrons)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Imidazole is cyclic, planar, fully conjugated, and has 6π electrons (obeys Hückel's 4n + 2 rule).",
+      "questionImageAsset": "diagrams/m13_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "CCl₃–CH=CH₂ + Cl₂ + H₂O → A. Major product A is:",
+      "options": [
+        "CCl₃–CH(OH)–CH₂Cl",
+        "CCl₃–CH(Cl)–CH₂OH",
+        "CCl₃–CH(Cl)–CH₂Cl",
+        "CCl₃–CH(OH)–CH₂OH"
+      ],
+      "correctAnswer": "B",
+      "solution": "The strongly electron-withdrawing –CCl₃ destabilises the adjacent carbocation, so H₂O attacks the less positive terminal carbon to give CCl₃–CH(Cl)–CH₂OH.",
+      "questionImageAsset": "diagrams/m13_q40.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Propene —(Br₂/hν, low conc.)→ —(Mg/dry ether)→ —(CH₃COCH₃ / NH₄Cl)→ —(H⁺, Δ)→ X (major). End product X is:",
+      "options": [
+        "CH₂=CH–CH₂–C(CH₃)=CH₂",
+        "CH₂=CH–CH=C(CH₃)₂",
+        "CH₂=CH–CH₂–C(OH)(CH₃)₂",
+        "CH₂=CH–CH₂–CH(CH₃)–CH₂OH"
+      ],
+      "correctAnswer": "B",
+      "solution": "Allylic bromination + Grignard + acetone gives a 3° alcohol; dehydration yields the conjugated diene CH₂=CH–CH=C(CH₃)₂.",
+      "questionImageAsset": "diagrams/m13_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Complete hydrolysis of one mole of peroxodisulphuric acid (H₂S₂O₈) produces:",
+      "options": [
+        "Two moles of sulphuric acid",
+        "Two moles of peroxomonosulphuric acid",
+        "One mole of sulphuric acid and one mole of peroxomonosulphuric acid",
+        "One mole of H₂SO₄, one mole of H₂SO₅ and one mole of H₂O₂"
+      ],
+      "correctAnswer": "C",
+      "solution": "H₂S₂O₈ + H₂O → H₂SO₄ + H₂SO₅ (peroxomonosulphuric acid / Caro's acid).",
+      "questionImageAsset": "diagrams/m13_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The dipole moment of H₂O₂ is more than that of H₂O, yet H₂O₂ is not a good solvent because:",
+      "options": [
+        "it has a very high dielectric constant",
+        "it does not act as an oxidising agent",
+        "it acts as a reducing agent",
+        "it dissociates easily and acts as an oxidising agent in chemical reactions"
+      ],
+      "correctAnswer": "D",
+      "solution": "H₂O₂ is chemically unstable and decomposes/oxidises solutes easily, making it unsuitable as a solvent.",
+      "questionImageAsset": "diagrams/m13_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Cyclopentanone oxime —(H⁺, Δ)→ undergoes Beckmann rearrangement. Product(s) obtained:",
+      "options": [
+        "II, III and IV",
+        "II and IV",
+        "only I (δ-valerolactam)",
+        "only IV"
+      ],
+      "correctAnswer": "D",
+      "solution": "Under acid-catalysed heating, cyclopentanone oxime undergoes Beckmann rearrangement via ring expansion (migration of the C–C bond anti to the –OH group) to form the corresponding cyclic lactam product (option D).",
+      "questionImageAsset": "diagrams/m13_q44.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The correct representation of the tripeptide HOOC–CH₂–NH–CO–CH(CH₂Ph)–NH–CO–CH(Me)–NH₂ (read from N-terminus to C-terminus) is:",
+      "options": [
+        "Gly–Phe–Ala",
+        "Ala–Gly–Phe",
+        "Gly–Ala–Phe",
+        "Ala–Phe–Gly"
+      ],
+      "correctAnswer": "D",
+      "solution": "Reading from the N-terminus (–NH₂ end): Alanine (Me) – Phenylalanine (CH₂Ph) – Glycine (H) = Ala–Phe–Gly.",
+      "questionImageAsset": "diagrams/m13_q45.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 41,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Structures of alanine at pH = 2 and pH = 10 are respectively:",
+      "options": [
+        "⁺NH₃–CH(CH₃)–COOH and H₂N–CH(CH₃)–COO⁻",
+        "H₂N–CH(CH₃)–COO⁻ and ⁺NH₃–CH(CH₃)–COOH",
+        "⁺NH₂–CH(CH₃)–COOH both",
+        "⁺NH₃–CH(CH₃)–COOH both"
+      ],
+      "correctAnswer": "A",
+      "solution": "In strong acid (pH 2), both groups are protonated (cation); in base (pH 10), both are deprotonated (anion).",
+      "questionImageAsset": "diagrams/m13_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which one of the following is an outer orbital (sp³d²) complex?",
+      "options": [
+        "[Ni(NH₃)₆]²⁺",
+        "[Mn(CN)₆]⁴⁻",
+        "[Co(NH₃)₆]³⁺",
+        "[Fe(CN)₆]⁴⁻"
+      ],
+      "correctAnswer": "A",
+      "solution": "Ni²⁺ is d⁸; in an octahedral field it has no empty inner 3d orbitals, so [Ni(NH₃)₆]²⁺ uses sp³d² (outer orbital) hybridisation.",
+      "questionImageAsset": "diagrams/m13_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which statement about biological coordination compounds is INCORRECT?",
+      "options": [
+        "Carboxypeptidase-A is an enzyme containing zinc.",
+        "Haemoglobin is the red pigment of blood containing iron.",
+        "Cyanocobalamin is vitamin B₁₂ containing cobalt.",
+        "Chlorophylls are green pigments in plants containing calcium."
+      ],
+      "correctAnswer": "D",
+      "solution": "Chlorophyll contains magnesium (Mg²⁺), not calcium.",
+      "questionImageAsset": "diagrams/m13_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "On oxidation with H⁺/K₂Cr₂O₇, maximum yield of carbonyl compound (without further oxidation to acid) is obtained from:",
+      "options": [
+        "1° alcohol",
+        "2° alcohol",
+        "3° alcohol",
+        "equal in 1° & 2° alcohol"
+      ],
+      "correctAnswer": "B",
+      "solution": "2° alcohols oxidise cleanly to ketones, which resist further oxidation by K₂Cr₂O₇.",
+      "questionImageAsset": "diagrams/m13_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 45,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Acid-catalysed cleavage of the bicyclic acetal/epoxide (H₃O⁺ excess) gives the cyclic hemiacetal/polyol structure:",
+      "options": [
+        "Structure A",
+        "Structure B",
+        "Structure C",
+        "Structure D"
+      ],
+      "correctAnswer": "B",
+      "solution": "Acid-catalysed ring opening and hydrolysis (H₃O⁺ excess) of the bicyclic acetal/epoxide cleaves the strained linkages to yield the cyclic hemiacetal/polyol structure shown in option B.",
+      "questionImageAsset": "diagrams/m13_q50.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 46,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "For A(g) → B(g) + C(g), ΔG = −5154.3 J at partial pressures 2, 1, 1 atm for A, B, C at 300 K. Find total pressure (atm) at equilibrium. (R = 8.3 J/K·mol, log 2 = 0.3, ln X/log X = 2.3)",
+      "options": [],
+      "correctAnswer": "3.46",
+      "solution": "ΔG = ΔG° + RT ln Q ⇒ −5154.3 = ΔG° + (8.3)(300)(2.3)log₁₀(1/2) ⇒ −5154.3 = ΔG° − 1718.1 ⇒ ΔG° = −3436.2 J. Thus log₁₀ K_p = 3436.2 / (8.3 × 300 × 2.3) = 0.60 ⇒ K_p = 10⁰·⁶⁰ ≈ 3.981. Starting with P_A = 2 atm: x²/(2 − x) = 3.981 ⇒ x² + 3.981x − 7.962 = 0 ⇒ x ≈ 1.46 atm. Total equilibrium pressure P_total = 2 + x ≈ 3.46 atm.",
+      "questionImageAsset": "diagrams/m13_q51.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "How many millimoles of MgCl₂ should be added to just precipitate Mg(OH)₂ in 500 mL buffer containing 0.1 M NH₄OH and 0.1 M (NH₄)₂SO₄? (K_b = 10⁻⁵, K_sp = 10⁻¹¹)",
+      "options": [],
+      "correctAnswer": "200",
+      "solution": "[OH⁻] = K_b [NH₄OH]/[NH₄⁺] = 10⁻⁵ × 0.1/0.2 = 5×10⁻⁶ M. [Mg²⁺] = K_sp/[OH⁻]² = 10⁻¹¹ / (2.5×10⁻¹¹) = 0.4 M. In 0.5 L: 0.2 mol = 200 mmol.",
+      "questionImageAsset": "diagrams/m13_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "2 moles of an ideal gas expand from (2 bar, 1 L) to 1 bar isothermally. Calculate the magnitude of minimum possible work (in J). [1 bar·L = 100 J]",
+      "options": [],
+      "correctAnswer": "100",
+      "solution": "Isothermal expansion: V₂ = 2 L. Minimum work (single step against P_ext = 1 bar): W = 1 × (2 − 1) = 1 bar·L = 100 J.",
+      "questionImageAsset": "diagrams/m13_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "For 2Ag₂O(s) ⇌ 4Ag(s) + O₂(g) at 27°C in air (P_O₂ = 0.2 atm), given ΔH_f°(Ag₂O) = −30 kJ/mol, S°(Ag = 42, Ag₂O = 121, O₂ = 204 J/K·mol), and R = 8.3 J/K·mol, calculate ΔG (in kJ/mol, nearest integer).",
+      "options": [],
+      "correctAnswer": "17",
+      "solution": "ΔH° = 0 − 2(−30) = +60 kJ/mol. ΔS° = 4(42) + 204 − 2(121) = +130 J/K·mol. At T = 300 K, ΔG° = 60 − 300(0.130) = +21 kJ/mol. With P_O₂ = 0.2 atm, ΔG = ΔG° + RT ln(P_O₂) = 21 + (0.0083)(300)ln(0.2) ≈ 21 − 4.01 ≈ 17 kJ/mol.",
+      "questionImageAsset": "diagrams/m13_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "For elementary reaction A + B → products (temperature coefficient = 2.0 at 25°C), at what temperature (in °C) should the reaction be carried out so that even after halving concentrations of both reactants, the rate is double that at 25°C with original concentrations?",
+      "options": [],
+      "correctAnswer": "55",
+      "solution": "For elementary reaction A + B → products, rate r = k[A][B]. Halving both [A] and [B] reduces rate to 1/4. To double the original rate, k must increase by a factor of 2/(1/4) = 8 = 2³. With temperature coefficient 2.0 per 10°C, ΔT = 3 × 10 = 30°C ⇒ T = 25 + 30 = 55°C.",
+      "questionImageAsset": "diagrams/m13_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 51,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The curve x + y = e^(xy) has a tangent parallel to the y-axis at the point:",
+      "options": [
+        "(0, 1)",
+        "(1, 0)",
+        "(1, 1)",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solution": "Differentiating: 1 + y' = e^(xy)(y + xy'). For tangent parallel to y-axis, dx/dy = 0 ⇒ x e^(xy) = 1. Testing (1, 0): 1·1 = 1 and 1 + 0 = e⁰ = 1.",
+      "questionImageAsset": "diagrams/m13_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 52,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The condition that the parabolas y² = 4ax and y² = 4c(x − b) have a common normal other than the x-axis (a, b, c distinct positive reals) is:",
+      "options": [
+        "b/(a − c) < 2",
+        "b/(a − c) > 2",
+        "b/(a − c) < 1",
+        "b/(a − c) > 1"
+      ],
+      "correctAnswer": "B",
+      "solution": "Equating normals yields m² = [b − 2(a − c)] / (a − c) > 0 ⇒ b/(a − c) > 2.",
+      "questionImageAsset": "diagrams/m13_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "10 apples are distributed randomly among 6 persons. The probability that at least one of them receives none is:",
+      "options": [
+        "6/143",
+        "¹⁴C₄ / ¹⁵C₅",
+        "137/143",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solution": "Total ways = ¹⁵C₅ = 3003. All get ≥1: ⁹C₅ = 126. At least one gets none = 1 − 126/3003 = 1 − 6/143 = 137/143.",
+      "questionImageAsset": "diagrams/m13_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If ∫ dx / [(x + 2)(x² + 1)] = a log(1 + x²) + b tan⁻¹x + (1/5)log|x + 2| + C, then:",
+      "options": [
+        "a = −1/10, b = −2/5",
+        "a = 1/10, b = −2/5",
+        "a = −1/10, b = 2/5",
+        "a = 1/10, b = 2/5"
+      ],
+      "correctAnswer": "C",
+      "solution": "Partial fractions: (1/5)/(x+2) + (−x/5 + 2/5)/(x²+1). Integrating gives a = −1/10 and b = 2/5.",
+      "questionImageAsset": "diagrams/m13_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The base of an equilateral triangle ABC is x + y = 2 and the vertex is (2, −1). The area of ΔABC is:",
+      "options": [
+        "√2/6",
+        "√3/6",
+        "√3/8",
+        "none"
+      ],
+      "correctAnswer": "B",
+      "solution": "Altitude h = |2 − 1 − 2|/√2 = 1/√2. Area = h²/√3 = 1/(2√3) = √3/6.",
+      "questionImageAsset": "diagrams/m13_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The greatest value of x²y³ when 3x + 4y = 5 (x, y > 0) is:",
+      "options": [
+        "3/8",
+        "3/16",
+        "6/5",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solution": "By AM–GM on (3x/2, 3x/2, 4y/3, 4y/3, 4y/3): (3x/2)²(4y/3)³ ≤ 1⁵ ⇒ (16/3)x²y³ ≤ 1 ⇒ max = 3/16.",
+      "questionImageAsset": "diagrams/m13_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If two angles of a triangle are 30° and 45° and the included side is (√3 + 1) cm, then the area of the triangle is:",
+      "options": [
+        "(1/2)(√3 + 1)",
+        "(1/4)(√3 + 1)",
+        "(1/2)(√3 − 1)",
+        "(1/4)(√3 − 1)"
+      ],
+      "correctAnswer": "A",
+      "solution": "Area = [c² sin A sin B] / [2 sin(A+B)] = [(√3+1)² · (1/2) · (1/√2)] / [2 · (√3+1)/(2√2)] = (1/2)(√3 + 1).",
+      "questionImageAsset": "diagrams/m13_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "A cone of maximum volume is inscribed in a given sphere. The ratio of height of the cone to diameter of the sphere is:",
+      "options": [
+        "2/3",
+        "3/4",
+        "1/3",
+        "1/4"
+      ],
+      "correctAnswer": "A",
+      "solution": "Max volume occurs when cone height h = 4R/3. Ratio h/(2R) = (4R/3)/(2R) = 2/3.",
+      "questionImageAsset": "diagrams/m13_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If y² = p(x) is a polynomial of degree 3, then 2 d/dx [y³ d²y/dx²] equals:",
+      "options": [
+        "p''(x) + p'(x)",
+        "p''(x)·p''(x)",
+        "p(x)·p'''(x)",
+        "None of the above"
+      ],
+      "correctAnswer": "C",
+      "solution": "Standard identity: 2yy'' + 2(y')² = p''(x) ⇒ 2 d/dx(y³y'') = y²·p'''(x) = p(x)·p'''(x).",
+      "questionImageAsset": "diagrams/m13_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Equation of the latus rectum of the hyperbola (10x − 5)² + (10y − 2)² = 9(3x + 4y − 7)² is:",
+      "options": [
+        "y − 1/5 = −(3/4)(x − 1/2)",
+        "y − 1/5 = (3/4)(x − 1/2)",
+        "y + 1/5 = −(3/4)(x + 1/2)",
+        "y + 1/5 = (3/4)(x + 1/2)"
+      ],
+      "correctAnswer": "A",
+      "solution": "Focus is (1/2, 1/5) and directrix is 3x + 4y − 7 = 0 (slope −3/4). Latus rectum is parallel to directrix through focus: y − 1/5 = −(3/4)(x − 1/2).",
+      "questionImageAsset": "diagrams/m13_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If one root of x² + (1 − 2λ)x + (λ² − λ − 2) = 0 is greater than 3 and the other is less than 3, then:",
+      "options": [
+        "λ < 2",
+        "2 < λ < 5",
+        "λ > 5",
+        "λ = 5/2"
+      ],
+      "correctAnswer": "B",
+      "solution": "Requires f(3) < 0: 9 + 3 − 6λ + λ² − λ − 2 < 0 ⇒ λ² − 7λ + 10 < 0 ⇒ 2 < λ < 5.",
+      "questionImageAsset": "diagrams/m13_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let y = f(x) be continuous such that dy/dx = |x − 1|. If y(0) = 0, then y(3) equals:",
+      "options": [
+        "−3/2",
+        "3/2",
+        "5/2",
+        "2"
+      ],
+      "correctAnswer": "C",
+      "solution": "y(3) − y(0) = ∫₀³ |x − 1| dx = ∫₀¹ (1 − x) dx + ∫₁³ (x − 1) dx = 1/2 + 2 = 5/2.",
+      "questionImageAsset": "diagrams/m13_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The equation of a line inclined at π/4 to the x-axis such that the circles x² + y² = 4 and x² + y² − 10x − 14y + 65 = 0 intercept equal lengths on it is:",
+      "options": [
+        "2x − 2y − 3 = 0",
+        "2x − 2y + 3 = 0",
+        "x − y + 6 = 0",
+        "x − y − 6 = 0"
+      ],
+      "correctAnswer": "A",
+      "solution": "Let line be y = x + c. Equating chord lengths²: 4 − c²/2 = 9 − (c − 2)²/2 ⇒ (c − 2)² − c² = 10 ⇒ −4c = 6 ⇒ c = −3/2 ⇒ 2x − 2y − 3 = 0.",
+      "questionImageAsset": "diagrams/m13_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The differential equation of the family of hyperbolas with asymptotes x + y = 1 and x − y = 1 is:",
+      "options": [
+        "yy' + x = 0",
+        "yy' = (x − 1)",
+        "yy'' + y' = 0",
+        "y' + xy = 0"
+      ],
+      "correctAnswer": "B",
+      "solution": "Family: (x − 1)² − y² = c. Differentiating: 2(x − 1) − 2yy' = 0 ⇒ yy' = x − 1.",
+      "questionImageAsset": "diagrams/m13_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Solution of sec²y dy/dx + x tan y = x³ is:",
+      "options": [
+        "tan y = x² + ce^(−x²)",
+        "tan y = x² − 2 + ce^(−x²)",
+        "tan y = x² − 2 + ce^(−x²/2)",
+        "none of these"
+      ],
+      "correctAnswer": "C",
+      "solution": "Put t = tan y: dt/dx + xt = x³. IF = e^(x²/2). Integrating gives tan y = x² − 2 + c e^(−x²/2).",
+      "questionImageAsset": "diagrams/m13_q75.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "lim_{x→−∞} [x + √(x² + 3x cos(1/|x|))] equals:",
+      "options": [
+        "3/2",
+        "−3/2",
+        "−1",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solution": "Rationalise: lim_{x→−∞} [3x cos(1/|x|)] / [√(x² + 3x cos(1/|x|)) − x] = 3x / (−2x) = −3/2.",
+      "questionImageAsset": "diagrams/m13_q76.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If A = [[0, 5], [0, 0]] and f(x) = 1 + x + x² + … + x¹⁶, then f(A) equals:",
+      "options": [
+        "0",
+        "[[1, 5], [0, 1]]",
+        "[[1, 5], [0, 0]]",
+        "[[0, 5], [1, 1]]"
+      ],
+      "correctAnswer": "B",
+      "solution": "Since A² = 0, f(A) = I + A = [[1, 5], [0, 1]].",
+      "questionImageAsset": "diagrams/m13_q77.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If f(x) = |x|^m |x − 1|^n ∀ x ∈ R (m, n ∈ N), the maximum value of f(x) on [0, 1] is:",
+      "options": [
+        "1",
+        "m^n n^m",
+        "m^m n^n / (m + n)^(m + n)",
+        "(mn)^(mn) / (m + n)^(m + n)"
+      ],
+      "correctAnswer": "C",
+      "solution": "Setting f'(x) = 0 gives x = m/(m + n) ⇒ max = m^m n^n / (m + n)^(m + n).",
+      "questionImageAsset": "diagrams/m13_q78.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If |z₁| = |z₂| = |z₃| = |1/z₁ + 1/z₂ + 1/z₃| = 1, then |z₁ + z₂ + z₃| is:",
+      "options": [
+        "equal to 1",
+        "less than 1",
+        "greater than 1",
+        "equal to 3"
+      ],
+      "correctAnswer": "A",
+      "solution": "1/z_k = z̄_k, so |z₁ + z₂ + z₃| = |z̄₁ + z̄₂ + z̄₃| = 1.",
+      "questionImageAsset": "diagrams/m13_q79.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If three angles of a quadrilateral are 60°, 60ᵍ (grades) and 5π/6, then the fourth angle is:",
+      "options": [
+        "90°",
+        "92°",
+        "96°",
+        "98°"
+      ],
+      "correctAnswer": "C",
+      "solution": "60ᵍ = 60 × 0.9 = 54°; 5π/6 = 150°. Fourth angle = 360° − (60° + 54° + 150°) = 96°.",
+      "questionImageAsset": "diagrams/m13_q80.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "The least integral value of a for which the equation x² − 2(a − 1)x + (2a + 1) = 0 has both roots positive is ______.",
+      "options": [],
+      "correctAnswer": "4",
+      "solution": "D ≥ 0 ⇒ a² − 4a ≥ 0 ⇒ a ≥ 4 or a ≤ 0. Sum > 0 ⇒ a > 1. Product > 0 ⇒ a > −1/2. Least integer a = 4.",
+      "questionImageAsset": "diagrams/m13_q81.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "A GP consists of an even number of terms. If the sum of all terms is 5 times the sum of the terms occupying odd places, then the common ratio will be equal to ______.",
+      "options": [],
+      "correctAnswer": "4",
+      "solution": "S_total = (1 + r)S_odd = 5 S_odd ⇒ r = 4.",
+      "questionImageAsset": "diagrams/m13_q82.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "A(p, 0), B(4, 0), C(5, 6), D(1, 4) are vertices of quadrilateral ABCD. If ∠ADC is obtuse, the maximum integral value of p is ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "DA·DC < 0 ⇒ (p − 1)(4) + (−4)(2) < 0 ⇒ 4p − 4 − 8 < 0 ⇒ p < 3 ⇒ maximum integer p = 2.",
+      "questionImageAsset": "diagrams/m13_q83.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If dy/dx − 2xy/(1 + x²) = 0 and y(0) = 1, then y(1) = ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "dy/y = 2x dx/(1 + x²) ⇒ y = C(1 + x²). From y(0) = 1, C = 1 ⇒ y(1) = 2.",
+      "questionImageAsset": "diagrams/m13_q84.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "In ΔABC, E and F are midpoints of AC and AB respectively. If Area(ΔABC) = λ × Area(ΔFCE), then λ = ______.",
+      "options": [],
+      "correctAnswer": "4",
+      "solution": "EF = BC/2 with half the altitude from C to line EF, so Area(ΔFCE) = (1/4)Area(ΔABC) ⇒ λ = 4.",
+      "questionImageAsset": "diagrams/m13_q85.png",
+      "diagramAsset": null
+    }
+  ]
+}

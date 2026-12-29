@@ -1,0 +1,1293 @@
+{
+  "id": "mock_test_1",
+  "title": "Mock Test 1",
+  "sourceLabel": "Full Test 1 (QFT-01)",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Two numbers m and n are chosen at random, one after the other with replacement, from the set {1, 2, 3, ..., 30}. The probability that m² + n² is divisible by 5, is:",
+      "options": [
+        "2/5",
+        "8/25",
+        "9/25",
+        "1/5"
+      ],
+      "correctAnswer": "C",
+      "solution": "Among {1,...,30}, 6 numbers leave each remainder 0,1,2,3,4 mod 5. So m² mod 5 is 0 (6 ways), 1 (12 ways), or 4 (12 ways). Pairs (m²+n²) ≡ 0 mod 5: (0,0)→36, (1,4)→144, (4,1)→144. Total = 324/900 = 9/25.",
+      "questionImageAsset": "diagrams/m1_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let ABCD be a rectangle whose side AB lies along the line 3x − 4y + 8 = 0 and the vertex D is (4, −1). If the area of the rectangle is 36 square units and the vertex B(α, β) lies in the first quadrant, then the value of 5(α + 2β) is:",
+      "options": [
+        "103",
+        "109",
+        "19",
+        "71"
+      ],
+      "correctAnswer": "B",
+      "solution": "Distance from D(4,−1) to AB (3x−4y+8=0) is |12+4+8|/5 = 24/5 = AD. Area = 36 ⇒ AB = 36×5/24 = 15/2. Foot A of D on AB is (4 − 3·24/25, −1 + 4·24/25) = (28/25, 71/25). Moving 15/2 along direction (4/5, 3/5) gives B = (28/25 + 6, 71/25 + 9/2) = (178/25, 367/50). Thus 5(α + 2β) = 109.",
+      "questionImageAsset": "diagrams/m1_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let p, q ∈ ℝ be such that the equation x² + px + q = 0 has equal roots. For x ≠ −p/2, let f(x) = [1 − cos(x² + px + q)] / (2x + p)⁴. If [t] denotes the greatest integer less than or equal to t, then lim (x → −p/2) [32 f(x)] is equal to:",
+      "options": [
+        "0",
+        "−1",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "A",
+      "solution": "Equal roots ⇒ x² + px + q = (x + p/2)². Let u = x + p/2 → 0. Then 32 f(x) = 32·(1 − cos u²) / (16 u⁴) = 2(1 − cos u²)/u⁴. Since 1 − cos t < t²/2 for small t ≠ 0, 32 f(x) approaches 1 from below (1⁻), so [32 f(x)] = 0.",
+      "questionImageAsset": "diagrams/m1_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Consider the following two statements:\n(I) The equation √3 sin x + cos x = 2 cos 2x has exactly four solutions in [−π, π].\n(II) The equation cos 2x + 3 sin x = 2 has exactly five solutions in [0, 3π].\nThen:",
+      "options": [
+        "Both (I) and (II) are incorrect",
+        "Only (I) is correct",
+        "Both (I) and (II) are correct",
+        "Only (II) is correct"
+      ],
+      "correctAnswer": "B",
+      "solution": "(I) 2 cos(x − π/3) = 2 cos 2x ⇒ 2x = 2nπ ± (x − π/3), giving 4 solutions in [−π, π]: −π/3, π/9, 7π/9, −5π/9 (correct). (II) 2 sin²x − 3 sin x + 1 = 0 ⇒ sin x = 1 or 1/2, giving 6 solutions in [0, 3π] (incorrect). Hence only (I) is correct.",
+      "questionImageAsset": "diagrams/m1_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let P be an end point of a latus rectum of the ellipse x²/a² + y²/b² = 1 (a > b), and let S and S' be its foci, where S lies on that latus rectum. If S'P = 3SP and the distance between the foci is 4√2, then the length of the latus rectum of the ellipse is:",
+      "options": [
+        "8",
+        "2√2",
+        "4√2",
+        "4"
+      ],
+      "correctAnswer": "D",
+      "solution": "SP + S'P = 2a and S'P = 3SP ⇒ SP = a/2, S'P = 3a/2. Also 2ae = 4√2 ⇒ ae = 2√2. By Pythagoras, (S'P)² − (SP)² = (2ae)² ⇒ 2a² = 32 ⇒ a² = 16, a = 4. Since SP = b²/a = a/2 = 2, length of latus rectum = 2b²/a = 4.",
+      "questionImageAsset": "diagrams/m1_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let the system of linear equations:\nx + y + z = 3\nx + 2y + 3z = 4\nx + 4y + kz = 7  (k ∈ ℝ)\nhave a unique solution (α, β, γ). If α = k − 5, then the product of all possible values of k is:",
+      "options": [
+        "48",
+        "49",
+        "35",
+        "14"
+      ],
+      "correctAnswer": "A",
+      "solution": "Using row reduction: y + 2z = 1 and 3y + (k − 1)z = 4 ⇒ (k − 7)z = 1, which gives a unique solution iff k ≠ 7. Thus z = 1/(k − 7), y = (k − 9)/(k − 7), and x = α = 3 − y − z = (2k − 13)/(k − 7). Setting α = k − 5 gives 2k − 13 = (k − 5)(k − 7) = k² − 12k + 35 ⇒ k² − 14k + 48 = 0 ⇒ (k − 6)(k − 8) = 0. Both k = 6 and k = 8 satisfy k ≠ 7, so the product is 6 × 8 = 48.",
+      "questionImageAsset": "diagrams/m1_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let f(x) = |x² − 2x − 3| + x, x ∈ ℝ. Then the sum of all the local minimum values of f is:",
+      "options": [
+        "2",
+        "−1",
+        "3",
+        "29/4"
+      ],
+      "correctAnswer": "A",
+      "solution": "Roots of x² − 2x − 3 = 0 are x = −1 and x = 3. Local minima occur at the sharp corners x = −1 (f(−1) = −1) and x = 3 (f(3) = 3). Sum = −1 + 3 = 2.",
+      "questionImageAsset": "diagrams/m1_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let the mean and the variance of the frequency distribution (where a < b) be 6 and 8.2, respectively. Then the mean deviation about the mean of this distribution is:",
+      "options": [
+        "2.2",
+        "2.6",
+        "2.8",
+        "2.4"
+      ],
+      "correctAnswer": "D",
+      "solution": "Σfᵢ = 10. Mean = (2 + 8 + 4a + 2b + 12)/10 = 6 ⇒ 2a + b = 19. Variance = [1(16) + 2(4) + 4(a − 6)² + 2(b − 6)² + 1(36)]/10 = 8.2 ⇒ 4(a − 6)² + 2(b − 6)² = 22 ⇒ 2(a − 6)² + (b − 6)² = 11. Substituting b − 6 = 13 − 2a gives 2(a − 6)² + (7 − 2a)² = 11 ⇒ 6a² − 52a + 110 = 0, with a < b ⇒ a = 5, b = 9. Mean deviation about mean = Σfᵢ|xᵢ − 6|/10 = (1·4 + 2·2 + 4·1 + 2·3 + 1·6)/10 = 24/10 = 2.4.",
+      "tableHeaders": [
+        "xᵢ",
+        "2",
+        "4",
+        "a",
+        "b",
+        "12"
+      ],
+      "tableRows": [
+        [
+          "fᵢ",
+          "1",
+          "2",
+          "4",
+          "2",
+          "1"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m1_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let f(x) = (cos x − sin x) / (cos x + sin x). If f(α) = 2 and f(β) = 5, then tan(α + β) is equal to:",
+      "options": [
+        "−7/9",
+        "7/9",
+        "9/7",
+        "−9/7"
+      ],
+      "correctAnswer": "D",
+      "solution": "f(x) = (cos x − sin x)/(cos x + sin x) = tan(π/4 − x). So tan(π/4 − α) = 2 and tan(π/4 − β) = 5. Then tan(π/2 − (α + β)) = (2 + 5)/(1 − 2·5) = −7/9. Hence cot(α + β) = −7/9 ⇒ tan(α + β) = −9/7.",
+      "questionImageAsset": "diagrams/m1_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let Tᵣ denote the rᵗʰ term in the expansion of (3x² + 1/(2x))¹¹, x > 0, in descending powers of x. If 192 T₈ = T₄, then T₃ is equal to:",
+      "options": [
+        "53460",
+        "106920",
+        "26730",
+        "80190"
+      ],
+      "correctAnswer": "A",
+      "solution": "General term Tᵣ₊₁ = ¹¹Cᵣ (3x²)¹¹⁻ʳ (1/(2x))ʳ. Thus T₈ = ¹¹C₇ · 3⁴ · 2⁻⁷ · x and T₄ = ¹¹C₃ · 3⁸ · 2⁻³ · x¹³. From 192 T₈ = T₄ and ¹¹C₇/¹¹C₃ = 330/165 = 2, we get x¹² = 192 × 2 / (3⁴ × 2⁴) = 384/1296 = 8/27 = (2/3)³ ⇒ x⁴ = 2/3 and x¹⁶ = 16/81. Therefore T₃ = ¹¹C₂ · 3⁹ · 2⁻² · x¹⁶ = 55 × (3⁹/4) × (16/81) = 55 × 4 × 243 = 53460.",
+      "questionImageAsset": "diagrams/m1_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let p ∈ ℝ and S = {z ∈ ℂ : z² + (p + i)z + 2(1 − i) = 0}. If S contains a real number, then ∑ (z ∈ S) (z̄)² is equal to:",
+      "options": [
+        "4 − 2i",
+        "2 + 4i",
+        "4 + 2i",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solution": "Let the real root be α. Separating real and imaginary parts of α² + (p + i)α + 2(1 − i) = 0 gives α² + pα + 2 = 0 and α − 2 = 0 ⇒ α = 2, p = −3. By Vieta's formulas, α + β = −(p + i) = 3 − i ⇒ β = 1 − i. Thus ∑(z̄)² = 2² + (1 + i)² = 4 + (1 + 2i − 1) = 4 + 2i.",
+      "questionImageAsset": "diagrams/m1_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The number of integral values of a, for which one root of the equation x² − 2ax + 2a² − 25 = 0 is less than −1 and the other root is greater than 1, is:",
+      "options": [
+        "5",
+        "4",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solution": "We need f(−1) < 0 and f(1) < 0: 2a² + 2a − 24 < 0 ⇒ −4 < a < 3; 2a² − 2a − 24 < 0 ⇒ −3 < a < 4. Intersection: −3 < a < 3. Integers: −2, −1, 0, 1, 2 → 5 values.",
+      "questionImageAsset": "diagrams/m1_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let the lines L₁ : (x−1)/1 = (y−1)/2 = (z−1)/λ and L₂ : (x−1)/2 = (y−4)/1 = (z−1)/(−2) intersect at the point P. If A and B are the points (1, 1, 1) and (1, 4, 1) respectively, then the square of the area of the triangle PAB is:",
+      "options": [
+        "36",
+        "18",
+        "72",
+        "9"
+      ],
+      "correctAnswer": "B",
+      "solution": "Comparing x and y coordinates of L₁(t) and L₂(s): 1 + t = 1 + 2s and 1 + 2t = 4 + s ⇒ t = 2s and 3s = 3 ⇒ s = 1, t = 2. Hence P = (3, 5, −1) (with λ = −1). Now AB⃗ = (0, 3, 0) and AP⃗ = (2, 4, −2), so AB⃗ × AP⃗ = (−6, 0, −6). Therefore (Area)² = |AB⃗ × AP⃗|²/4 = (36 + 0 + 36)/4 = 18.",
+      "questionImageAsset": "diagrams/m1_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The value of the integral ∫₋₁¹ [(x⁴ + 2|x|³ + 2|x| + 1) / ((x² + 1)(1 + eˣ))] dx is:",
+      "options": [
+        "π/2 + 1/3 + ln 2",
+        "π/2 − 2/3",
+        "π/2 + 1/3",
+        "π + 2/3"
+      ],
+      "correctAnswer": "C",
+      "solution": "Using King's property, numerator is even, so I = ∫₀¹ (x⁴ + 2x³ + 2x + 1)/(x² + 1) dx = ∫₀¹ (x² − 1 + 2x + 2/(x²+1)) dx = [x³/3 − x + x² + 2 tan⁻¹x]₀¹ = 1/3 + π/2.",
+      "questionImageAsset": "diagrams/m1_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let C be the circle inscribed in the triangle formed by the lines y = 0, x = 6 and 4x − 3y = 0. Then the maximum distance of a point on C from the origin is:",
+      "options": [
+        "2√5",
+        "2√5 − 2",
+        "6",
+        "2√5 + 2"
+      ],
+      "correctAnswer": "D",
+      "solution": "The triangle bounded by y = 0, x = 6, and 4x − 3y = 0 has vertices (0, 0), (6, 0), and (6, 8), with side lengths 6, 8, and 10 (right-angled at (6, 0)). Inradius r = (6 + 8 − 10)/2 = 2, and incentre I = (6 − 2, 2) = (4, 2). Distance from origin OI = √(4² + 2²) = 2√5. Maximum distance of a point on the incircle from the origin = OI + r = 2√5 + 2.",
+      "questionImageAsset": "diagrams/m1_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let a₁, a₂, ..., a₁₂ be a G.P. of positive terms. If the sum of its first six terms is 21 and the sum of its last six terms is 1344, then a₁ + a₃ + a₅ + ... + a₁₁ is equal to:",
+      "options": [
+        "341",
+        "1365",
+        "910",
+        "455"
+      ],
+      "correctAnswer": "D",
+      "solution": "Sum of last six terms / sum of first six terms = r⁶ = 1344/21 = 64 ⇒ r = 2 (positive terms). From a₁(2⁶ − 1)/(2 − 1) = 21 ⇒ a₁ = 21/63 = 1/3. The sum of odd-indexed terms a₁ + a₃ + … + a₁₁ = a₁(r¹² − 1)/(r² − 1) = (1/3)(4095/3) = 455.",
+      "questionImageAsset": "diagrams/m1_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let x = x(y) be the solution of the differential equation dx = 2y(y² − x) dy, with x(0) = 0. Let α = e·x(1). Then the area of the region bounded by the parabola y² = 4αx and the line y = 2αx − 4α is equal to:",
+      "options": [
+        "9/e",
+        "18",
+        "9",
+        "32/3"
+      ],
+      "correctAnswer": "C",
+      "solution": "Rewriting as dx/dy + 2yx = 2y³, the integrating factor is e^(y²). Solving gives x·e^(y²) = ∫2y³e^(y²) dy = (y² − 1)e^(y²) + C. With x(0) = 0 ⇒ C = 1, so x = y² − 1 + e^(−y²). Thus x(1) = 1/e ⇒ α = e·x(1) = 1. The parabola y² = 4x and line y = 2x − 4 intersect at y = −2 and y = 4. Area = ∫₋₂⁴ [(y + 4)/2 − y²/4] dy = [y²/4 + 2y − y³/12]₋₂⁴ = (4 + 8 − 16/3) − (1 − 4 + 2/3) = 9.",
+      "questionImageAsset": "diagrams/m1_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let a⃗ = 2î − ĵ + 2k̂ and b⃗ = î + 2ĵ − 2k̂. Let c⃗ be a vector such that |c⃗| = √5, |c⃗ − a⃗| = √10 and |c⃗ − b⃗| = √14. Then |2a⃗ − b⃗ + c⃗|² is equal to:",
+      "options": [
+        "58",
+        "74",
+        "82",
+        "66"
+      ],
+      "correctAnswer": "B",
+      "solution": "We have |a⃗|² = 9, |b⃗|² = 9, and a⃗·b⃗ = 2 − 2 − 4 = −4. From |c⃗ − a⃗|² = 10 ⇒ 5 − 2a⃗·c⃗ + 9 = 10 ⇒ a⃗·c⃗ = 2. From |c⃗ − b⃗|² = 14 ⇒ 5 − 2b⃗·c⃗ + 9 = 14 ⇒ b⃗·c⃗ = 0. Therefore |2a⃗ − b⃗ + c⃗|² = 4|a⃗|² + |b⃗|² + |c⃗|² − 4a⃗·b⃗ + 4a⃗·c⃗ − 2b⃗·c⃗ = 36 + 9 + 5 − 4(−4) + 4(2) − 0 = 74.",
+      "questionImageAsset": "diagrams/m1_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let P(x) be a polynomial of degree 2 such that P(x) + P(x − 1) = 2x² − 2x + 5 for all x ∈ ℝ. Then the value of ∑ (n = 1 to 10) P(n) is equal to:",
+      "options": [
+        "405",
+        "305",
+        "710",
+        "387"
+      ],
+      "correctAnswer": "A",
+      "solution": "Let P(x) = ax² + bx + c. Then P(x) + P(x − 1) = 2ax² + (2b − 2a)x + (a − b + 2c) = 2x² − 2x + 5. Comparing coefficients: a = 1, b = 0, c = 2, so P(x) = x² + 2. Therefore ∑(n = 1 to 10) P(n) = (10·11·21)/6 + 2·10 = 385 + 20 = 405.",
+      "questionImageAsset": "diagrams/m1_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If ∑ (k = 1 to n) aₖ = 2n² + n + 3, n ≥ 1, then ∑ (r = 3 to 12) (2aᵣ₊₁ − aᵣ₋₂) is equal to:",
+      "options": [
+        "450",
+        "444",
+        "453",
+        "447"
+      ],
+      "correctAnswer": "D",
+      "solution": "Sₙ = 2n² + n + 3 gives a₁ = S₁ = 6, and for n ≥ 2, aₙ = Sₙ − Sₙ₋₁ = 4n − 1. Now ∑(r = 3 to 12) 2aᵣ₊₁ = 2∑(k = 4 to 13)(4k − 1) = 2 × [10 × (15 + 51)/2] = 660. Also ∑(r = 3 to 12) aᵣ₋₂ = a₁ + ∑(k = 2 to 10)(4k − 1) = 6 + [9 × (7 + 39)/2] = 6 + 207 = 213. Difference = 660 − 213 = 447.",
+      "questionImageAsset": "diagrams/m1_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let f : (0, 2] → ℝ be a differentiable function such that f(x) = 3 + ∫₁ˣ [(f(t))² − 1] / [t(t + 1)] dt. Then f(2) + f'(2) is equal to ______.",
+      "options": [],
+      "correctAnswer": "65",
+      "solution": "Differentiating gives f'(x) = (f(x)² − 1)/[x(x + 1)], so df/(f² − 1) = [1/x − 1/(x + 1)] dx. Integrating: ½ ln|(f − 1)/(f + 1)| = ln(x/(x + 1)) + C. Using f(1) = 3 gives ½ ln(1/2) = ln(1/2) + C ⇒ C = ½ ln 2. Thus (f − 1)/(f + 1) = 2x²/(x + 1)², which solves to f(x) = (3x² + 2x + 1)/(1 + 2x − x²) (smooth on (0, 2] since 1 + 2x − x² > 0 there). At x = 2: f(2) = 17/1 = 17 and f'(2) = (17² − 1)/(2 × 3) = 288/6 = 48. Hence f(2) + f'(2) = 17 + 48 = 65.",
+      "questionImageAsset": "diagrams/m1_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If the image of the point P(1, a, 3) in the line (x − 2)/1 = (y − 1)/1 = z/1 lies in the xz-plane, then a is equal to ______.",
+      "options": [],
+      "correctAnswer": "8",
+      "solution": "Any point M on the line is (2 + t, 1 + t, t). Vector PM⃗ = (1 + t, 1 + t − a, t − 3) is perpendicular to direction vector (1, 1, 1), so (1 + t) + (1 + t − a) + (t − 3) = 0 ⇒ 3t = a + 1. The image Q = 2M − P lies in the xz-plane, so Q_y = 2(1 + t) − a = 0 ⇒ 2 + 2(a + 1)/3 − a = 0 ⇒ 6 + 2a + 2 − 3a = 0 ⇒ a = 8 (with t = 3, M = (5, 4, 3), Q = (9, 0, 3)).",
+      "questionImageAsset": "diagrams/m1_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "The number of 5-digit numbers, formed using the digits 1, 2, 3, 4, 5, 6 without repetition, which are greater than the number obtained by reversing their digits, is ______.",
+      "options": [],
+      "correctAnswer": "360",
+      "solution": "Total 5-digit numbers formed using {1, 2, 3, 4, 5, 6} without repetition = ⁶P₅ = 720. Since all digits are distinct, no number is a palindrome, so every number pairs with a distinct reverse (one strictly larger than the other). Thus exactly 720/2 = 360 numbers are greater than their reverse.",
+      "questionImageAsset": "diagrams/m1_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let A = [[3α, α+1, −1], [2α, α−1, 1], [1, 2, 2]], where α is a real root of the equation 2x² − 18x − 3 = 0. If det(adj(3A²) adj(3A⁴) adj(A⁶)) = 9ᵏ, then the value of k is ______.",
+      "options": [],
+      "correctAnswer": "18",
+      "solution": "Expanding det(A) along row 1: 3α[2(α − 1) − 2] − (α + 1)(4α − 1) − 1[4α − (α − 1)] = 6α² − 12α − (4α² + 3α − 1) − (3α + 1) = 2α² − 18α. Since α satisfies 2α² − 18α − 3 = 0, det(A) = 3. For a 3×3 matrix, |adj(cAᵐ)| = (c³|A|ᵐ)² = c⁶|A|²ᵐ. Thus |adj(3A²)|·|adj(3A⁴)|·|adj(A⁶)| = (3⁶·3⁴)(3⁶·3⁸)(3¹²) = 3^(10+14+12) = 3³⁶ = 9¹⁸ ⇒ k = 18.",
+      "questionImageAsset": "diagrams/m1_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let [t] denote the greatest integer less than or equal to t. Then ∫₁¹⁶ ([log₂ x] + [√x]) dx is equal to ______.",
+      "options": [],
+      "correctAnswer": "68",
+      "solution": "Splitting [log₂ x] on [1, 2), [2, 4), [4, 8), [8, 16) gives 0(1) + 1(2) + 2(4) + 3(8) = 34. Splitting [√x] on [1, 4), [4, 9), [9, 16) gives 1(3) + 2(5) + 3(7) = 34. Total integral = 34 + 34 = 68.",
+      "questionImageAsset": "diagrams/m1_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A liquid of initial volume 2 L is enclosed in a cylinder. A piston of cross-sectional area 5 cm² applies an additional force of 1000 N on the liquid, causing its volume to decrease by 1 cm³. The bulk modulus of the liquid is:",
+      "options": [
+        "4 × 10⁹ N m⁻²",
+        "4 × 10⁵ N m⁻²",
+        "4 × 10⁶ N m⁻²",
+        "2 × 10⁶ N m⁻²"
+      ],
+      "correctAnswer": "A",
+      "solution": "ΔP = F/A = 1000/(5 × 10⁻⁴) = 2 × 10⁶ Pa. Volumetric strain ΔV/V = 10⁻⁶/(2 × 10⁻³) = 5 × 10⁻⁴. Bulk modulus B = ΔP/(ΔV/V) = (2 × 10⁶)/(5 × 10⁻⁴) = 4 × 10⁹ N m⁻².",
+      "questionImageAsset": "diagrams/m1_q26.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A right-angled isosceles glass prism has its two mutually perpendicular faces as refracting surfaces. Its refractive index is √2. When immersed in a transparent oil, the angle of minimum deviation for a ray passing through these faces becomes 30°. The refractive index of the oil is:",
+      "options": [
+        "√(2/3)",
+        "√(3/2)",
+        "√3",
+        "2/√3"
+      ],
+      "correctAnswer": "D",
+      "solution": "For a right-angled isosceles prism, A = 90° and δₘ = 30°. Using n_g/n_oil = sin((A + δₘ)/2)/sin(A/2) = sin 60°/sin 45° = (√3/2)/(1/√2) = √(3/2). Given n_g = √2, n_oil = √2 / √(3/2) = 2/√3.",
+      "questionImageAsset": "diagrams/m1_q27.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Three identical point charges +q are initially placed at the vertices of an equilateral triangle of side a. They are displaced by an external agent to lie on a straight line such that the distance between adjacent charges is a. The work done by the external agent to change the configuration is:",
+      "options": [
+        "q² / (8πε₀a)",
+        "−q² / (8πε₀a)",
+        "5q² / (8πε₀a)",
+        "−q² / (4πε₀a)"
+      ],
+      "correctAnswer": "B",
+      "solution": "Initial potential energy Uᵢ = 3kq²/a. In the final linear arrangement (distances a, a, 2a), U_f = kq²(1/a + 1/a + 1/(2a)) = 5kq²/(2a). Work done by external agent W_ext = U_f − Uᵢ = −kq²/(2a) = −q²/(8πε₀a).",
+      "questionImageAsset": "diagrams/m1_q28.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "One mole of an ideal monatomic gas is taken through the process A → B → C shown in the P-V diagram. The temperature of the gas at C is four times its temperature at A. The ratio of the total heat supplied to the gas in the process A → B → C to its internal energy at A is:",
+      "options": [
+        "19/5",
+        "3",
+        "13/3",
+        "5"
+      ],
+      "correctAnswer": "C",
+      "solution": "For 1 mole of monatomic gas, U_A = (3/2)P₀V₀. From the diagram, B is at (2P₀, V₀) so T_B = 2T_A. Since T_C = 4T_A and P_C = 2P₀, V_C = 2V₀. Heat in isochoric process A → B: Q_AB = C_V(T_B − T_A) = (3/2)P₀V₀. Heat in isobaric process B → C: Q_BC = C_P(T_C − T_B) = (5/2)(2P₀V₀) = 5P₀V₀. Total Q = (13/2)P₀V₀. Ratio Q/U_A = (13/2)/(3/2) = 13/3.",
+      "diagramAsset": null,
+      "questionImageAsset": "diagrams/m1_q29.png"
+    },
+    {
+      "number": 30,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A conducting rod of length 70 cm rotates with an angular speed of 10 rad s⁻¹ about an axis perpendicular to the rod, passing through a point 30 cm from one of its ends, in a uniform magnetic field of 0.2 T parallel to the axis. The magnitude of the potential difference between the two ends of the rod is:",
+      "options": [
+        "0.14 V",
+        "0.07 V",
+        "0.50 V",
+        "0.25 V"
+      ],
+      "correctAnswer": "B",
+      "solution": "The axis divides the 70 cm rod into segments l₁ = 0.3 m and l₂ = 0.4 m. Potential difference between the two ends = ½ Bω|l₂² − l₁²| = ½ × 0.2 × 10 × (0.16 − 0.09) = 0.07 V.",
+      "questionImageAsset": "diagrams/m1_q30.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A particle undergoes two successive displacements A⃗ and B⃗ in the xy-plane, where A⃗ = (3î + 4ĵ) m and |B⃗| = 5√2 m. If the net displacement is perpendicular to A⃗, then the magnitude of A⃗ × B⃗ (in m²) is:",
+      "options": [
+        "50",
+        "5",
+        "25√2",
+        "25"
+      ],
+      "correctAnswer": "D",
+      "solution": "Since (A⃗ + B⃗) ⊥ A⃗, we have A⃗·B⃗ = −|A⃗|² = −25. With |A⃗| = 5 and |B⃗| = 5√2, cos θ = −25/(25√2) = −1/√2 ⇒ sin θ = 1/√2. Thus |A⃗ × B⃗| = |A⃗||B⃗| sin θ = 5 × 5√2 × (1/√2) = 25 m².",
+      "questionImageAsset": "diagrams/m1_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A uniform wire of length 2 m and cross-sectional area 1 × 10⁻⁶ m² is suspended vertically from a rigid support. It carries two blocks of mass 5 kg each, one attached at its midpoint and the other at its lower end, as shown in the figure. If Young's modulus of the material of the wire is 2 × 10¹¹ N m⁻², the total elongation of the wire is: (Neglect the mass of the wire and take g = 10 m s⁻²)",
+      "options": [
+        "0.50 mm",
+        "0.75 mm",
+        "1.00 mm",
+        "0.25 mm"
+      ],
+      "correctAnswer": "B",
+      "solution": "The upper 1 m segment supports both blocks (T₁ = 10 × 10 = 100 N) and the lower 1 m segment supports one block (T₂ = 5 × 10 = 50 N). Total elongation ΔL = (T₁L₁ + T₂L₂)/(AY) = (100×1 + 50×1)/(10⁻⁶ × 2 × 10¹¹) = 150/(2 × 10⁵) = 7.5 × 10⁻⁴ m = 0.75 mm.",
+      "diagramAsset": null,
+      "questionImageAsset": "diagrams/m1_q32.png"
+    },
+    {
+      "number": 33,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "For the logic circuit shown in the figure, which statement correctly describes the output Y for all possible combinations of inputs A and B?",
+      "options": [
+        "The output Y is always 0",
+        "The output Y is always 1",
+        "The output Y depends only on A",
+        "The output Y depends only on B"
+      ],
+      "correctAnswer": "C",
+      "solution": "NAND gate output is (A·B)' = A' + B'. OR gate combines this with B to give A' + B' + B = A' + 1 = 1. Final AND gate combines A with 1 to give Y = A·1 = A. Thus the output Y depends only on A.",
+      "diagramAsset": null,
+      "questionImageAsset": "diagrams/m1_q33.png"
+    },
+    {
+      "number": 34,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "An electron in a Bohr orbit of a hydrogen atom has a de Broglie wavelength exactly equal to one-third of the circumference of its orbit. The orbital angular momentum of the electron in this state is:",
+      "options": [
+        "3h/(2π)",
+        "h/(6π)",
+        "h/(3π)",
+        "3h/π"
+      ],
+      "correctAnswer": "A",
+      "solution": "2πr = 3λ ⇒ n = 3. Orbital angular momentum L = nh/(2π) = 3h/(2π).",
+      "questionImageAsset": "diagrams/m1_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Match List-I with List-II and choose the correct answer from the options given below:",
+      "options": [
+        "A-II, B-I, C-III, D-IV",
+        "A-II, B-I, C-IV, D-III",
+        "A-I, B-II, C-III, D-IV",
+        "A-I, B-II, C-IV, D-III"
+      ],
+      "correctAnswer": "B",
+      "solution": "Electric potential V = [W/q] = [ML²T⁻³A⁻¹] (II); Electrical resistance R = [V/I] = [ML²T⁻³A⁻²] (I); Capacitance C = [q/V] = [M⁻¹L⁻²T⁴A²] (IV); Inductance L = [Vt/I] = [ML²T⁻²A⁻²] (III). Hence A-II, B-I, C-IV, D-III.",
+      "tableHeaders": [
+        "List-I",
+        "Quantity",
+        "List-II",
+        "Dimensions"
+      ],
+      "tableRows": [
+        [
+          "A",
+          "Electric potential",
+          "I",
+          "[ML²T⁻³A⁻²]"
+        ],
+        [
+          "B",
+          "Electrical resistance",
+          "II",
+          "[ML²T⁻³A⁻¹]"
+        ],
+        [
+          "C",
+          "Capacitance",
+          "III",
+          "[ML²T⁻²A⁻²]"
+        ],
+        [
+          "D",
+          "Inductance",
+          "IV",
+          "[M⁻¹L⁻²T⁴A²]"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m1_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A uniform tube sealed by a sliding piston contains equal moles of ideal monoatomic and rigid diatomic gases. During an adiabatic expansion, the column length increases from x₁ to x₂, while the absolute temperature changes from T₁ to T₂. The ratio T₁/T₂ is:",
+      "options": [
+        "(x₂/x₁)^(2/5)",
+        "(x₁/x₂)^(1/2)",
+        "(x₂/x₁)^(1/2)",
+        "(x₂/x₁)^(2/3)"
+      ],
+      "correctAnswer": "C",
+      "solution": "For equal moles of monoatomic (C_V = 3R/2) and rigid diatomic (C_V = 5R/2) gases, C_V,mix = (3R/2 + 5R/2)/2 = 2R and γ_mix = 1 + R/C_V,mix = 3/2. For an adiabatic expansion, TV^(γ−1) = constant, and V ∝ x, so T₁/T₂ = (x₂/x₁)^(γ−1) = (x₂/x₁)^(1/2).",
+      "questionImageAsset": "diagrams/m1_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A parallel plate air capacitor of capacitance C is connected to a constant voltage source. The space between its plates is filled with two dielectrics of constants K₁ and K₂, each occupying half the plate area. The new capacitance becomes 4C. If K₂ − K₁ = 4, the ratio of the electrostatic energy densities in the dielectrics of constants K₁ and K₂ is:",
+      "options": [
+        "1 : 2",
+        "1 : 3",
+        "1 : 5",
+        "2 : 3"
+      ],
+      "correctAnswer": "B",
+      "solution": "In parallel across half areas, C_new = C(K₁ + K₂)/2 = 4C ⇒ K₁ + K₂ = 8. With K₂ − K₁ = 4, we get K₁ = 2 and K₂ = 6. Since both dielectrics experience the same electric field E = V/d, energy density u = ½ Kε₀E² gives u₁/u₂ = K₁/K₂ = 2/6 = 1 : 3.",
+      "questionImageAsset": "diagrams/m1_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two stars of equal mass move in circular orbits of radii R and 2R about the centre of a spherical galaxy of uniform mass density. Both orbits lie inside the galaxy. The ratio of the angular momentum of the star in the smaller orbit to that of the star in the larger orbit is:",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/√2",
+        "1/8"
+      ],
+      "correctAnswer": "B",
+      "solution": "Inside a uniform spherical galaxy of density ρ, the gravitational field g(r) = (4/3)πGρr ∝ r. Thus for circular orbits, ω²r = g(r) ⇒ ω = √((4/3)πGρ) is constant (independent of r). Angular momentum L = mωr² ∝ r², so L₁/L₂ = (R/2R)² = 1/4.",
+      "questionImageAsset": "diagrams/m1_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Light of wavelength shorter than the threshold wavelength falls on a metal surface. Consider the following statements about the photoelectric emission:\nA. The incident photon energy is completely absorbed by a single electron.\nB. The maximum kinetic energy of emitted electrons is inversely proportional to incident wavelength.\nC. A part of the photon energy is used to overcome the surface barrier.\nD. Increasing the wavelength of incident light increases the maximum kinetic energy.\nChoose the correct answer from the options given below:",
+      "options": [
+        "A and C only",
+        "A and D only",
+        "B and D only",
+        "B and C only"
+      ],
+      "correctAnswer": "A",
+      "solution": "By Einstein's photoelectric equation, a single photon transfers all its energy to a single electron (A correct); part goes into work function φ₀ (C correct). K_max = hc/λ − φ₀ is NOT purely inversely proportional to λ (B wrong) and decreases with increasing λ (D wrong).",
+      "questionImageAsset": "diagrams/m1_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A closed planar wire loop carrying a steady current I consists of a circular arc of radius R and a straight chord, as shown in the figure. The arc subtends an angle of 240° at the center O. The magnitude of the net magnetic field at O is:",
+      "options": [
+        "(μ₀I / 4πR)(4π/3 + 2/√3)",
+        "(μ₀I / 4πR)(2π/3 + 2√3)",
+        "(μ₀I / 4πR)(4π/3 + 2√3)",
+        "(μ₀I / 4πR)(4π/3 + √3)"
+      ],
+      "correctAnswer": "C",
+      "solution": "Both the chord (carrying current right, above O) and the 240° circular arc (carrying current clockwise around O) produce magnetic fields into the page at O. Arc field: B₁ = (μ₀I/4πR)(4π/3). Chord sits at perpendicular distance d = R cos 60° = R/2 with θ₁ = θ₂ = 60°, giving B₂ = [μ₀I/(4π·R/2)](sin 60° + sin 60°) = (μ₀I/4πR)(2√3). Net field B = (μ₀I/4πR)(4π/3 + 2√3).",
+      "diagramAsset": null,
+      "questionImageAsset": "diagrams/m1_q40.png"
+    },
+    {
+      "number": 41,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A small metal ball falls in an oil tank with a terminal velocity of 12 cm s⁻¹ at room temperature. The oil is then heated such that its coefficient of viscosity becomes 1/3 of its original value, while its density remains practically unchanged. The new terminal velocity of the metal ball in the heated oil is:",
+      "options": [
+        "108 cm s⁻¹",
+        "24 cm s⁻¹",
+        "4 cm s⁻¹",
+        "36 cm s⁻¹"
+      ],
+      "correctAnswer": "D",
+      "solution": "Terminal velocity v_T = 2r²(ρ − σ)g/(9η) is inversely proportional to viscosity η. When η becomes η/3 (with densities unchanged), v_T' = 3 × 12 = 36 cm s⁻¹.",
+      "questionImageAsset": "diagrams/m1_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A sonometer wire of length l and linear mass density μ is stretched under a tension T. Its fundamental frequency matches the fundamental frequency of a closed organ pipe of length L. If the speed of sound in air is v, the required tension T in the wire is:",
+      "options": [
+        "9μl²v² / (4L²)",
+        "4μl²v² / L²",
+        "μl²v² / L²",
+        "μl²v² / (4L²)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Fundamental frequency of sonometer wire f = (1/2l)√(T/μ) equals fundamental frequency of closed organ pipe f = v/(4L). Squaring both sides gives T/(4l²μ) = v²/(16L²) ⇒ T = μl²v²/(4L²).",
+      "questionImageAsset": "diagrams/m1_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "An electromagnetic wave propagates in a medium of refractive index 1.2. If its frequency ranges from 10 MHz to 25 MHz, the corresponding wavelength bandwidth (in m) is: (Take c = 3 × 10⁸ m s⁻¹)",
+      "options": [
+        "20",
+        "18",
+        "15",
+        "35"
+      ],
+      "correctAnswer": "C",
+      "solution": "v = c/1.2 = 2.5 × 10⁸ m/s. λ₁ = v/f₁ = 25 m, λ₂ = v/f₂ = 10 m. Bandwidth Δλ = 25 − 10 = 15 m.",
+      "questionImageAsset": "diagrams/m1_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two point charges Q₁ and Q₂ are placed at points A and B respectively, separated by a distance 2a. O is the midpoint of AB and P is a point on the perpendicular bisector of AB such that OP = √3 a. The resultant electric field at P makes an angle of 60° (measured anticlockwise) with OP, as shown in the figure. The ratio Q₁/Q₂ is:",
+      "options": [
+        "2",
+        "1/2",
+        "−2",
+        "−1/2"
+      ],
+      "correctAnswer": "D",
+      "solution": "AP = BP = √(a² + 3a²) = 2a, and ∠APO = ∠BPO = 30°. Resolving E_P along OP (+x) and perpendicular to OP (+y): E_x = [k/(4a²)](Q₁ + Q₂)cos 30°, E_y = [k/(4a²)](Q₂ − Q₁)sin 30°. Given E_y/E_x = tan 60° = √3 ⇒ (Q₂ − Q₁)/[√3(Q₁ + Q₂)] = √3 ⇒ Q₂ − Q₁ = 3Q₁ + 3Q₂ ⇒ 4Q₁ = −2Q₂ ⇒ Q₁/Q₂ = −1/2.",
+      "diagramAsset": null,
+      "questionImageAsset": "diagrams/m1_q44.png"
+    },
+    {
+      "number": 45,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A small block is projected from the lowest point of a smooth vertical circular track of radius R with a speed √(3gR), as shown in the figure. After travelling along the track, it loses contact and follows a parabolic projectile path. The speed of the block at the highest point of its parabolic path is:",
+      "options": [
+        "√(8gR / 27)",
+        "√(gR / 3)",
+        "√(gR / 9)",
+        "√(gR / 27)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Let θ be the angle of the radius vector above the horizontal when the block loses contact. Height risen h = R(1 + sin θ), so v² = 3gR − 2gR(1 + sin θ) = gR(1 − 2 sin θ). At loss of contact (N = 0), mg sin θ = mv²/R ⇒ sin θ = 1 − 2 sin θ ⇒ sin θ = 1/3 and v = √(gR/3). Since the velocity vector is tangent to the circle (at angle θ to the vertical), its horizontal component equals v sin θ = √(gR/3)·(1/3) = √(gR/27), which is the speed at the highest point of the parabolic path.",
+      "diagramAsset": null,
+      "questionImageAsset": "diagrams/m1_q45.png"
+    },
+    {
+      "number": 46,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A circular coil of mass 200 g, radius 10 cm and 50 turns carries a current of 2 A. It is initially held at rest with its plane parallel to a uniform magnetic field of 0.1 T. The coil is then released and allowed to rotate about a diameter perpendicular to the magnetic field. The initial angular acceleration of the coil immediately after release is Xπ rad s⁻². The value of X is ______.",
+      "options": [],
+      "correctAnswer": "100",
+      "solution": "When the coil plane is parallel to B⃗, torque τ = NIAB = 50 × 2 × π(0.1)² × 0.1 = 0.1π N·m. Moment of inertia of the circular coil about a diameter is I = mR²/2 = 0.2 × (0.1)²/2 = 0.001 kg·m². Initial angular acceleration α = τ/I = 0.1π/0.001 = 100π rad s⁻², so X = 100.",
+      "questionImageAsset": "diagrams/m1_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A soap bubble is blown isothermally to a larger size. The work done in the process is 15 times its initial surface energy. If the initial excess pressure inside the bubble was P₀, the percentage decrease in the excess pressure inside the bubble is ______.",
+      "options": [],
+      "correctAnswer": "75",
+      "solution": "Work done W = U_f − Uᵢ = 15 Uᵢ ⇒ U_f = 16 Uᵢ. Since surface energy U ∝ r², r₂/r₁ = 4. Excess pressure P = 4T/r ∝ 1/r, so P₂ = P₀/4. Percentage decrease = [(P₀ − P₀/4)/P₀] × 100 = 75%.",
+      "questionImageAsset": "diagrams/m1_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "An equiconvex lens of focal length 20 cm is cut into two identical halves by a plane perpendicular to its principal axis. One half is used to form an image of a point object placed 60 cm from its optical centre on the principal axis. The distance of the image from the lens is ______ cm.",
+      "options": [],
+      "correctAnswer": "120",
+      "solution": "Cutting an equiconvex lens (f = 20 cm) perpendicular to its principal axis gives two identical plano-convex lenses, each of focal length f' = 2f = 40 cm. Using 1/v − 1/u = 1/f' with u = −60 cm: 1/v = 1/40 − 1/60 = 1/120 ⇒ v = 120 cm.",
+      "questionImageAsset": "diagrams/m1_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A single slit is illuminated simultaneously by two monochromatic light beams of wavelengths λ₁ = 600 nm and λ₂. The second diffraction minimum of λ₁ coincides exactly with the third diffraction minimum of λ₂ on the screen. The value of λ₂ is ______ nm.",
+      "options": [],
+      "correctAnswer": "400",
+      "solution": "For single-slit diffraction, the nᵗʰ minimum occurs at a sin θ = nλ. Coincidence of 2nd minimum of λ₁ and 3rd minimum of λ₂ gives 2λ₁ = 3λ₂ ⇒ λ₂ = (2 × 600)/3 = 400 nm.",
+      "questionImageAsset": "diagrams/m1_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "From a uniform square plate of mass M and side a, a concentric circular disc of radius a/2 is removed, as shown in the figure. The moment of inertia of the remaining part about an axis lying in its plane, passing through its centre and parallel to one of its edges, is [(x − 3π)/192] Ma². The value of x is ______.",
+      "options": [],
+      "correctAnswer": "16",
+      "solution": "Moment of inertia of square plate about central axis parallel to edge: I_sq = Ma²/12 = 16Ma²/192. Mass of cut disc of radius a/2: m = M·[π(a/2)²]/a² = πM/4. Moment of inertia of disc about its diameter: I_disc = ¼m(a/2)² = πMa²/64 = 3πMa²/192. Remaining I = [(16 − 3π)/192]Ma², so x = 16.",
+      "diagramAsset": null,
+      "questionImageAsset": "diagrams/m1_q50.png"
+    },
+    {
+      "number": 51,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Arrange the following compounds in decreasing order of their reactivity towards nitration with a mixture of conc. HNO₃ and conc. H₂SO₄:\n(A) Aniline (C₆H₅NH₂)  (B) Toluene (C₆H₅CH₃)  (C) Benzene (C₆H₆)  (D) Acetanilide (C₆H₅NHCOCH₃)\nChoose the correct answer from the options given below:",
+      "options": [
+        "(D) > (B) > (C) > (A)",
+        "(D) > (A) > (B) > (C)",
+        "(B) > (D) > (C) > (A)",
+        "(A) > (D) > (B) > (C)"
+      ],
+      "correctAnswer": "A",
+      "solution": "In strongly acidic nitrating mixture (conc. HNO₃ + conc. H₂SO₄), aniline (A) is protonated to the anilinium ion (−NH₃⁺), which is strongly deactivating (−I effect). Acetanilide (D) is not significantly protonated and remains strongly activating (+M of −NHCOCH₃), more so than toluene (B, +I/hyperconjugation of −CH₃). Benzene (C) is unactivated. Hence reactivity order is (D) > (B) > (C) > (A).",
+      "diagramAsset": null,
+      "questionImageAsset": "diagrams/m1_q51.png"
+    },
+    {
+      "number": 52,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "If the minimum uncertainty in the velocity of an electron is equal to its velocity in the first Bohr orbit of hydrogen atom, the minimum uncertainty in its position, in terms of the Bohr radius (a₀), is:",
+      "options": [
+        "2a₀",
+        "a₀/2",
+        "a₀/4",
+        "a₀"
+      ],
+      "correctAnswer": "B",
+      "solution": "In the first Bohr orbit, mva₀ = h/(2π). With minimum velocity uncertainty Δv = v, Heisenberg's uncertainty principle Δx · mΔv = h/(4π) gives Δx = h/(4πmv) = a₀/2.",
+      "questionImageAsset": "diagrams/m1_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Given below are two statements:\nStatement I: In the methyl carbanion (CH₃⁻), the carbon bearing the negative charge is sp³ hybridised.\nStatement II: The ethynyl carbanion (HC≡C⁻) is less stable than the ethyl carbanion (CH₃CH₂⁻).\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctAnswer": "C",
+      "solution": "Methyl carbanion (CH₃⁻) has 3 bond pairs and 1 lone pair (steric number 4), so carbon is sp³ hybridised (Statement I correct). Ethynyl carbanion (HC≡C⁻) has the lone pair in an sp orbital (50% s-character, higher electronegativity), making it much MORE stable than ethyl carbanion (CH₃CH₂⁻, sp³) (Statement II incorrect).",
+      "questionImageAsset": "diagrams/m1_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Given below are four statements regarding the species XeF₂, ClF₃ and I₃⁻:\nA. All three species have sp³d hybridisation at the central atom.\nB. Both XeF₂ and I₃⁻ have a linear shape.\nC. ClF₃ has two lone pairs on the central atom.\nD. The central atom in I₃⁻ has zero lone pairs.\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C and D only",
+        "A, B and C only",
+        "B, C and D only",
+        "A and B only"
+      ],
+      "correctAnswer": "B",
+      "solution": "XeF₂ (2 BP + 3 LP, linear), ClF₃ (3 BP + 2 LP, T-shaped), and I₃⁻ (2 BP + 3 LP, linear) all have steric number 5 and sp³d hybridisation. Thus A, B, and C are correct; D is incorrect because the central iodine in I₃⁻ has 3 lone pairs.",
+      "questionImageAsset": "diagrams/m1_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "One mole of an ideal gas at temperature T and 1 bar is compressed isothermally. Match List-I with List-II and choose the correct answer:",
+      "options": [
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-IV, C-II, D-I",
+        "A-III, B-IV, C-I, D-II",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "correctAnswer": "A",
+      "solution": "V₁ = RT. A: 4(RT − RT/4) = 3RT (IV). B: 2(RT − RT/2) + 4(RT/2 − RT/4) = 2RT (III). C: RT ln 4 (II). D: 2(RT − RT/2) = RT (I). Thus A-IV, B-III, C-II, D-I.",
+      "tableHeaders": [
+        "List-I",
+        "Process",
+        "List-II",
+        "Work done on gas"
+      ],
+      "tableRows": [
+        [
+          "A",
+          "Compression to 4 bar in single stage vs 4 bar",
+          "I",
+          "RT"
+        ],
+        [
+          "B",
+          "Two stages: vs 2 bar then vs 4 bar",
+          "II",
+          "RT logₑ 4"
+        ],
+        [
+          "C",
+          "Reversible compression to 4 bar",
+          "III",
+          "2RT"
+        ],
+        [
+          "D",
+          "Single stage to 2 bar vs 2 bar",
+          "IV",
+          "3RT"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m1_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Consider the following alkenes:\nA. But-1-ene  B. Pent-1-ene  C. But-2-ene  D. 2-Methylbut-2-ene  E. Styrene\nThe number of these alkenes that give a major product having a chiral carbon on reaction with HBr in the absence of peroxide and in the presence of peroxide, respectively, are:",
+      "options": [
+        "4 and 3",
+        "3 and 2",
+        "2 and 4",
+        "4 and 2"
+      ],
+      "correctAnswer": "D",
+      "solution": "Absence of peroxide (Markovnikov): A gives 2-bromobutane (*), B gives 2-bromopentane (*), C gives 2-bromobutane (*), D gives 2-bromo-2-methylbutane (achiral), E gives 1-bromo-1-phenylethane (*) → 4 chiral products. Presence of peroxide (anti-Markovnikov): A gives 1-bromobutane (achiral), B gives 1-bromopentane (achiral), C gives 2-bromobutane (*) (symmetrical alkene), D gives 2-bromo-3-methylbutane (*), E gives 2-bromo-1-phenylethane (achiral) → 2 chiral products. Answer: 4 and 2.",
+      "questionImageAsset": "diagrams/m1_q56.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Arrange the following elements in decreasing order of their first ionisation enthalpies:\n(A) B  (B) Al  (C) Mg  (D) N  (E) O\nChoose the correct answer from the options given below:",
+      "options": [
+        "(E) > (D) > (A) > (C) > (B)",
+        "(D) > (E) > (C) > (A) > (B)",
+        "(D) > (E) > (A) > (C) > (B)",
+        "(D) > (E) > (A) > (B) > (C)"
+      ],
+      "correctAnswer": "C",
+      "solution": "IE₁ order: N (1402) > O (1314) > B (801) > Mg (738) > Al (578) kJ/mol ⇒ (D) > (E) > (A) > (C) > (B).",
+      "questionImageAsset": "diagrams/m1_q57.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Complete hydrolysis of one mole of a linear pentapeptide gives two moles of glycine, two moles of alanine and one mole of valine. The number of different amino acid sequences possible for this pentapeptide is:",
+      "options": [
+        "60",
+        "15",
+        "30",
+        "120"
+      ],
+      "correctAnswer": "C",
+      "solution": "Number of permutations = 5! / (2! × 2! × 1!) = 120 / 4 = 30.",
+      "questionImageAsset": "diagrams/m1_q58.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Given below are statements about the four isomeric amines of molecular formula C₃H₉N:\nA. Two of them give the carbylamine test.\nB. Only one of them gives, with Hinsberg's reagent, a product that is insoluble in alkali.\nC. The isomer that does not react with Hinsberg's reagent is N-methylethanamine.\nD. Two of them liberate nitrogen gas with nitrous acid.\nChoose the correct answer from the options given below:",
+      "options": [
+        "A and D only",
+        "A, B and D only",
+        "B, C and D only",
+        "A, B and C only"
+      ],
+      "correctAnswer": "B",
+      "solution": "Isomers: propan-1-amine (1°), propan-2-amine (1°), N-methylethanamine (2°), N,N-dimethylmethanamine (3°). A true (two 1°), B true (one 2°), C false (3° doesn't react), D true (two 1° liberate N₂). Answer: A, B and D only.",
+      "questionImageAsset": "diagrams/m1_q59.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The oxides CrO, Cr₂O₃ and CrO₃ are, respectively:",
+      "options": [
+        "acidic, amphoteric and basic",
+        "basic, acidic and amphoteric",
+        "amphoteric, basic and acidic",
+        "basic, amphoteric and acidic"
+      ],
+      "correctAnswer": "D",
+      "solution": "Acidic character of transition metal oxides increases with oxidation state: CrO (+2) is basic, Cr₂O₃ (+3) is amphoteric, and CrO₃ (+6) is acidic.",
+      "questionImageAsset": "diagrams/m1_q60.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Given below are two statements:\nStatement I: 1-Chlorobut-2-ene and 3-chlorobut-1-ene on hydrolysis by Sₙ1 mechanism give the same mixture of alcohols.\nStatement II: Both the halides form the same allylic carbocation, which is stabilised by resonance.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctAnswer": "A",
+      "solution": "Both form the resonance-stabilised allylic carbocation [CH₃−CH=CH−CH₂]⁺ ↔ [CH₃−CH⁺−CH=CH₂], yielding the same mixture of alcohols.",
+      "questionImageAsset": "diagrams/m1_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The d-electron configurations of [Co(C₂O₄)₃]³⁻ and [FeF₆]³⁻, respectively, are:",
+      "options": [
+        "t₂g⁴ e_g² and t₂g³ e_g²",
+        "t₂g⁶ e_g⁰ and t₂g³ e_g²",
+        "t₂g⁶ e_g⁰ and t₂g⁵ e_g⁰",
+        "t₂g⁴ e_g² and t₂g⁵ e_g⁰"
+      ],
+      "correctAnswer": "B",
+      "solution": "Co³⁺ (d⁶) with oxalate forms low-spin complex (t₂g⁶ e_g⁰). Fe³⁺ (d⁵) with weak-field F⁻ forms high-spin complex (t₂g³ e_g²).",
+      "questionImageAsset": "diagrams/m1_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Match List-I (reagents added to an aqueous Pb²⁺ salt solution) with List-II (observations):",
+      "options": [
+        "A-III, B-IV, C-II, D-I",
+        "A-III, B-IV, C-I, D-II",
+        "A-IV, B-III, C-I, D-II",
+        "A-IV, B-III, C-II, D-I"
+      ],
+      "correctAnswer": "A",
+      "solution": "Dil. HCl → PbCl₂ white ppt soluble in hot water (A-III). KI → PbI₂ yellow golden spangles on cooling (B-IV). K₂CrO₄ → PbCrO₄ yellow ppt soluble in NaOH (C-II). Dil. H₂SO₄ → PbSO₄ white ppt soluble in ammonium acetate (D-I).",
+      "tableHeaders": [
+        "List-I",
+        "Reagent",
+        "List-II",
+        "Observation"
+      ],
+      "tableRows": [
+        [
+          "A",
+          "Dilute HCl",
+          "I",
+          "White ppt soluble in ammonium acetate"
+        ],
+        [
+          "B",
+          "Potassium iodide",
+          "II",
+          "Yellow ppt soluble in NaOH"
+        ],
+        [
+          "C",
+          "Potassium chromate",
+          "III",
+          "White ppt soluble in hot water"
+        ],
+        [
+          "D",
+          "Dilute H₂SO₄",
+          "IV",
+          "Yellow ppt yielding golden spangles on cooling"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m1_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The decomposition of H₂O₂ follows first-order kinetics. The volume of O₂ gas evolved at different times is given below. The rate constant of the reaction is:",
+      "options": [
+        "(logₑ 2)/40 min⁻¹",
+        "(logₑ 2)/20 min⁻¹",
+        "(1/20) logₑ(4/3) min⁻¹",
+        "(logₑ 2)/10 min⁻¹"
+      ],
+      "correctAnswer": "D",
+      "solution": "k = (1/20) ln(60 / (60 − 45)) = (1/20) ln 4 = (ln 2)/10 min⁻¹.",
+      "tableHeaders": [
+        "Time (min)",
+        "0",
+        "20",
+        "∞"
+      ],
+      "tableRows": [
+        [
+          "Volume of O₂ (mL)",
+          "0",
+          "45",
+          "60"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m1_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "An ideal binary solution is prepared by mixing equal masses of two volatile liquids, A and B. The vapour pressures of pure A and pure B are 100 mm Hg and 250 mm Hg respectively. If the mole fraction of A in the vapour phase in equilibrium with the solution is 0.5, and the molar mass of A is 40 g mol⁻¹, the molar mass of liquid B (in g mol⁻¹) is:",
+      "options": [
+        "100",
+        "80",
+        "60",
+        "16"
+      ],
+      "correctAnswer": "A",
+      "solution": "y_A = y_B = 0.5 ⇒ P°_A n_A = P°_B n_B ⇒ 100(m/40) = 250(m/M_B) ⇒ M_B = 100 g mol⁻¹.",
+      "questionImageAsset": "diagrams/m1_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "A saturated cyclic hydrocarbon X with molecular formula C₉H₁₈ contains a six-membered ring with three methyl substituents. The tertiary and quaternary carbon atoms of the ring are located opposite each other. On treatment of X with Cl₂ in the presence of light, the number of structurally distinct monochloro derivatives formed is:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "D",
+      "solution": "X is 1,1,4-trimethylcyclohexane. Counting structurally (constitutionally) distinct H environments gives 5 sites: (1) C1-methyl (both equivalent), (2) C2/C6 ring CH₂, (3) C3/C5 ring CH₂, (4) C4 tertiary CH, and (5) C4-methyl. Thus 5 structurally distinct monochloro derivatives are formed.",
+      "questionImageAsset": "diagrams/m1_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "A rocket engine burns 700 g of a liquid hydrocarbon fuel C₁₀H₂₀ with 1.92 kg of liquid oxygen. The mass of CO₂ formed and the mass of the fuel left unburnt, respectively, are: (Given: C = 12, H = 1, O = 16)",
+      "options": [
+        "2200 g and 480 g",
+        "2200 g and 140 g",
+        "1760 g and 140 g",
+        "1760 g and 480 g"
+      ],
+      "correctAnswer": "C",
+      "solution": "C₁₀H₂₀ + 15O₂ → 10CO₂ + 10H₂O. Moles fuel = 700/140 = 5; moles O₂ = 1920/32 = 60 (limiting). Fuel reacted = 4 mol (560 g), left = 140 g. CO₂ formed = 40 mol = 1760 g.",
+      "questionImageAsset": "diagrams/m1_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Match List-I (Common name) with List-II (IUPAC name) and choose the correct answer:",
+      "options": [
+        "A-IV, B-II, C-III, D-I",
+        "A-II, B-IV, C-III, D-I",
+        "A-II, B-IV, C-I, D-III",
+        "A-IV, B-II, C-I, D-III"
+      ],
+      "correctAnswer": "B",
+      "solution": "Acrolein = Prop-2-enal (A-II); Isobutyraldehyde = 2-Methylpropanal (B-IV); Ethyl methyl ketone = Butan-2-one (C-III); Methyl isobutyl ketone = 4-Methylpentan-2-one (D-I).",
+      "tableHeaders": [
+        "List-I",
+        "Common name",
+        "List-II",
+        "IUPAC name"
+      ],
+      "tableRows": [
+        [
+          "A",
+          "Acrolein",
+          "I",
+          "4-Methylpentan-2-one"
+        ],
+        [
+          "B",
+          "Isobutyraldehyde",
+          "II",
+          "Prop-2-enal"
+        ],
+        [
+          "C",
+          "Ethyl methyl ketone",
+          "III",
+          "Butan-2-one"
+        ],
+        [
+          "D",
+          "Methyl isobutyl ketone",
+          "IV",
+          "2-Methylpropanal"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m1_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The molar solubility of a sparingly soluble hydroxide M(OH)₂ is x in 0.1 M M(NO₃)₂ solution and y in 0.1 M NaOH solution. If x and y are negligible compared to 0.1, the value of x²/y (in mol L⁻¹) is:",
+      "options": [
+        "0.25",
+        "0.1",
+        "40",
+        "0.025"
+      ],
+      "correctAnswer": "D",
+      "solution": "K_sp = 0.1(2x)² = 0.4x² and K_sp = y(0.1)² = 0.01y. Thus 0.4x² = 0.01y ⇒ x²/y = 0.025 mol L⁻¹.",
+      "questionImageAsset": "diagrams/m1_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Given below are two statements:\nStatement I: The violet colour in the sodium nitroprusside test for sulphide ion is due to a complex in which iron is in the +2 oxidation state.\nStatement II: When the gas evolved from a sulphide with dilute H₂SO₄ is passed through acidified K₂Cr₂O₇ solution, sulphur dioxide is formed.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctAnswer": "C",
+      "solution": "Violet complex is Na₄[Fe(CN)₅NOS] where Fe is +2 (Statement I true). H₂S + acidified K₂Cr₂O₇ forms colloidal sulphur (S), NOT SO₂ (Statement II false).",
+      "questionImageAsset": "diagrams/m1_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "For the reaction A(g) ⇌ B(g) + C(g), Kₚ at 300 K is 1/3 and ΔH° = 5.478 kJ mol⁻¹. Assuming ΔH° and ΔS° do not change with temperature, the reaction becomes spontaneous under standard conditions above ______ K. (Nearest integer) (Given: R = 8.3 J K⁻¹ mol⁻¹, logₑ 3 = 1.1)",
+      "options": [],
+      "correctAnswer": "600",
+      "solution": "ΔG° = −RT ln Kₚ = 300 × 8.3 × 1.1 = 2739 J. ΔS° = (5478 − 2739)/300 = 9.13 J/K·mol. Spontaneous above T = ΔH°/ΔS° = 5478/9.13 = 600 K.",
+      "questionImageAsset": "diagrams/m1_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "Consider the following electrochemical cell at 298 K:\nPt | H₂(g)(1 bar) | HA(aq, 0.04 M) || HCl(aq, 0.2 M) | H₂(g)(1 bar) | Pt\nIf the EMF of the cell is 0.118 V, the percentage dissociation of the weak monoprotic acid HA is ______. (Nearest integer) (Given: 2.303RT/F = 0.059 V)",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "0.118 = 0.059 log(0.2 / [H⁺]_anode) ⇒ log(0.2/[H⁺]) = 2 ⇒ [H⁺] = 0.002 M. α = 0.002/0.04 = 0.05 = 5%.",
+      "questionImageAsset": "diagrams/m1_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "An aqueous solution contains 1 mmol each of the octahedral cobalt(III) complexes CoCl₃·6NH₃, CoCl₃·5NH₃, CoCl₃·4NH₃ and CoCl₃·3NH₃. On treatment with excess of AgNO₃ solution, x mmol of AgCl is precipitated. The total number of millimoles of cations and anions present in the original solution is y. The value of x + y is ______.",
+      "options": [],
+      "correctAnswer": "15",
+      "solution": "The four complexes (1 mmol each) dissociate as: [Co(NH₃)₆]Cl₃ → 1 cation + 3 Cl⁻ (3 mmol AgCl, 4 mmol ions); [Co(NH₃)₅Cl]Cl₂ → 1 cation + 2 Cl⁻ (2 mmol AgCl, 3 mmol ions); [Co(NH₃)₄Cl₂]Cl → 1 cation + 1 Cl⁻ (1 mmol AgCl, 2 mmol ions); [Co(NH₃)₃Cl₃] → neutral complex (0 mmol AgCl, 0 mmol ions). Thus x = 3 + 2 + 1 + 0 = 6, y = 4 + 3 + 2 + 0 = 9, and x + y = 6 + 9 = 15.",
+      "questionImageAsset": "diagrams/m1_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "0.20 g of an organic compound X on estimation of sulphur by Carius method gave 0.3495 g of BaSO₄. Another 0.20 g of X, on estimation of nitrogen by Kjeldahl's method, gave ammonia that exactly neutralised 15 mL of 0.1 M H₂SO₄. The ratio of the number of nitrogen atoms to the number of sulphur atoms in X is ______. (Given: molar mass of BaSO₄ = 233 g mol⁻¹)",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "Moles S = 0.3495/233 = 1.5 mmol. Moles N = 2 × 15 × 0.1 = 3.0 mmol. Ratio N : S = 3.0 : 1.5 = 2.",
+      "questionImageAsset": "diagrams/m1_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "For a reaction, the graph of ln k versus 1/T is given below. The enthalpy change (ΔH) of the reaction is −30 kJ mol⁻¹. The activation energy of the reverse reaction is ______ kJ mol⁻¹. (Nearest integer) (Given: R = 8.314 J K⁻¹ mol⁻¹)",
+      "options": [],
+      "correctAnswer": "80",
+      "solution": "Slope = −E_a,f / R = (8 − 20)/(0.003 − 0.001) = −6000 K ⇒ E_a,f ≈ 50 kJ/mol. Since ΔH = E_a,f − E_a,r = −30 ⇒ E_a,r = 50 + 30 = 80 kJ/mol.",
+      "diagramAsset": null,
+      "questionImageAsset": "diagrams/m1_q75.png"
+    }
+  ]
+}

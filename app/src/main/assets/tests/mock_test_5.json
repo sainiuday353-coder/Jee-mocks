@@ -1,0 +1,1165 @@
+{
+  "id": "mock_test_5",
+  "title": "Mock Test 5",
+  "sourceLabel": "Mock Test Paper 1 (75 Qs)",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The position of a particle in the x–y plane is described by the variables x = at³ and y = 2at. Then the acceleration of the particle is:",
+      "options": [
+        "6a at t = 0",
+        "6a at t = 1",
+        "3a at t = 0",
+        "3a at t = 1"
+      ],
+      "correctAnswer": "B",
+      "solution": "vₓ = dx/dt = 3at², aₓ = 6at; vᵧ = 2a, aᵧ = 0. Net acceleration a = 6at, which equals 6a at t = 1.",
+      "questionImageAsset": "diagrams/m5_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Which of the following options may be the correct estimate of the mean free path of gas particles? [n: number of gas particles per unit volume, d: diameter]",
+      "options": [
+        "λ = 1/(d²n²)",
+        "λ = n²d/√2",
+        "λ = nd²/√2",
+        "λ = 1/(√2 n d²)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Dimensionally, [n] = L⁻³ and [d] = L. So [1/(√2 n d²)] = L³ · L⁻² = L.",
+      "questionImageAsset": "diagrams/m5_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The SI unit of Magnetic Permeability is:",
+      "options": [
+        "A m⁻¹",
+        "A m⁻²",
+        "H m⁻¹",
+        "H m⁻²"
+      ],
+      "correctAnswer": "C",
+      "solution": "Magnetic permeability μ = B/H has SI unit Henry per metre (H m⁻¹) or N A⁻².",
+      "questionImageAsset": "diagrams/m5_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If T is the total time of flight of a projectile and H is the maximum height attained by it from the point of projection, then H/T will be: (u = projection velocity, θ = projection angle)",
+      "options": [
+        "(1/2) u sin θ",
+        "(1/4) u sin θ",
+        "u sin θ",
+        "2u sin θ"
+      ],
+      "correctAnswer": "B",
+      "solution": "H/T = [u² sin²θ / (2g)] / [2u sin θ / g] = (1/4) u sin θ.",
+      "questionImageAsset": "diagrams/m5_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two particles are projected simultaneously from level ground separated by horizontal distance x in the same horizontal direction: the left particle with speed u₁ at angle θ₁ and the right particle with speed u₂ at angle θ₂ (θ₂ > θ₁). They may collide after a time:",
+      "options": [
+        "(x sin θ₂) / u₁",
+        "(x sin θ₂) / u₂",
+        "(x sin θ₂) / [u₁ sin(θ₂ − θ₁)]",
+        "(x sin θ₂) / [u₂ sin(θ₂ − θ₁)]"
+      ],
+      "correctAnswer": "C",
+      "solution": "For vertical positions to remain equal, u₁ sin θ₁ = u₂ sin θ₂ ⇒ u₂ = u₁ sin θ₁ / sin θ₂. Relative horizontal closing speed = u₁ cos θ₁ − u₂ cos θ₂ = u₁[sin θ₂ cos θ₁ − sin θ₁ cos θ₂]/sin θ₂ = u₁ sin(θ₂ − θ₁)/sin θ₂. Hence collision time t = x sin θ₂ / [u₁ sin(θ₂ − θ₁)].",
+      "questionImageAsset": "diagrams/m5_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If a body of mass m is moving on a rough horizontal surface of coefficient of kinetic friction μ, the net electromagnetic force exerted by the surface on the body is:",
+      "options": [
+        "mg√(1 + μ²)",
+        "μmg",
+        "mg",
+        "mg√(1 − μ²)"
+      ],
+      "correctAnswer": "A",
+      "solution": "Contact force (electromagnetic) = √(N² + fₖ²) = √((mg)² + (μmg)²) = mg√(1 + μ²).",
+      "questionImageAsset": "diagrams/m5_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "An electric fan has blades of length 30 cm as measured from the axis of rotation. If the fan is rotating at 1200 r.p.m., the acceleration of a point on the tip of the blade is about:",
+      "options": [
+        "1600 m/s²",
+        "4740 m/s²",
+        "2370 m/s²",
+        "5055 m/s²"
+      ],
+      "correctAnswer": "B",
+      "solution": "f = 1200/60 = 20 rps, ω = 40π rad/s. a = ω²r = (40π)² × 0.30 ≈ 4737 ≈ 4740 m/s².",
+      "questionImageAsset": "diagrams/m5_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A block of mass m is taken slowly from bottom A to top B along a quarter-circular arc of radius R (center O) under the action of a constant horizontal force F (directed toward the right). Work done by this force is:",
+      "options": [
+        "FR",
+        "(π/2)FR",
+        "FR/√2",
+        "FR/4"
+      ],
+      "correctAnswer": "A",
+      "solution": "Since F is constant and horizontal, W = F · dₓ = FR cos 0° + FR cos 90° = FR.",
+      "questionImageAsset": "diagrams/m5_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A monkey of mass 20 kg rides on a 40 kg trolley moving with constant speed of 8 m/s along a horizontal track. If the monkey jumps vertically (with zero horizontal velocity relative to the ground) to grab the overhanging branch of a tree, the speed of the trolley after the monkey has jumped off is:",
+      "options": [
+        "8 m/s",
+        "1 m/s",
+        "4 m/s",
+        "12 m/s"
+      ],
+      "correctAnswer": "D",
+      "solution": "By conservation of horizontal momentum: (20 + 40) × 8 = 40V + 20 × 0 ⇒ V = 480 / 40 = 12 m/s.",
+      "questionImageAsset": "diagrams/m5_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A rod of mass m hinged at one end is free to rotate in a horizontal plane. A small bullet of mass m/4 travelling with speed u hits the rod perpendicularly and attaches to it at its centre. Find the angular speed of rotation of the rod just after the bullet hits the rod. [length of rod = l]",
+      "options": [
+        "(6/19)(u/l)",
+        "(6/13)(u/l)",
+        "(3/19)(u/l)",
+        "(3/13)(u/l)"
+      ],
+      "correctAnswer": "A",
+      "solution": "Lᵢ = (m/4)u(l/2) = mul/8. I = m l²/3 + (m/4)(l/2)² = (19/48)ml². Conserving angular momentum: mul/8 = (19/48)ml²ω ⇒ ω = (6/19)(u/l).",
+      "questionImageAsset": "diagrams/m5_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If R is the radius of the earth and g is the acceleration due to gravity on the earth's surface, the mean density of the earth is:",
+      "options": [
+        "4πG/(3gR)",
+        "3πR/(4gG)",
+        "3g/(4πRG)",
+        "Rg/(12G)"
+      ],
+      "correctAnswer": "C",
+      "solution": "g = G(4/3 πR³ ρ)/R² = (4/3)πRGρ ⇒ ρ = 3g/(4πRG).",
+      "questionImageAsset": "diagrams/m5_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A particle is oscillating according to the equation X = 7 cos(0.5 πt), where t is in seconds. The point moves from the position of equilibrium to maximum displacement in time:",
+      "options": [
+        "4.0 seconds",
+        "2.0 seconds",
+        "1.0 seconds",
+        "0.5 seconds"
+      ],
+      "correctAnswer": "C",
+      "solution": "ω = 0.5π = 2π/T ⇒ T = 4 s. Time from equilibrium to extreme = T/4 = 1.0 s.",
+      "questionImageAsset": "diagrams/m5_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A metal wire of length L, area of cross section A and Young's modulus Y behaves as a spring of spring constant k given by:",
+      "options": [
+        "k = YA/L",
+        "k = 2YA/L",
+        "k = YA/(2L)",
+        "k = YL/A"
+      ],
+      "correctAnswer": "A",
+      "solution": "Y = (F/A)/(x/L) ⇒ F = (YA/L)x. Comparing with F = kx gives k = YA/L.",
+      "questionImageAsset": "diagrams/m5_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A vessel of total liquid height H has a slanted side wall. A point P on the slanted wall is at height h above the bottom of the vessel, where liquid density is ρ. The normal thrust per unit area on the wall at point P is:",
+      "options": [
+        "hρg",
+        "(H − h)ρg",
+        "(H − h)ρg cos θ",
+        "Hρg"
+      ],
+      "correctAnswer": "B",
+      "solution": "Liquid pressure acts normal to the wall and equals depth × ρg = (H − h)ρg.",
+      "questionImageAsset": "diagrams/m5_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Four point charges are placed in a straight line: +40 μC, then 40 cm away +10 μC, then 20 cm away −10 μC, then 20 cm away q₀. What should be the value of q₀ such that the +10 μC charge is in equilibrium?",
+      "options": [
+        "−80 μC",
+        "+40 μC",
+        "+80 μC",
+        "−20 μC"
+      ],
+      "correctAnswer": "C",
+      "solution": "Forces on +10 μC: from +40 μC (+x) = 22.5 N; from −10 μC (+x) = 22.5 N; from q₀ (−x) = k(10×10⁻⁶)q₀/(0.40)² = (9/16)×10⁶ q₀. Equating gives q₀ = +80 μC.",
+      "questionImageAsset": "diagrams/m5_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A conducting loop of resistance R and radius r has its centre at the origin of the coordinate system in a uniform magnetic field of induction B along x-axis. When it is rotated about y-axis through 90°, the net charge flown in the loop is directly proportional to:",
+      "options": [
+        "R⁻¹",
+        "R",
+        "r²",
+        "r"
+      ],
+      "correctAnswer": "C",
+      "solution": "By Faraday’s law, induced charge q = ΔΦ / R = Bπr² / R. Therefore q is directly proportional to r² (and B, and inversely proportional to R).",
+      "questionImageAsset": "diagrams/m5_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In copper, each copper atom releases one electron. If a current of 1.1 A is flowing in the copper wire of uniform cross-sectional area of diameter 1 mm, then drift velocity of electrons will approximately be: (Density of copper = 9 × 10³ kg/m³, Atomic weight of copper = 63)",
+      "options": [
+        "10.3 mm/s",
+        "0.1 mm/s",
+        "0.2 mm/s",
+        "0.2 cm/s"
+      ],
+      "correctAnswer": "B",
+      "solution": "n = (N_A · ρ)/M ≈ 0.86 × 10²⁹ m⁻³. A = π(0.5×10⁻³)² = 7.85 × 10⁻⁷ m². v_d = I/(neA) ≈ 0.1 mm/s.",
+      "questionImageAsset": "diagrams/m5_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A wire carrying current i forms a circular arc of radius R subtending an angle θ (in radians) at the centre, with two semi-infinite straight tangential extensions going away from the ends. For the magnetic field to be zero at the centre of the circle, θ must be:",
+      "options": [
+        "1 radian",
+        "2 radian",
+        "π radian",
+        "2π radian"
+      ],
+      "correctAnswer": "B",
+      "solution": "Opposing field from arc = μ₀iθ/(4πR) balances two semi-infinite straight wires = 2 × μ₀i/(4πR). Hence θ = 2 radians.",
+      "questionImageAsset": "diagrams/m5_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "When a clock is viewed in a mirror, the needles exhibit a time which appears to be 08:20. Then the actual time will be:",
+      "options": [
+        "04:40",
+        "03:40",
+        "08:20",
+        "03:20"
+      ],
+      "correctAnswer": "B",
+      "solution": "Actual time = 11:60 − 08:20 = 03:40.",
+      "questionImageAsset": "diagrams/m5_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The value of angular momentum for He⁺ ion in the first Bohr orbit is:",
+      "options": [
+        "h/(2π)",
+        "4 × h/(2π)",
+        "2 × h/(2π)",
+        "nothing can be said"
+      ],
+      "correctAnswer": "A",
+      "solution": "By Bohr's quantization rule, L = nh/(2π). For n = 1, L = h/(2π).",
+      "questionImageAsset": "diagrams/m5_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "²³Ne decays to ²³Na by negative beta emission. Mass of ²³Ne is 22.994465 amu and mass of ²³Na is 22.989768 amu. The maximum kinetic energy of emitted electrons neglecting the kinetic energy of recoiling product nucleus is ______ MeV. (Nearest integer)",
+      "options": [],
+      "correctAnswer": "4",
+      "solution": "Mass defect Δm = 22.994465 − 22.989768 = 0.004697 amu. Q-value = 0.004697 × 931.5 ≈ 4.375 MeV, which rounds to 4 MeV.",
+      "questionImageAsset": "diagrams/m5_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "If photons of ultraviolet light of energy 12 eV are incident on a metal surface of work function 4 eV, then the stopping potential (in eV equivalent volts) will be ______.",
+      "options": [],
+      "correctAnswer": "8",
+      "solution": "eVₛ = hν − W = 12 eV − 4 eV = 8 eV ⇒ Vₛ = 8 V.",
+      "questionImageAsset": "diagrams/m5_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A light ray is entering from one medium (refractive index 5/3) to another medium at an angle of incidence 30°. The angle of refraction in the other medium is sin⁻¹(5/6). Then the increase in angle of incidence (in degrees) required so that the ray is totally internally reflected back into the same medium is ______.",
+      "options": [],
+      "correctAnswer": "7",
+      "solution": "(5/3) sin 30° = n₂ (5/6) ⇒ n₂ = 1. Critical angle: sin C = 1/(5/3) = 3/5 ⇒ C = 37°. Required increase = 37° − 30° = 7°.",
+      "questionImageAsset": "diagrams/m5_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "Two plates A and B of a parallel plate capacitor each have area S = 5 × 10⁻³ m² and separation d = 8.85 mm. Plate A has positive charge q₁ = 10⁻¹⁰ C and Plate B has charge q₂ = +2 × 10⁻¹⁰ C. The magnitude of charge induced on the inner face of plate B due to plate A is ______ × 10⁻¹¹ C.",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "Inner facing charges are (q₁ − q₂)/2 and (q₂ − q₁)/2 = ±(10⁻¹⁰)/2 = ±5 × 10⁻¹¹ C.",
+      "questionImageAsset": "diagrams/m5_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A plane loop is shaped as a figure-8 of two circular loops with radii a = 20 cm and b = 10 cm placed in a uniform time-varying magnetic field B = B₀ sin ωt, where B₀ = 10 mT and ω = 100 rad/s. If its resistance per unit length is 50 × 10⁻³ Ω/m and inductance is negligible, the amplitude of current induced in the loop is ______ A.",
+      "options": [],
+      "correctAnswer": "1",
+      "solution": "Net flux φ = π(a² − b²)B₀ sin ωt. Peak emf = π(a² − b²)B₀ω. R = ρ × 2π(a + b). Thus iₘₐₓ = (a − b)B₀ω / (2ρ) = (0.1 × 0.01 × 100)/(2 × 0.05) = 1 A.",
+      "questionImageAsset": "diagrams/m5_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "At 25°C and 1 atm pressure, the enthalpy of combustion of benzene (l) and acetylene (g) are −3268 kJ mol⁻¹ and −1300 kJ mol⁻¹, respectively. The change in enthalpy for the reaction 3 C₂H₂(g) → C₆H₆(l) is:",
+      "options": [
+        "+324 kJ mol⁻¹",
+        "+632 kJ mol⁻¹",
+        "−632 kJ mol⁻¹",
+        "−732 kJ mol⁻¹"
+      ],
+      "correctAnswer": "C",
+      "solution": "ΔH = 3 × ΔH_c(C₂H₂) − ΔH_c(C₆H₆) = 3(−1300) − (−3268) = −3900 + 3268 = −632 kJ mol⁻¹.",
+      "questionImageAsset": "diagrams/m5_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following options of species have identical shapes?",
+      "options": [
+        "BeCl₂, XeF₂, CO₂",
+        "PF₅, IF₅, IF₇",
+        "BF₃, NH₃, PCl₃",
+        "CF₄, SF₄, XeF₄"
+      ],
+      "correctAnswer": "A",
+      "solution": "BeCl₂ (sp), XeF₂ (sp³d with 3 LP), and CO₂ (sp) are all linear in shape.",
+      "questionImageAsset": "diagrams/m5_q32.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Isobutyraldehyde [(CH₃)₂CH−CHO] is heated with aqueous OH⁻/H₂O. What is the major product of this aldol reaction?",
+      "options": [
+        "α,β-unsaturated aldehyde",
+        "3-hydroxy-2,2,4-trimethylpentanal",
+        "2,2,4-trimethylpentane-1,3-dial",
+        "3-methylbut-2-enal"
+      ],
+      "correctAnswer": "B",
+      "solution": "Self-aldol reaction of isobutyraldehyde forms the β-hydroxy aldehyde 3-hydroxy-2,2,4-trimethylpentanal (does not easily dehydrate since no α-H remains).",
+      "questionImageAsset": "diagrams/m5_q33.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "What is the pH of the solution, if the cell potential for the cell Pt / H₂(g) / H⁺(aq) // Cu²⁺(0.01 M) / Cu(s) is 0.576 V at 298 K? Given: E°(Cu²⁺/Cu) = 0.34 V (approx. 0.3 V in text).",
+      "options": [
+        "4",
+        "9",
+        "6",
+        "2"
+      ],
+      "correctAnswer": "C",
+      "solution": "0.576 = 0.34 − (0.0591/2) log([H⁺]²/0.01) ⇒ pH ≈ 5.99 ≈ 6.",
+      "questionImageAsset": "diagrams/m5_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 30,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Given below are two statements:\nAssertion (A): Thin layer chromatography is an adsorption chromatography.\nReason (R): A thin layer of silica gel is spread over a glass plate of suitable size in thin layer chromatography which acts as an adsorbent.\nChoose the correct answer:",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctAnswer": "A",
+      "solution": "TLC uses a thin layer of adsorbent (silica gel or alumina) coated on a glass plate, so both A and R are true and R explains A.",
+      "questionImageAsset": "diagrams/m5_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Find the work done when 2 moles of hydrogen expand isothermally from 15 to 50 litres against a constant pressure of 1 atm at 25°C.",
+      "options": [
+        "847.0 cals",
+        "847 k cal",
+        "84.7 cals",
+        "84.7 k cal"
+      ],
+      "correctAnswer": "A",
+      "solution": "W = −PΔV = −1(50 − 15) = −35 L·atm = −35 × 101.3 J = −3545.5 J = −848.2 cal ≈ 847 cal magnitude.",
+      "questionImageAsset": "diagrams/m5_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In which of the following pairs of species is the oxidation number per atom of the underlined elements equal to +1?\n(1) S₂O₃²⁻ (S), P₃O₉³⁻ (P)\n(2) P₃O₉³⁻ (P), N₂O (N)\n(3) H₃PO₂ (P), Fe₂O₃ (Fe)\n(4) N₂O (N), H₃PO₂ (P)",
+      "options": [
+        "S₂O₃²⁻, P₃O₉³⁻",
+        "P₃O₉³⁻, N₂O",
+        "H₃PO₂, Fe₂O₃",
+        "N₂O, H₃PO₂"
+      ],
+      "correctAnswer": "D",
+      "solution": "In N₂O: 2x − 2 = 0 ⇒ x = +1. In H₃PO₂: 3 + x − 4 = 0 ⇒ x = +1.",
+      "questionImageAsset": "diagrams/m5_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 33,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The decomposition of N₂O₄ to NO₂ was carried out in chloroform at 280°C. At equilibrium, 0.2 mol of N₂O₄ and 2 × 10⁻³ mol of NO₂ were present in 2 L of solution. The equilibrium constant for the reaction N₂O₄ ⇌ 2NO₂ is:",
+      "options": [
+        "0.01 × 10⁻³",
+        "2.0 × 10⁻³",
+        "2.0 × 10⁻⁵",
+        "1.0 × 10⁻⁵"
+      ],
+      "correctAnswer": "D",
+      "solution": "[N₂O₄] = 0.1 M, [NO₂] = 10⁻³ M. Kc = (10⁻³)² / 0.1 = 1.0 × 10⁻⁵.",
+      "questionImageAsset": "diagrams/m5_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 34,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Boric acid (H₃BO₃) is:",
+      "options": [
+        "Monobasic and weak Lewis acid",
+        "Tribasic and strong Lewis acid",
+        "Monobasic and weak Bronsted acid",
+        "Tribasic and weak Bronsted acid"
+      ],
+      "correctAnswer": "A",
+      "solution": "H₃BO₃ accepts one OH⁻ from water: H₃BO₃ + H₂O → [B(OH)₄]⁻ + H⁺. Thus it is a weak monobasic Lewis acid.",
+      "questionImageAsset": "diagrams/m5_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "p-Bromophenol is treated with NaNH₂ in liquid NH₃ (benzyne mechanism). What is the major product?",
+      "options": [
+        "p-Aminophenol",
+        "m-Bromoaniline",
+        "p-Bromoaniline",
+        "m-Aminophenol"
+      ],
+      "correctAnswer": "D",
+      "solution": "Via the benzyne intermediate (elimination–addition), −NH₂ preferentially attaches at the meta position to give m-aminophenol.",
+      "questionImageAsset": "diagrams/m5_q40.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The major product of the following reaction is:\nCH₃−CH(Cl)−CH₃ --(i) Alc. KOH, (ii) HBr/peroxide, (iii) aq. KOH--> ?",
+      "options": [
+        "CH₃−CH(OH)−CH₃",
+        "CH₃−CH₂−CH₂−OH",
+        "CH₃CH=CH₂",
+        "CH₃−CH(Br)−CH₃"
+      ],
+      "correctAnswer": "B",
+      "solution": "Alc. KOH gives propene; HBr/peroxide gives anti-Markovnikov 1-bromopropane; aq. KOH hydrolyses it to propan-1-ol.",
+      "questionImageAsset": "diagrams/m5_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In Sₙ1 reactions, the correct order of reactivity for the following compounds: CH₃Cl, CH₃CH₂Cl, (CH₃)₂CHCl and (CH₃)₃CCl is:",
+      "options": [
+        "(CH₃)₃CCl > (CH₃)₂CHCl > CH₃Cl > CH₃CH₂Cl",
+        "(CH₃)₃CCl > (CH₃)₂CHCl > CH₃CH₂Cl > CH₃Cl",
+        "CH₃Cl > (CH₃)₂CHCl > CH₃CH₂Cl > (CH₃)₃CCl",
+        "CH₃Cl > CH₃CH₂Cl > (CH₃)₂CHCl > (CH₃)₃CCl"
+      ],
+      "correctAnswer": "B",
+      "solution": "Sₙ1 rate depends on carbocation stability: 3° > 2° > 1° > methyl.",
+      "questionImageAsset": "diagrams/m5_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "A bicyclic keto-aldehyde (2-oxocyclohexyl-acetaldehyde derivative / 1,5-dicarbonyl system with CH₃COCH₂− attached to cyclohexanone ring) is treated with (i) KOH, heat and (ii) NaBH₄. The major product is:",
+      "options": [
+        "Decalin-2-ol (saturated)",
+        "Octalin with OH on bridgehead",
+        "α,β-unsaturated bicyclic ketone",
+        "Bicyclic α,β-unsaturated alcohol (allylic alcohol)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Intramolecular aldol condensation with KOH/heat gives an α,β-unsaturated bicyclic ketone; NaBH₄ selectively reduces only the carbonyl to an allylic alcohol.",
+      "questionImageAsset": "diagrams/m5_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which is the major product when 2-cyclopentylprop-1-ene reacts with 1 equivalent of HCl?",
+      "options": [
+        "Tertiary chloride without rearrangement (5-ring)",
+        "Secondary chloride on 5-ring",
+        "1-Chloro-2,2-dimethylcyclohexane (6-ring, ring expansion)",
+        "1-Chloro-1,2-dimethylcyclohexane"
+      ],
+      "correctAnswer": "C",
+      "solution": "Protonation gives a tertiary carbocation adjacent to the 5-membered ring, which undergoes a 1,2-bond shift (ring expansion) to form the more stable 6-membered tertiary carbocation. Attack by Cl⁻ yields 1-chloro-2,2-dimethylcyclohexane.",
+      "questionImageAsset": "diagrams/m5_q44.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Among the following statements on the nitration of aromatic compounds, the FALSE one is:",
+      "options": [
+        "The rate of nitration of benzene is almost the same as that of hexadeuterobenzene",
+        "The rate of nitration of toluene is greater than that of benzene",
+        "The rate of nitration of benzene is greater than that of hexadeuterobenzene",
+        "Nitration is an electrophilic substitution reaction"
+      ],
+      "correctAnswer": "C",
+      "solution": "Deprotonation is the fast step, not rate-determining, so there is no significant kinetic isotope effect (k_H ≈ k_D). Hence statement (3) is false.",
+      "questionImageAsset": "diagrams/m5_q45.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 41,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "To prepare 3-ethylpentan-3-ol, the reactants needed are:",
+      "options": [
+        "CH₃CH₂MgBr + CH₃COCH₂CH₃",
+        "CH₃MgBr + CH₃CH₂CH₂COCH₂CH₃",
+        "CH₃CH₂MgBr + CH₃CH₂COCH₂CH₃",
+        "CH₃CH₂CH₂MgBr + CH₃COCH₂CH₃"
+      ],
+      "correctAnswer": "C",
+      "solution": "Pentan-3-one (CH₃CH₂COCH₂CH₃) reacts with ethylmagnesium bromide (CH₃CH₂MgBr) followed by hydrolysis to yield 3-ethylpentan-3-ol.",
+      "questionImageAsset": "diagrams/m5_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In the sequence: Nitrobenzene --(H₂/Pd)--> A --(NaNO₂+HCl, 0–5°C)--> B --(CuCN/KCN)--> C --(H₃O⁺)--> D. Identify the product D:",
+      "options": [
+        "Benzoic acid (C₆H₅COOH)",
+        "Benzaldehyde (C₆H₅CHO)",
+        "Benzylamine (C₆H₅CH₂NH₂)",
+        "Aniline (C₆H₅NH₂)"
+      ],
+      "correctAnswer": "A",
+      "solution": "Nitrobenzene → Aniline (A) → Benzenediazonium chloride (B) → Benzonitrile (C) → Benzoic acid (D).",
+      "questionImageAsset": "diagrams/m5_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Give the order of decarboxylation of the following acids:\nI: CH₃COOH\nII: CH₂=CH−CH₂−COOH\nIII: CH₂(COOH)₂\nIV: 2,6-dinitrobenzoic acid",
+      "options": [
+        "I > II > III > IV",
+        "III > IV > II > I",
+        "IV > III > II > I",
+        "I > III > II > IV"
+      ],
+      "correctAnswer": "C",
+      "solution": "Ease of decarboxylation follows stability of the conjugate carbanion formed: IV (two strongly withdrawing NO₂ groups) > III (resonance-stabilised malonate) > II (allylic) > I (methyl).",
+      "questionImageAsset": "diagrams/m5_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "p-Nitrobenzenediazonium chloride couples with β-naphthol (2-naphthol) in basic medium. The major product is:",
+      "options": [
+        "4-(p-nitrophenylazo)-2-naphthol (para)",
+        "1-(p-nitrophenylazo)-2-naphthol (ortho coupling)",
+        "p-nitrophenyl β-naphthyl ether",
+        "p-nitrophenyl α-naphthyl ether"
+      ],
+      "correctAnswer": "B",
+      "solution": "Diazo coupling of β-naphthol in basic medium occurs selectively at the α (C-1) position to give the azo dye 1-(p-nitrophenylazo)-2-naphthol.",
+      "questionImageAsset": "diagrams/m5_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 45,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The number of asymmetric carbon atoms in the glucose molecule in open and cyclic form is:",
+      "options": [
+        "Four, Five",
+        "Four, Four",
+        "Five, Four",
+        "Five, Six"
+      ],
+      "correctAnswer": "A",
+      "solution": "Open-chain D-glucose has 4 chiral carbons (C2, C3, C4, C5). In cyclic glucopyranose, C1 becomes an additional anomeric chiral centre, making 5 chiral carbons.",
+      "questionImageAsset": "diagrams/m5_q50.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 46,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The specific rate constant of the decomposition of N₂O₅ is 0.008 min⁻¹. The volume of O₂ collected after 20 minutes is 16 mL. The volume (in mL) that would be collected at the end of the reaction (NO₂ formed is dissolved in CCl₄) is ______.",
+      "options": [],
+      "correctAnswer": "108.21",
+      "solution": "For a first-order reaction, k = (1/t) ln[V∞/(V∞ − Vₜ)]. Substituting k = 0.008 min⁻¹, t = 20 min, and Vₜ = 16 mL gives ln[V∞/(V∞ − 16)] = 0.16 ⇒ V∞/(V∞ − 16) = e⁰·¹⁶ ≈ 1.17351 ⇒ V∞ = 16 × 1.17351 / 0.17351 ≈ 108.21 mL.",
+      "questionImageAsset": "diagrams/m5_q51.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The e.m.f. of cell Zn | ZnSO₄ || CuSO₄ | Cu at 25°C is 0.03 V and the temperature coefficient of e.m.f. is −1.4 × 10⁻⁴ V/degree. The magnitude of heat of reaction (ΔH = −x kJ/mol) for the change taking place inside the cell is x = ______ kJ/mol.",
+      "options": [],
+      "correctAnswer": "13.842",
+      "solution": "By Gibbs–Helmholtz: ΔH = nF[T(dE/dT)_P − E] = 2 × 96500[298(−1.4×10⁻⁴) − 0.03] = −13.842 kJ/mol.",
+      "questionImageAsset": "diagrams/m5_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The reaction between X and Y is first order with respect to X and zero order with respect to Y. Examine the data in the table and calculate the ratio of numerical values of M and L (M/L):",
+      "options": [],
+      "correctAnswer": "40",
+      "solution": "From exp I & II: L/0.1 = 4/2 ⇒ L = 0.2. From exp III & IV: M/2 = 0.4/0.1 ⇒ M = 8. Ratio M/L = 8/0.2 = 40.",
+      "tableHeaders": [
+        "Exp",
+        "[X] mol L⁻¹",
+        "[Y] mol L⁻¹",
+        "Initial rate (mol L⁻¹ min⁻¹)"
+      ],
+      "tableRows": [
+        [
+          "I",
+          "0.1",
+          "0.1",
+          "2 × 10⁻³"
+        ],
+        [
+          "II",
+          "L",
+          "0.2",
+          "4 × 10⁻³"
+        ],
+        [
+          "III",
+          "0.4",
+          "0.4",
+          "M × 10⁻³"
+        ],
+        [
+          "IV",
+          "0.1",
+          "0.2",
+          "2 × 10⁻³"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m5_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "2.4 g coal is burnt in a bomb calorimeter in excess of oxygen at 298 K and 1 atm pressure (heat capacity 20 kJ/K). The temperature of the calorimeter rises from 298 K to 300 K. The enthalpy change during the combustion of coal is −x kJ mol⁻¹. The value of x is ______.",
+      "options": [],
+      "correctAnswer": "200",
+      "solution": "Heat released = 20 × 2 = 40 kJ for 2.4 g carbon. For 1 mol (12 g): (40/2.4) × 12 = 200 kJ/mol. Since Δn_g = 0, ΔH = ΔE = −200 kJ/mol.",
+      "questionImageAsset": "diagrams/m5_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The weight of the non-volatile solute urea (NH₂−CO−NH₂) to be dissolved in 100 g of water, in order to decrease the vapour pressure of water by 25%, is ______ g.",
+      "options": [],
+      "correctAnswer": "111.1",
+      "solution": "(P° − P)/P° = 0.25 = (w/60)/(100/18 + w/60) ⇒ w = 111.1 g.",
+      "questionImageAsset": "diagrams/m5_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 51,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let â, b̂ be unit vectors. If c⃗ is a vector such that the angle between â and c⃗ is π/12 and b̂ = c⃗ + 2(c⃗ × â), then |6c⃗|² is equal to:",
+      "options": [
+        "6(3 − √3)",
+        "3 + √3",
+        "6(3 + √3)",
+        "6(√3 + 1)"
+      ],
+      "correctAnswer": "C",
+      "solution": "|b̂ − c⃗|² = 4|c⃗ × â|² ⇒ 1 + |c⃗|² − 2|c⃗|² = 4|c⃗|² sin²(π/12) ⇒ |c⃗|² = 1/(3 − √3). Hence |6c⃗|² = 36/(3 − √3) = 6(3 + √3).",
+      "questionImageAsset": "diagrams/m5_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 52,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "2 sin(π/22) sin(3π/22) sin(5π/22) sin(7π/22) sin(9π/22) is equal to:",
+      "options": [
+        "3/16",
+        "1/16",
+        "1/32",
+        "9/32"
+      ],
+      "correctAnswer": "B",
+      "solution": "Converting sines to cosines gives 2 cos(π/11) cos(2π/11) cos(4π/11) cos(8π/11) cos(16π/11) = 2 sin(32π/11) / (2⁵ sin(π/11)) = 1/16.",
+      "questionImageAsset": "diagrams/m5_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The mean of a data set consisting of 20 observations is 40. If one observation 53 was wrongly recorded as 33, then the correct mean will be:",
+      "options": [
+        "41",
+        "49",
+        "40.5",
+        "42.5"
+      ],
+      "correctAnswer": "A",
+      "solution": "Correct mean = (20 × 40 − 33 + 53)/20 = 820/20 = 41.",
+      "questionImageAsset": "diagrams/m5_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "In a triangle ABC, in usual notation, (a + b + c)(b + c − a) = λbc will be true if:",
+      "options": [
+        "λ < 0",
+        "λ > 0",
+        "0 < λ < 4",
+        "λ > 4"
+      ],
+      "correctAnswer": "C",
+      "solution": "(b + c)² − a² = λbc ⇒ 2bc(1 + cos A) = λbc ⇒ cos A = λ/2 − 1. Since −1 < cos A < 1, 0 < λ < 4.",
+      "questionImageAsset": "diagrams/m5_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "In an equilateral triangle of side 2√3 cm, the circumradius is:",
+      "options": [
+        "1 cm",
+        "√3 cm",
+        "2 cm",
+        "2√3 cm"
+      ],
+      "correctAnswer": "C",
+      "solution": "For an equilateral triangle, R = a/√3 = 2√3/√3 = 2 cm.",
+      "questionImageAsset": "diagrams/m5_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The expression log_p log_p [p^(1/pⁿ)] (with n nested p-th roots of p), where p ≥ 2, p ∈ ℕ, n ∈ ℕ, when simplified is:",
+      "options": [
+        "independent of p",
+        "independent of p and of n",
+        "dependent on both p and n",
+        "positive"
+      ],
+      "correctAnswer": "A",
+      "solution": "Inner value = p^(p⁻ⁿ). Taking log_p gives p⁻ⁿ; taking log_p again gives −n, which is independent of p.",
+      "questionImageAsset": "diagrams/m5_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The number of real solutions of the equation (9/10)ˣ = −3 + x − x² is:",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "correctAnswer": "C",
+      "solution": "LHS = (9/10)ˣ > 0 always, whereas RHS = −[(x − 1/2)² + 11/4] < 0 always. Hence 0 solutions.",
+      "questionImageAsset": "diagrams/m5_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If a₁, a₂, a₃, ... are in A.P. such that a₁ + a₅ + a₁₀ + a₁₅ + a₂₀ + a₂₄ = 225, then a₁ + a₂ + a₃ + ... + a₂₃ + a₂₄ is equal to:",
+      "options": [
+        "909",
+        "75",
+        "750",
+        "900"
+      ],
+      "correctAnswer": "D",
+      "solution": "a₁ + a₂₄ = a₅ + a₂₀ = a₁₀ + a₁₅ = a₁₂ + a₁₃. So 3(a₁₂ + a₁₃) = 225 ⇒ a₁₂ + a₁₃ = 75. Sum = 12 × 75 = 900.",
+      "questionImageAsset": "diagrams/m5_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The middle term in the expansion of (1 − 3x + 3x² − x³)⁶ is:",
+      "options": [
+        "¹⁸C₁₀ x¹⁰",
+        "¹⁸C₉ (−x)⁹",
+        "¹⁸C₉ x⁹",
+        "¹⁸C₉ x¹⁰"
+      ],
+      "correctAnswer": "B",
+      "solution": "(1 − x)¹⁸ has middle term T₁₀ = ¹⁸C₉ (−x)⁹.",
+      "questionImageAsset": "diagrams/m5_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If ᵐ⁺ⁿP₂ = 90 and ᵐ⁻ⁿP₂ = 30, then (m, n) is given by:",
+      "options": [
+        "(7, 3)",
+        "(16, 8)",
+        "(9, 2)",
+        "(8, 2)"
+      ],
+      "correctAnswer": "D",
+      "solution": "m + n = 10 and m − n = 6 ⇒ m = 8, n = 2.",
+      "questionImageAsset": "diagrams/m5_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The domain of the function f(x) = √(−log₀.₃(x − 1)) / √(x² + 2x + 8) is:",
+      "options": [
+        "(1, 4)",
+        "(−2, 4)",
+        "(2, 4)",
+        "[2, ∞)"
+      ],
+      "correctAnswer": "D",
+      "solution": "The denominator satisfies x² + 2x + 8 = (x + 1)² + 7 > 0 for all x ∈ ℝ. For the numerator, −log₀.₃(x − 1) ≥ 0 ⇒ log₀.₃(x − 1) ≤ 0 ⇒ x − 1 ≥ 1 (since base 0.3 < 1) ⇒ x ≥ 2. Domain is [2, ∞).",
+      "questionImageAsset": "diagrams/m5_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "lim (x → 0) [√(1 − cos 2x) / (√2 x)] is:",
+      "options": [
+        "1",
+        "−1",
+        "zero",
+        "does not exist"
+      ],
+      "correctAnswer": "D",
+      "solution": "Simplifies to |sin x|/x. LHL = −1 and RHL = +1, so the limit does not exist.",
+      "questionImageAsset": "diagrams/m5_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If f(x) = 1 if x is rational, and −1 if x is irrational, then f(x) is continuous on:",
+      "options": [
+        "ℝ",
+        "φ",
+        "(−1, 1)",
+        "(−1, 0)"
+      ],
+      "correctAnswer": "B",
+      "solution": "The Dirichlet function is discontinuous at every real number; set of continuity = φ.",
+      "questionImageAsset": "diagrams/m5_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If 2ˣ + 2ʸ = 2ˣ⁺ʸ, then dy/dx is equal to:",
+      "options": [
+        "(2ˣ + 2ʸ)/(2ˣ − 2ʸ)",
+        "(2ˣ + 2ʸ)/(1 + 2ˣ⁺ʸ)",
+        "2ˣ⁻ʸ · (2ʸ − 1)/(1 − 2ˣ)",
+        "(2ˣ⁺ʸ − 2ˣ)/2ʸ"
+      ],
+      "correctAnswer": "C",
+      "solution": "Differentiating: 2ˣ ln 2 + 2ʸ ln 2 y' = 2ˣ⁺ʸ ln 2 (1 + y') ⇒ y' = (2ˣ − 2ˣ⁺ʸ)/(2ˣ⁺ʸ − 2ʸ) = 2ˣ⁻ʸ (2ʸ − 1)/(1 − 2ˣ).",
+      "questionImageAsset": "diagrams/m5_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If m is the slope of a tangent to the curve e²ʸ = 1 + 4x², then:",
+      "options": [
+        "m < 1",
+        "|m| ≤ 1",
+        "|m| > 1",
+        "|m| ≥ 1"
+      ],
+      "correctAnswer": "B",
+      "solution": "y = (1/2) ln(1 + 4x²) ⇒ m = 4x/(1 + 4x²). Thus 4mx² − 4x + m = 0; real x requires D ≥ 0 ⇒ 16 − 16m² ≥ 0 ⇒ |m| ≤ 1.",
+      "questionImageAsset": "diagrams/m5_q75.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "∫ [(aˣ − bˣ)² / (aˣ bˣ)] dx equals:",
+      "options": [
+        "[(a/b)ˣ − (b/a)ˣ] / ln(b/a) + 2x + c",
+        "[(a/b)ˣ − (b/a)ˣ] / ln(a/b) + 2x + c",
+        "[(a/b)ˣ − (b/a)ˣ] / ln(b/a) − 2x + c",
+        "[(a/b)ˣ − (b/a)ˣ] / ln(a/b) − 2x + c"
+      ],
+      "correctAnswer": "D",
+      "solution": "Integrand = (a/b)ˣ + (b/a)ˣ − 2. Integrating gives [(a/b)ˣ − (b/a)ˣ]/ln(a/b) − 2x + c.",
+      "questionImageAsset": "diagrams/m5_q76.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "∫₀^(π/4) [sec²x / ((1 + tan x)(2 + tan x))] dx equals:",
+      "options": [
+        "logₑ(2/3)",
+        "logₑ 3",
+        "(1/2) logₑ(4/3)",
+        "logₑ(4/3)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Let t = tan x: ∫₀¹ [1/(1+t) − 1/(2+t)] dt = [ln((1+t)/(2+t))]₀¹ = ln(2/3) − ln(1/2) = logₑ(4/3).",
+      "questionImageAsset": "diagrams/m5_q77.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Area bounded by y = sec²x, x = π/6, x = π/3 and the x-axis is:",
+      "options": [
+        "2/√3",
+        "√3/2",
+        "√2/3",
+        "√(2/3)"
+      ],
+      "correctAnswer": "A",
+      "solution": "A = ∫_(π/6)^(π/3) sec²x dx = tan(π/3) − tan(π/6) = √3 − 1/√3 = 2/√3.",
+      "questionImageAsset": "diagrams/m5_q78.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The solution of the differential equation (1 + y²) + (x − e^(tan⁻¹y)) dy/dx = 0 is:",
+      "options": [
+        "x e^(2tan⁻¹y) = e^(tan⁻¹y) + k",
+        "(x − 2) = k e^(2tan⁻¹y)",
+        "2x e^(tan⁻¹y) = e^(2tan⁻¹y) + k",
+        "x e^(tan⁻¹y) = tan⁻¹y + k"
+      ],
+      "correctAnswer": "C",
+      "solution": "dx/dy + x/(1+y²) = e^(tan⁻¹y)/(1+y²). IF = e^(tan⁻¹y). Integrating gives x e^(tan⁻¹y) = (1/2) e^(2tan⁻¹y) + c ⇒ 2x e^(tan⁻¹y) = e^(2tan⁻¹y) + k.",
+      "questionImageAsset": "diagrams/m5_q79.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The smallest positive integer n for which ((1 + i)/(1 − i))ⁿ = −1 is:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solution": "(1 + i)/(1 − i) = i. Since i² = −1, the smallest positive integer n is 2.",
+      "questionImageAsset": "diagrams/m5_q80.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Two boxes contain 20 balls each and each ball is either black or white. The total number of black balls in the two boxes is different from the total number of white balls. One ball is drawn at random from each box and the probability that both are white is 0.21 and the probability that both are black is k. Then 100k/13 is equal to ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "ab/400 = 21/100 ⇒ ab = 84. Since a + b ≠ 20, {a, b} = {7, 12}. Black balls = {13, 8}. So k = (13×8)/400 = 0.26 ⇒ 100k/13 = 2.",
+      "questionImageAsset": "diagrams/m5_q81.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let A = [[1, a, a], [0, 1, b], [0, 0, 1]], a, b ∈ ℝ. If for some n ∈ ℕ, Aⁿ = [[1, 48, 2160], [0, 1, 96], [0, 0, 1]], then n + a + b is equal to ______.",
+      "options": [],
+      "correctAnswer": "24",
+      "solution": "Aⁿ = [[1, na, na + n(n−1)ab/2], [0, 1, nb], [0, 0, 1]]. Thus na = 48, nb = 96, 48 + 24(96 − b) = 2160 ⇒ b = 8, n = 12, a = 4. Sum = 12 + 4 + 8 = 24.",
+      "questionImageAsset": "diagrams/m5_q82.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If A is a 3×3 square matrix such that A(adj A) = 3I, then |adj(adj A)| / |adj A| is equal to ______.",
+      "options": [],
+      "correctAnswer": "9",
+      "solution": "A(adj A) = |A|I = 3I ⇒ |A| = 3. |adj(adj A)| = |A|⁴ = 3⁴; |adj A| = |A|² = 3². Ratio = 3² = 9.",
+      "questionImageAsset": "diagrams/m5_q83.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If a⃗ = (λx)î + yĵ + 4zk̂, b⃗ = yî + xĵ + 3yk̂, c⃗ = −zî − 2zĵ − (λ + 1)xk̂ are sides of a triangle forming a⃗ + b⃗ = c⃗ (where x, y, z are not all zero), then the value of λ is ______.",
+      "options": [],
+      "correctAnswer": "0",
+      "solution": "Homogeneous system has non-trivial solution when det[[λ,1,1],[1,1,2],[λ+1,3,4]] = 0 ⇒ −λ = 0 ⇒ λ = 0.",
+      "questionImageAsset": "diagrams/m5_q84.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If the shortest distance between the lines r⃗ = (−î + 3k̂) + λ(î − aĵ) and r⃗ = (−ĵ + 2k̂) + μ(î − ĵ + k̂) is √(2/3), then the integral value of a is equal to ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "d = |2(1−a)| / √(a² + 1 + (a−1)²) = √(2/3) ⇒ 2a² − 5a + 2 = 0 ⇒ a = 1/2 or 2. Integral value = 2.",
+      "questionImageAsset": "diagrams/m5_q85.png",
+      "diagramAsset": null
+    }
+  ]
+}

@@ -1,0 +1,1155 @@
+{
+  "id": "mock_test_14",
+  "title": "Mock Test 14",
+  "sourceLabel": "Full Test 14",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Let λ_max be the wavelength at which the spectral emissive power of a black body at temperature T is maximum. As the temperature is increased by 1 K, λ_max decreases by 1%. The temperature T of the black body is:",
+      "options": [
+        "100 K",
+        "200 K",
+        "400 K",
+        "288 K"
+      ],
+      "correctAnswer": "A",
+      "solution": "By Wien's law λ_max·T = const ⇒ ΔT/T = −Δλ_max/λ_max = 1/100. Since ΔT = 1 K, T = 100 K.",
+      "questionImageAsset": "diagrams/m14_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If the speed of rotation of Earth about its axis increases, then the weight of a body at the equator will:",
+      "options": [
+        "increase",
+        "decrease",
+        "remain unchanged",
+        "sometimes decrease and sometimes increase"
+      ],
+      "correctAnswer": "B",
+      "solution": "Effective gravity g' = g − ω²R cos²λ. At the equator (λ = 0), increasing ω lowers g' and therefore decreases the apparent weight mg'.",
+      "questionImageAsset": "diagrams/m14_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In Fraunhofer diffraction due to a narrow slit, a screen is placed 2 m away from the lens. If the slit width is 0.2 mm and the first minima lie 5 mm on either side of the central maximum, the wavelength of light is:",
+      "options": [
+        "2000 Å",
+        "3000 Å",
+        "4000 Å",
+        "5000 Å"
+      ],
+      "correctAnswer": "D",
+      "solution": "λ = ax/D = (0.2×10⁻³ × 5×10⁻³)/2 = 5 × 10⁻⁷ m = 5000 Å.",
+      "questionImageAsset": "diagrams/m14_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "An electric dipole of fixed dipole moment p makes angle θ with the x-axis. In E₁ = Eî it experiences torque τ₁ = τk̂. In E₂ = √3 Eĵ it experiences torque τ₂ = −τ₁. The angle θ is:",
+      "options": [
+        "90°",
+        "30°",
+        "45°",
+        "60°"
+      ],
+      "correctAnswer": "D",
+      "solution": "Equating torque magnitudes: pE sin θ = p(√3 E) sin(90° − θ) = p√3 E cos θ ⇒ tan θ = √3 ⇒ θ = 60°.",
+      "questionImageAsset": "diagrams/m14_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Which curve represents the speed v of an electron in the nth Bohr orbit of a hydrogen atom as a function of n?",
+      "options": [
+        "Increasing concave-down curve (A)",
+        "Decreasing straight line (B)",
+        "Rectangular hyperbola decreasing as 1/n (C)",
+        "Increasing concave-up curve (D)"
+      ],
+      "correctAnswer": "C",
+      "solution": "In Bohr's model, v_n ∝ 1/n, represented by a decreasing rectangular hyperbola (curve C).",
+      "questionImageAsset": "diagrams/m14_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A small block of mass m is released from position A inside a frictionless circular groove of radius 2 m on a fixed 30° inclined plane. The contact force between the block and inclined plane at the lowest point B (after moving a semicircle of radius 2 m down the slope) is:",
+      "options": [
+        "(√3/2)mg",
+        "(5/2)mg",
+        "√7 mg",
+        "mg"
+      ],
+      "correctAnswer": "C",
+      "solution": "Normal to plane: N₁ = mg cos 30° = (√3/2)mg. In the plane: N₂ − mg sin 30° = mv²/R = m(4gR sin 30°)/R = 2mg ⇒ N₂ = (5/2)mg. Total N = √(N₁² + N₂²) = √7 mg.",
+      "questionImageAsset": "diagrams/m14_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The Poynting vector P for an electromagnetic wave is given by:",
+      "options": [
+        "P = E × B",
+        "P = E × H",
+        "P = E/B",
+        "P = E/H"
+      ],
+      "correctAnswer": "B",
+      "solution": "By definition, the Poynting vector (representing directional energy flux density of an electromagnetic wave) is P = E × H.",
+      "questionImageAsset": "diagrams/m14_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A current-carrying wire forms a 3/4 circular arc of radius a joined at O's vertical/horizontal rays to a square corner of two straight segments of length b at distance b from O. The magnitude of magnetic field at centre O is:",
+      "options": [
+        "(μ₀i/4π)(3π/a + √2/b)",
+        "(μ₀i/2π)(3π/(2a) + √2/b)",
+        "(μ₀i/2π)(π/(3a) + 3/(√2 b))",
+        "(μ₀i/4π)(3π/(2a) + √2/b)"
+      ],
+      "correctAnswer": "D",
+      "solution": "3/4 circle gives 3μ₀i/(8a); each straight wire segment gives μ₀i/(4√2 πb). Total B = (μ₀i/4π)(3π/(2a) + √2/b).",
+      "questionImageAsset": "diagrams/m14_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a meter bridge, the wire of length 1 m has non-uniform cross-section such that dR/dl ∝ 1/√l. Two equal resistances are connected in the gaps. The galvanometer shows zero deflection at point P. The length AP is:",
+      "options": [
+        "0.2 m",
+        "0.3 m",
+        "0.25 m",
+        "0.35 m"
+      ],
+      "correctAnswer": "C",
+      "solution": "R_AP = R_PB ⇒ ∫₀^l dl/√l = ∫_l¹ dl/√l ⇒ 2√l = 2 − 2√l ⇒ √l = 1/2 ⇒ l = 0.25 m.",
+      "questionImageAsset": "diagrams/m14_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A block kept on a rough 30° inclined plane remains at rest under a maximum downward force of 2 N and a maximum upward force of 10 N. The coefficient of static friction between block and plane is:",
+      "options": [
+        "√3/4",
+        "1/2",
+        "√3/2",
+        "2/3"
+      ],
+      "correctAnswer": "C",
+      "solution": "2 = f − mg/2 and 10 = f + mg/2 ⇒ mg/2 = 4, f = 6 ⇒ μ_s mg(√3/2) = 6 ⇒ μ_s(4√3) = 6 ⇒ μ_s = √3/2.",
+      "questionImageAsset": "diagrams/m14_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A 150 m long metal wire connects points A and B, with V_B 50 V lower than V_A. If conductivity is 60 × 10⁶ mho/m, the magnitude of current density in the wire is:",
+      "options": [
+        "11 × 10⁻⁴ A/m²",
+        "5.5 × 10⁻³ A/m²",
+        "4 × 10⁷ A/m²",
+        "20 × 10⁶ A/m²"
+      ],
+      "correctAnswer": "D",
+      "solution": "J = σE = σ(V/l) = (60 × 10⁶)(50/150) = 20 × 10⁶ A/m².",
+      "questionImageAsset": "diagrams/m14_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A YDSE is conducted in water (μ₁), and a glass plate of thickness t and refractive index μ₂ is placed in front of slit S₂. If λ is wavelength in air, the magnitude of phase difference at the symmetric centre O is:",
+      "options": [
+        "|(μ₂/μ₁ − 1)t| (2π/λ)",
+        "|(μ₁/μ₂ − 1)t| (2π/λ)",
+        "|(μ₂ − μ₁)t| (2π/λ)",
+        "|(μ₂ − 1)t| (2π/λ)"
+      ],
+      "correctAnswer": "C",
+      "solution": "Optical path difference Δx = |(μ₂ − μ₁)t| ⇒ phase difference δ = (2π/λ)|(μ₂ − μ₁)t|.",
+      "questionImageAsset": "diagrams/m14_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The coercivity of a small magnet is 3 × 10³ A m⁻¹. The current required in a solenoid of length 10 cm and 100 turns to demagnetize it is:",
+      "options": [
+        "30 mA",
+        "60 mA",
+        "3 A",
+        "6 A"
+      ],
+      "correctAnswer": "C",
+      "solution": "H = nI ⇒ 3 × 10³ = (100/0.1)I ⇒ I = 3 A.",
+      "questionImageAsset": "diagrams/m14_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A 12 V battery drives current through a 2 Ω series resistor into two parallel branches: diode D₁ (reverse-biased) in series with 8 Ω, and diode D₂ (forward-biased) in series with 4 Ω. Both diodes are ideal. Current through the battery is:",
+      "options": [
+        "1.2 A",
+        "2 A",
+        "3 A",
+        "0.5 A"
+      ],
+      "correctAnswer": "B",
+      "solution": "D₁ acts as an open switch and D₂ as a short circuit. Total resistance = 2 + 4 = 6 Ω ⇒ I = 12/6 = 2 A.",
+      "questionImageAsset": "diagrams/m14_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Balls A and B are projected simultaneously from A(0, 0) at 10 m/s (37° from vertical) and B(6 m, 0) vertically upward at 8 m/s. Choose the correct option (g = 10 m/s²):",
+      "options": [
+        "A and B do not collide",
+        "A and B collide at a height of 5 m from ground",
+        "A and B collide at a height of 4 m from ground",
+        "A and B collide at a height of 3 m from ground"
+      ],
+      "correctAnswer": "D",
+      "solution": "Both have vertical speed 8 m/s (10 cos 37° = 8). Horizontal speed of A = 10 sin 37° = 6 m/s ⇒ collision at t = 6/6 = 1 s. Height = 8(1) − 5(1)² = 3 m.",
+      "questionImageAsset": "diagrams/m14_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A stretched wire hanging a block in air vibrates in fundamental mode giving 10 beats/s with a 100 Hz tuning fork. As the block is immersed in water, the beat frequency first decreases and becomes zero when fully submerged. The specific density of the block is:",
+      "options": [
+        "11/3",
+        "121/21",
+        "101/11",
+        "110/21"
+      ],
+      "correctAnswer": "B",
+      "solution": "f_air = 110 Hz, f_water = 100 Hz. (100/110)² = 1 − ρ_w/ρ_b ⇒ 100/121 = 1 − 1/ρ_b ⇒ 1/ρ_b = 21/121 ⇒ ρ_b = 121/21.",
+      "questionImageAsset": "diagrams/m14_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "For a sphere of mass M and radius R, AA' is a vertical diameter and BB' is a horizontal tangent at the bottom.\nStatement I: Parallel axes theorem is not applicable between axes AA' & BB'.\nStatement II: I_BB' = I_AA' + MR².\nChoose the correct option:",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Statement I is correct but Statement II is false",
+        "Statement I is false but Statement II is correct",
+        "Both Statement I and Statement II are false"
+      ],
+      "correctAnswer": "A",
+      "solution": "AA' and BB' are perpendicular (not parallel), so parallel axis theorem doesn't apply between them (I true). Since I_CC' = I_AA' for a horizontal diameter CC' parallel to BB', I_BB' = I_CC' + MR² = I_AA' + MR² (II true).",
+      "questionImageAsset": "diagrams/m14_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The net displacement of a particle executing simple harmonic motion in one complete time period is:",
+      "options": [
+        "A",
+        "2A",
+        "4A",
+        "zero"
+      ],
+      "correctAnswer": "D",
+      "solution": "After one full time period, the particle returns to its starting position, so net displacement = 0.",
+      "questionImageAsset": "diagrams/m14_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a parallel AC circuit across V = 200√2 sin(100πt), branch 1 has R = 30 Ω in series with X_L = 40 Ω, and branch 2 has X_C = 50 Ω. The power factor of the circuit is:",
+      "options": [
+        "1/2",
+        "√(3/10)",
+        "3/√10",
+        "1/√10"
+      ],
+      "correctAnswer": "C",
+      "solution": "i₁ = 4√2 sin(ωt − 53°), i₂ = 4√2 sin(ωt + 90°). Net current components: I_x = 12√2/5, I_y = 4√2/5 ⇒ tan θ = 1/3 ⇒ cos θ = 3/√10.",
+      "questionImageAsset": "diagrams/m14_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A uniform rod of mass m and length L hinged at one end is held horizontal by tiny balls of mass m/10 striking the free end completely elastically from below at a rate of 10 balls/s. Speed of each ball is (g = 10 m/s²):",
+      "options": [
+        "10 m/s",
+        "2.5 m/s",
+        "5 m/s",
+        "20 m/s"
+      ],
+      "correctAnswer": "B",
+      "solution": "Torque balance about hinge: mg(L/2) = [10 × 2(m/10)v]L = 2mvL ⇒ v = g/4 = 2.5 m/s.",
+      "questionImageAsset": "diagrams/m14_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "The molar heat capacity for a process is xR. When 10 J of heat is added to a monoatomic ideal gas, it performs 5 J of work on its surroundings. Find x.",
+      "options": [],
+      "correctAnswer": "3",
+      "solution": "ΔU = Q − W = 10 − 5 = 5 J. Since C/C_V = Q/ΔU = 10/5 = 2, C = 2C_V = 2(3R/2) = 3R ⇒ x = 3.",
+      "questionImageAsset": "diagrams/m14_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "Three particles of equal mass start from vertices of an equilateral triangle of side 2√3 m and move toward the centroid O at 2 m/s. After colliding at O, A stops and C retraces its path at 2 m/s. Distance between B and C just after 1 s of collision is (5α/77) m. Find α.",
+      "options": [],
+      "correctAnswer": "61.6",
+      "solution": "Before collision total momentum = 0, so after collision p_B = −p_C ⇒ B moves opposite to C at 2 m/s. Distance after 1 s = 4 m ⇒ 5α/77 = 4 ⇒ α = 308/5 = 61.6.",
+      "questionImageAsset": "diagrams/m14_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "In an α-decay, KE of the α-particle is 48 MeV and Q-value is 50 MeV. If the mass number of the mother nucleus is 4N, find N. (Daughter nucleus in ground state)",
+      "options": [],
+      "correctAnswer": "25",
+      "solution": "K_α = [(A − 4)/A]Q ⇒ 48 = [(A − 4)/A](50) ⇒ A = 100. Since A = 4N, N = 25.",
+      "questionImageAsset": "diagrams/m14_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A seconds pendulum (α = 20 × 10⁻⁴/°C) keeps correct time at 0°C. At 50°C it is placed in an elevator accelerating upward so it keeps correct time. The apparent weight of a 60 kg operator is 25x N. Find x (g = 10 m/s²).",
+      "options": [],
+      "correctAnswer": "26.4",
+      "solution": "g + a = g(1 + αΔT) = 10(1 + 20×10⁻⁴ × 50) = 11 m/s². W_eff = 60 × 11 = 660 N ⇒ x = 660/25 = 26.4.",
+      "questionImageAsset": "diagrams/m14_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "From a linear stopping-potential vs frequency plot passing through (2 × 10¹⁴ Hz, 0 V) and (6 × 10¹⁴ Hz, 1.6 V), if the work function is x/42 eV (using h = 6.4 × 10⁻³⁴ J·s), find x.",
+      "options": [],
+      "correctAnswer": "33.6",
+      "solution": "Threshold frequency ν_th = 2 × 10¹⁴ Hz. Work function φ = hν_th/e = (6.4×10⁻³⁴ × 2×10¹⁴)/(1.6×10⁻¹⁹) = 0.8 eV ⇒ x = 0.8 × 42 = 33.6.",
+      "questionImageAsset": "diagrams/m14_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which one of the following pairs of elements is most likely to form an ionic compound?",
+      "options": [
+        "B and Cl₂",
+        "K and O₂",
+        "O₂ and Cl₂",
+        "Al and I₂"
+      ],
+      "correctAnswer": "B",
+      "solution": "Potassium (low IE) and oxygen (high electronegativity) have the largest electronegativity difference and readily form ionic K₂O.",
+      "questionImageAsset": "diagrams/m14_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Effective (bonding) overlapping is shown by which orbital orientation?",
+      "options": [
+        "Positive-to-negative sideways mismatch (A)",
+        "Orthogonal s–p zero overlap (B)",
+        "Matching-sign in-phase axial overlap (C)",
+        "All the above"
+      ],
+      "correctAnswer": "C",
+      "solution": "Only in-phase overlapping of lobes with the same sign produces constructive/effective bonding overlap (option C).",
+      "questionImageAsset": "diagrams/m14_q32.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following contains more than one peroxy (–O–O–) linkage?",
+      "options": [
+        "H₂SO₅",
+        "H₂S₂O₈",
+        "H₄P₂O₈",
+        "CrO₅"
+      ],
+      "correctAnswer": "D",
+      "solution": "CrO₅ has a butterfly structure containing two peroxy (–O–O–) linkages.",
+      "questionImageAsset": "diagrams/m14_q33.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following are bidentate monoanion ligands?\n(a) Dimethylglyoximato  (b) Oxalato ion  (c) Ethylenediamine",
+      "options": [
+        "a only",
+        "a and c only",
+        "c only",
+        "b and c only"
+      ],
+      "correctAnswer": "A",
+      "solution": "dmg⁻ is bidentate and monoanionic (−1). Oxalate is dianionic (−2) and en is neutral (0).",
+      "questionImageAsset": "diagrams/m14_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 30,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Match each complex with its coordination number:",
+      "options": [
+        "A(i), B(ii), C(iii), D(iv)",
+        "A(iii), B(iv), C(ii), D(iv)",
+        "A(iv), B(iii), C(i), D(i)",
+        "A(i), B(iii), C(ii), D(iv)"
+      ],
+      "correctAnswer": "C",
+      "solution": "[CuCl₂]⁻ → 2 (iv); Ni(CO)₄ → 4 (iii); [PtCl₆]²⁻ → 6 (i); [Ni(NH₃)₆]²⁺ → 6 (i).",
+      "tableHeaders": [
+        "Complex",
+        "Coordination Number"
+      ],
+      "tableRows": [
+        [
+          "(A) [CuCl₂]⁻",
+          "(i) 6"
+        ],
+        [
+          "(B) Ni(CO)₄",
+          "(ii) 5"
+        ],
+        [
+          "(C) [PtCl₆]²⁻",
+          "(iii) 4"
+        ],
+        [
+          "(D) [Ni(NH₃)₆]²⁺",
+          "(iv) 2"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m14_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Conformational changes in a molecule lead to a change in:",
+      "options": [
+        "torsional angle",
+        "bond angle",
+        "bond length",
+        "all of the above"
+      ],
+      "correctAnswer": "A",
+      "solution": "Conformational isomers interconvert by rotation about a single bond, changing the torsional (dihedral) angle.",
+      "questionImageAsset": "diagrams/m14_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "IUPAC name of CH₃–CH₂–NH–CHO is:",
+      "options": [
+        "N-ethyl aminoethanal",
+        "N-formyl aminoethane",
+        "N-ethyl methanamide",
+        "ethanaminyl"
+      ],
+      "correctAnswer": "C",
+      "solution": "Parent amide is methanamide (HCONH₂) with an ethyl substituent on nitrogen: N-ethyl methanamide.",
+      "questionImageAsset": "diagrams/m14_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 33,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "4,5-Bis(methyl/deuteromethyl)cyclohexene (1-CD₃, 2-CH₃ on a cyclohexene double bond) shows:",
+      "options": [
+        "geometrical isomerism",
+        "optical isomerism",
+        "both",
+        "none"
+      ],
+      "correctAnswer": "D",
+      "solution": "A 6-membered cyclohexene ring cannot sustain a trans double bond and has no chiral centre, so it shows neither geometrical nor optical isomerism.",
+      "questionImageAsset": "diagrams/m14_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 34,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following is the most acidic?",
+      "options": [
+        "HC≡C–CH₂–COOH",
+        "CH₃–CH₂–CH₂–COOH",
+        "CH₂=CH–CH₂–COOH",
+        "CH₃–CH₂–CH₂–CH₃"
+      ],
+      "correctAnswer": "A",
+      "solution": "The sp-hybridised –C≡CH group exerts the strongest −I effect, stabilizing the carboxylate anion most strongly.",
+      "questionImageAsset": "diagrams/m14_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which Diels–Alder pair yields the bridged bicyclic [2.2.1] oxa-diene diester product?",
+      "options": [
+        "Furan + dimethyl maleate (A)",
+        "Furan + dimethyl acetylenedicarboxylate (B)",
+        "Cyclopentadiene + dimethyl acetylenedicarboxylate (C)",
+        "Dimethyl cyclohexanedicarboxylate + O₂/hν (D)"
+      ],
+      "correctAnswer": "B",
+      "solution": "Furan (oxygen-bridged diene) undergoes Diels–Alder cycloaddition with dimethyl acetylenedicarboxylate (DMAD) to yield the oxygen-bridged bicyclic diester.",
+      "questionImageAsset": "diagrams/m14_q40.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Select the correct statement(s) regarding the BrF₅ molecule:",
+      "options": [
+        "It has a square pyramidal shape",
+        "All ∠FBrF bond angles are equal to 90°",
+        "All Br–F bond lengths are equal",
+        "All of these"
+      ],
+      "correctAnswer": "A",
+      "solution": "BrF₅ has 5 bond pairs and 1 lone pair (sp³d²), giving a square pyramidal shape with bond angles slightly less than 90° due to lone-pair repulsion.",
+      "questionImageAsset": "diagrams/m14_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The substrate which has the maximum rate of hydrolysis is:",
+      "options": [
+        "CCl₄",
+        "SiCl₄",
+        "SF₆",
+        "PCl₅"
+      ],
+      "correctAnswer": "D",
+      "solution": "PCl₅ hydrolyses violently in water due to its high central oxidation state (+5) and vigorous nucleophilic attack leading to POCl₃ and then H₃PO₄, giving the highest rate among the listed choices (option D).",
+      "questionImageAsset": "diagrams/m14_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which intermediate product forms during the Hofmann bromamide reaction?",
+      "options": [
+        "R–CO–NH–Br",
+        "R–CH=NH=O",
+        "R–CO–NHBr⁻",
+        "R–N=C=O"
+      ],
+      "correctAnswer": "A",
+      "solution": "In the Hofmann bromamide reaction, base-assisted bromination of the primary amide first generates the N-bromoamide intermediate R–CO–NH–Br (option A).",
+      "questionImageAsset": "diagrams/m14_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following α-amino acids contains a thiol (–SH) group?",
+      "options": [
+        "Methionine",
+        "Cysteine",
+        "Tyrosine",
+        "Lysine"
+      ],
+      "correctAnswer": "B",
+      "solution": "Cysteine has a –CH₂SH side chain (thiol group); methionine has a thioether (–S–CH₃).",
+      "questionImageAsset": "diagrams/m14_q44.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "D-Fructose undergoes (i) CN⁻/HCN, (ii) H⁺/H₂O, and then Red P / HI. The major product is:",
+      "options": [
+        "n-hexane (A)",
+        "2-methylhexanoic acid (B)",
+        "2-methylhexan-1-ol (C)",
+        "2-methylhexanal (D)"
+      ],
+      "correctAnswer": "B",
+      "solution": "Cyanohydrin formation + hydrolysis yields a branched heptanoic acid; Red P/HI reduces all –OH groups to give 2-methylhexanoic acid (B).",
+      "questionImageAsset": "diagrams/m14_q45.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 41,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "A fused bicyclic α-chloro ketone is treated with MeOK / MeOH (Favorskii rearrangement). The major product is:",
+      "options": [
+        "α-Methoxy ketone (A)",
+        "Ring-contracted methyl ester (–COOMe) (B)",
+        "Inverted α-methoxy ketone (C)",
+        "Chloro hemiacetal (D)"
+      ],
+      "correctAnswer": "B",
+      "solution": "Base-induced Favorskii rearrangement via a cyclopropanone intermediate followed by methoxide opening contracts the 6-membered ring into a 5-membered ring methyl ester (B).",
+      "questionImageAsset": "diagrams/m14_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Suitable reagent to reduce a cyclic N-acyl / formyl group (–CHO attached to a carbon next to piperidine N) to –CH₃ is:",
+      "options": [
+        "LiAlH₄",
+        "Zn–Hg, HCl",
+        "N₂H₄, EtONa",
+        "H₂/Ni"
+      ],
+      "correctAnswer": "C",
+      "solution": "Wolff–Kishner reduction (N₂H₄, EtONa) cleanly reduces –CHO to –CH₃ in basic medium (preserving the basic amine).",
+      "questionImageAsset": "diagrams/m14_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Optically active (S)-1-deuterioethanol [H–C(CH₃)(D)–OH] —(NaH)→ —((CH₃)₂SO₄)→ X. Which statement is correct about X?",
+      "options": [
+        "It can be prepared by reaction of inverted bromide with OCH₃⁻",
+        "X gives CH₃–Br as major product on reaction with 1 eq. of HBr",
+        "X gives inverted iodide with NaI/acetone",
+        "X gives nitrile with KCN/DMSO"
+      ],
+      "correctAnswer": "B",
+      "solution": "Williamson etherification retains configuration at the chiral carbon to form the methyl ether (X). Cleavage with 1 eq. HBr proceeds via S_N2 attack at the less hindered –CH₃ carbon to yield CH₃Br.",
+      "questionImageAsset": "diagrams/m14_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "(p-Nitrophenyl)(p-methylphenyl)methane (C₆H₅–CH₂–C₆H₅ derivative with –NO₂ and –CH₃) undergoes (i) O₂/Δ, (ii) H₂SO₄ (cumene-like oxidation & migration) → P + Q (phenolic compound). P and Q are:",
+      "options": [
+        "4-nitrobenzophenone + benzyl alcohol",
+        "p-methylbenzophenone + p-nitrophenol",
+        "p-tolyl ketone + phenol",
+        "p-nitrobenzophenone-like ketone + p-cresol (option D)"
+      ],
+      "correctAnswer": "D",
+      "solution": "The more electron-rich p-tolyl ring migrates preferentially during acid-catalysed hydroperoxide rearrangement, yielding the p-nitro-substituted ketone (P) and p-cresol (Q).",
+      "questionImageAsset": "diagrams/m14_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 45,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "(Z)-1-chloro-1,2-diphenylethene (cis-Ph/Ph, H cis to Cl) —(OEt⁻, Δ)→ Product. The major product is:",
+      "options": [
+        "Ph–C≡C–Ph (diphenylacetylene)",
+        "Ph₂C=CH₂",
+        "trans-stilbene",
+        "No reaction"
+      ],
+      "correctAnswer": "A",
+      "solution": "Under strong base and heat, syn-E2 elimination occurs from the vinyl chloride to produce diphenylacetylene (Ph–C≡C–Ph).",
+      "questionImageAsset": "diagrams/m14_q50.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 46,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "A flask containing 0.5 atm of A₂(g) contains solid AB which dissociates as 2AB(s) ⇌ A₂(g) + B₂(g), with K_p = 0.06 atm². Calculate the total pressure (in atm) at equilibrium.",
+      "options": [],
+      "correctAnswer": "0.7",
+      "solution": "K_p = (0.5 + x)x = 0.06 ⇒ x² + 0.5x − 0.06 = 0 ⇒ x = 0.1 atm. P_total = (0.5 + 0.1) + 0.1 = 0.70 atm.",
+      "questionImageAsset": "diagrams/m14_q51.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "For A + B ⇌ C + D, the graph of ln K_eq vs 1/T is a straight line with slope +300. At T = 300 K, equilibrium concentrations are [A] = [B] = [C] = 1 M and [D] = 10 M. Calculate (1000 × ΔS°) in cal/K. (R = 2 cal/mol·K)",
+      "options": [],
+      "correctAnswer": "2606",
+      "solution": "−ΔH°/R = 300 ⇒ ΔH° = −600 cal. K_eq = 10 ⇒ ΔG° = −2.303(2)(300) = −1381.8 cal. ΔS° = (−600 + 1381.8)/300 = 2.606 cal/K ⇒ 1000ΔS° = 2606.",
+      "questionImageAsset": "diagrams/m14_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "Find the bond enthalpy (in kJ/mol) of one 3-centre 2-electron B–H–B bridge bond in B₂H₆ (B–H–B → 2B + H), given ΔH_f°(BH₃) = 100 kJ/mol, ΔH_f°(B₂H₆) = 36 kJ/mol, ΔH_atm(B) = 565 kJ/mol, ΔH_atm(H₂) = 218 kJ/mol.",
+      "options": [],
+      "correctAnswer": "455",
+      "solution": "From BH₃: 3E_BH = 565 + 327 − 100? (Solution uses E_BH = 373 kJ/mol). From B₂H₆: 4(373) + 2E_BHB = 2(565) + 6(218) − 36 ⇒ E_BHB = 455 kJ/mol.",
+      "questionImageAsset": "diagrams/m14_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "1 mole of an ideal monoatomic gas initially at 1 atm and 300 K undergoes a process doubling its pressure with ΔU = 900 cal. Calculate final volume (in L). (R = 0.08 L·atm/mol·K = 2 cal/mol·K)",
+      "options": [],
+      "correctAnswer": "24",
+      "solution": "ΔU = n(3R/2)ΔT ⇒ 900 = 3(T₂ − 300) ⇒ T₂ = 600 K. V₂ = nRT₂/P₂ = (1 × 0.08 × 600)/2 = 24 L.",
+      "questionImageAsset": "diagrams/m14_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "In nuclear decay ²³⁸₉₂X → ᴬ_ZY + ⁴₂He + 232.75 MeV, let ab = 100 × (mass loss in amu). Find ab (given 1 amu = 931 MeV):",
+      "options": [],
+      "correctAnswer": "25",
+      "solution": "Mass defect Δm = Q / 931 = 232.75 / 931 = 0.25 amu. Therefore ab = 100 × 0.25 = 25.",
+      "questionImageAsset": "diagrams/m14_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 51,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If a = î + ĵ + k̂, a·b = 1 and a × b = ĵ − k̂, then b is equal to:",
+      "options": [
+        "2î",
+        "î − ĵ + k̂",
+        "î",
+        "2ĵ − k̂"
+      ],
+      "correctAnswer": "C",
+      "solution": "Checking b = î: a·b = 1 and (î + ĵ + k̂) × î = −k̂ + ĵ = ĵ − k̂.",
+      "questionImageAsset": "diagrams/m14_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 52,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The real value of m for which the substitution y = u^m transforms 2x⁴y (dy/dx) + y⁴ = 4x⁶ into a homogeneous equation is:",
+      "options": [
+        "m = 0",
+        "m = 1",
+        "m = 3/2",
+        "m = 2/3"
+      ],
+      "correctAnswer": "C",
+      "solution": "Degrees of terms: 4 + m + (m − 1) = 3 + 2m, 4m, and 6. Equating 4m = 6 = 3 + 2m yields m = 3/2.",
+      "questionImageAsset": "diagrams/m14_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If a is a positive integer, then the number of values of a satisfying ∫₀^{π/2} [a(cos 3x/4 + (3/4)cos x) + a sin x − 20 cos x] dx ≤ −a²/3 is:",
+      "options": [
+        "one",
+        "two",
+        "three",
+        "four"
+      ],
+      "correctAnswer": "D",
+      "solution": "Evaluating the integral gives 2a²/3 + a − 20 ≤ −a²/3 ⇒ a² + a − 20 ≤ 0 ⇒ −5 ≤ a ≤ 4. Positive integers: 1, 2, 3, 4 (four).",
+      "questionImageAsset": "diagrams/m14_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The eccentric angle of a point on the ellipse 9x² + 4y² = 36 at a distance √31/2 units from the centre is θ. Then |12 cos θ| is:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solution": "Point is (2 cos θ, 3 sin θ). 4 cos²θ + 9 sin²θ = 31/4 ⇒ 5 cos²θ = 5/4 ⇒ cos θ = ±1/2 ⇒ |12 cos θ| = 6.",
+      "questionImageAsset": "diagrams/m14_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the line ax + by = 1 passes through the intersection of y = x tan α + p sec α and y sin(30° − α) − x cos(30° − α) = p and is inclined at 30° with y = tan α · x, then a² + b² can be:",
+      "options": [
+        "1/p²",
+        "2/p²",
+        "3/(2p²)",
+        "3/(4p²)"
+      ],
+      "correctAnswer": "D",
+      "solution": "The line is the acute angle bisector of the two lines inclined at 60°; computing distance from origin gives 1/√(a² + b²) = 2p/√3 ⇒ a² + b² = 3/(4p²).",
+      "questionImageAsset": "diagrams/m14_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If α, β are eccentric angles of the extremities of a focal chord of an ellipse, then the eccentricity e of the ellipse is:",
+      "options": [
+        "(cos α + cos β)/cos(α + β)",
+        "(sin α − sin β)/sin(α − β)",
+        "(cos α − cos β)/cos(α − β)",
+        "(sin α + sin β)/sin(α + β)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Collinearity of (a cos α, b sin α), (a cos β, b sin β), and (ae, 0) yields e = (sin α + sin β)/sin(α + β).",
+      "questionImageAsset": "diagrams/m14_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "∫ [(1 − tan²x) cosec 2x / sec²x] dx equals:",
+      "options": [
+        "(ln|sin 2x|)/2 + C",
+        "(ln|cos 2x|)/2 + C",
+        "(ln(tan x))/2 + C",
+        "(ln|cos x + sin x|)/2 + C"
+      ],
+      "correctAnswer": "A",
+      "solution": "(1 − tan²x)/sec²x = cos 2x. Multiplying by cosec 2x gives cot 2x, whose integral is (1/2) ln|sin 2x| + C.",
+      "questionImageAsset": "diagrams/m14_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If f(x) = lim_{t→0} tan⁻¹[(e^(xt) − 1)/t], then lim_{x→0} [f(x) − x]/x³ is equal to:",
+      "options": [
+        "1/2",
+        "−1/2",
+        "1/3",
+        "−1/3"
+      ],
+      "correctAnswer": "D",
+      "solution": "f(x) = tan⁻¹(x) = x − x³/3 + x⁵/5 − … ⇒ lim_{x→0} [f(x) − x]/x³ = −1/3.",
+      "questionImageAsset": "diagrams/m14_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let A = {a, b} and n(B) = 4. The total number of possible relations from set B to set A is:",
+      "options": [
+        "2²",
+        "2³",
+        "2⁶",
+        "2^(2³)"
+      ],
+      "correctAnswer": "D",
+      "solution": "n(B × A) = 4 × 2 = 8. Total relations = 2⁸ = 2^(2³).",
+      "questionImageAsset": "diagrams/m14_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Find the variance for the data: 8, 12, 13, 15, 22.",
+      "options": [
+        "21.2",
+        "23",
+        "24.3",
+        "25.5"
+      ],
+      "correctAnswer": "A",
+      "solution": "Mean = 14. Σ(x_i − 14)² = 36 + 4 + 1 + 1 + 64 = 106. Variance = 106/5 = 21.2.",
+      "questionImageAsset": "diagrams/m14_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The solution of the inequality log_{log₂(x/2)}(x² − 10x + 22) > 0 is:",
+      "options": [
+        "(−∞, 3)",
+        "(5 − √3, 3) ∪ (5 + √3, 7)",
+        "(0, 5 − √3) ∪ (3, 4)",
+        "(7, ∞)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Domain requires log₂(x/2) > 0 (x > 2), log₂(x/2) ≠ 1 (x ≠ 4), and x² − 10x + 22 > 0 (x < 5 − √3 or x > 5 + √3). Case 1 (2 < x < 4): x² − 10x + 21 < 0 ⇒ 3 < x < 7, giving (3, 5 − √3). Case 2 (x > 4): x² − 10x + 21 > 0 ⇒ x > 7. Among the given options, (7, ∞) (option D) is the correct solution interval.",
+      "questionImageAsset": "diagrams/m14_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If ∫ cos⁴x dx = Ax + B sin 2x + C sin 4x, then {A, B, C} equals:",
+      "options": [
+        "{3/8, 1/8, 1/32}",
+        "{3/8, 1/2, 1/6}",
+        "{3/4, 1/4, 1/16}",
+        "{3/8, 1/4, 1/32}"
+      ],
+      "correctAnswer": "D",
+      "solution": "cos⁴x = [(1 + cos 2x)/2]² = (3 + 4 cos 2x + cos 4x)/8. Integrating gives (3/8)x + (1/4)sin 2x + (1/32)sin 4x, so {A, B, C} = {3/8, 1/4, 1/32}.",
+      "questionImageAsset": "diagrams/m14_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let α, β, γ be distinct complex numbers such that α/(1 − β) = β/(1 − γ) = γ/(1 − α) = λ. Then λ can be:",
+      "options": [
+        "ω",
+        "ω²",
+        "−ω²",
+        "none of these"
+      ],
+      "correctAnswer": "C",
+      "solution": "Nested substitution gives (1 + λ³)α = (1 + λ³)β = (1 + λ³)γ. For distinct numbers, λ³ = −1 ⇒ λ = −1, −ω, −ω².",
+      "questionImageAsset": "diagrams/m14_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The probability that a man can hit a target is 3/4. He tries 5 times. The probability that he hits the target at least three times is:",
+      "options": [
+        "291/364",
+        "371/464",
+        "471/502",
+        "459/512"
+      ],
+      "correctAnswer": "D",
+      "solution": "P = ⁵C₃(3/4)³(1/4)² + ⁵C₄(3/4)⁴(1/4) + ⁵C₅(3/4)⁵ = (270 + 405 + 243)/1024 = 918/1024 = 459/512.",
+      "questionImageAsset": "diagrams/m14_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Number of solutions of [y + [y]] = 2 cos x, where y = (1/3)[sin x + [sin x + [sin x]]] and [·] denotes the greatest integer function:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "none of these"
+      ],
+      "correctAnswer": "D",
+      "solution": "Simplifies to [sin x] = cos x, which has 0 solutions (since for cos x ∈ {−1, 0, 1}, [sin x] is never equal). Answer: none of these.",
+      "questionImageAsset": "diagrams/m14_q75.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let g(x) be a function defined on [−1, 1]. If the area of the equilateral triangle with two of its vertices at (0, 0) and (x, g(x)) is √3/4, then g(x) is:",
+      "options": [
+        "±√(1 − x²)",
+        "√(1 − x²)",
+        "−√(1 − x²)",
+        "None"
+      ],
+      "correctAnswer": "B",
+      "solution": "(√3/4)(x² + g(x)²) = √3/4 ⇒ g(x)² = 1 − x². As a function (single-valued), g(x) = √(1 − x²).",
+      "questionImageAsset": "diagrams/m14_q76.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "For an A.P. a₁, a₂, a₃, …, a_n, if a₁ + a₃ + a₅ = −12 and a₁a₂a₃ = 8, then a₂ + a₄ + a₆ is:",
+      "options": [
+        "−12",
+        "−16",
+        "−18",
+        "−21"
+      ],
+      "correctAnswer": "D",
+      "solution": "3a₃ = −12 ⇒ a₃ = −4. From a₁a₂a₃ = 8, d = −3 ⇒ a₁ = 2, a₂ = −1, a₄ = −7, a₆ = −13. Sum = −1 − 7 − 13 = −21.",
+      "questionImageAsset": "diagrams/m14_q77.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The general solution of 4 cot 2θ = cot²θ − tan²θ is:",
+      "options": [
+        "nπ ± 2π/3",
+        "nπ ± π/3",
+        "nπ ± π/4",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solution": "Factoring simplifies to (1 − tan²θ)(tan²θ − 2 tan θ + 1) = 0 ⇒ tan θ = ±1 ⇒ θ = nπ ± π/4.",
+      "questionImageAsset": "diagrams/m14_q78.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let f(x) = 2x² + 2/x² for 0 < |x| ≤ 2, and f(0) = 1. Then f(x) has:",
+      "options": [
+        "least value 4 but no greatest value",
+        "greatest value 4",
+        "neither greatest nor least value",
+        "least value 1 but no greatest value"
+      ],
+      "correctAnswer": "D",
+      "solution": "For 0 < |x| ≤ 2, f(x) ≥ 4 and → ∞ as x → 0. Including f(0) = 1 gives global minimum 1 and no greatest value.",
+      "questionImageAsset": "diagrams/m14_q79.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The coefficients of three consecutive terms in the expansion of (1 + x)^n are in the ratio 1 : 7 : 35. The value of n is:",
+      "options": [
+        "35",
+        "46",
+        "23",
+        "none of these"
+      ],
+      "correctAnswer": "C",
+      "solution": "(r + 1)/(n − r) = 1/7 ⇒ 8r = n − 7; (r + 2)/(n − r − 1) = 1/5. Solving simultaneously gives n = 23.",
+      "questionImageAsset": "diagrams/m14_q80.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If sin 2x cos y = (a² − 1)² + 1 and cos 2x sin y = a + 1, where x, y ∈ [0, π] and a ∈ R, then the number of ordered pairs (x, y) is ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "RHS ≥ 1 forces a² = 1 and sin 2x cos y = 1. Since cos 2x sin y = a + 1 and cos 2x = 0, a = −1. Solutions in [0, π]: (π/4, 0) and (3π/4, π) — 2 pairs.",
+      "questionImageAsset": "diagrams/m14_q81.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let y = cosec x − cot x. If (d²y/dx²)/y = λ sec²(x/2), then 1000λ is equal to ______.",
+      "options": [],
+      "correctAnswer": "500",
+      "solution": "y = tan(x/2). y' = (1/2)sec²(x/2), y'' = (1/2)tan(x/2)sec²(x/2) = (1/2)y sec²(x/2) ⇒ λ = 1/2 ⇒ 1000λ = 500.",
+      "questionImageAsset": "diagrams/m14_q82.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If two circles x² + y² + 2n₁x + 2y + 1/2 = 0 and x² + y² + n₂x + n₂y + n₁ = 1/2 intersect orthogonally (n₁, n₂ ∈ I), then the number of possible ordered pairs (n₁, n₂) is ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "2g₁g₂ + 2f₁f₂ = c₁ + c₂ ⇒ n₁n₂ + n₂ = n₁ ⇒ n₂ = 1 − 1/(1 + n₁). For integer n₂, 1 + n₁ = ±1 ⇒ (0, 0) and (−2, 2): 2 pairs.",
+      "questionImageAsset": "diagrams/m14_q83.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Number of terms in the expansion of (x^(1/3) + x^(2/5))^40 with integral power of x is ______.",
+      "options": [],
+      "correctAnswer": "3",
+      "solution": "Exponent = (40 − r)/3 + 2r/5 = (200 + r)/15. Integral for r ∈ {10, 25, 40} (3 terms).",
+      "questionImageAsset": "diagrams/m14_q84.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If D = [[0, aα², aβ²], [bα + c, 0, aγ²], [bβ + c, bγ + c, 0]] is a skew-symmetric matrix (α, β, γ distinct) and λ = det[[(a+1)², 1−a, 2−c], [3+c, (b+2)², (b+1)²], [(3−b)², b², c+3]], then |10λ| is equal to ______.",
+      "options": [],
+      "correctAnswer": "600",
+      "solution": "Skew-symmetry implies aα² + bα + c = 0 for three distinct values α, β, γ ⇒ a = b = c = 0. Substituting into the determinant gives λ = det[[1, 1, 2], [3, 4, 1], [9, 0, 3]] = 1(12) − 1(9 − 9) + 2(0 − 36) = 12 − 72 = −60. Hence |10λ| = |10 × (−60)| = 600.",
+      "questionImageAsset": "diagrams/m14_q85.png",
+      "diagramAsset": null
+    }
+  ]
+}

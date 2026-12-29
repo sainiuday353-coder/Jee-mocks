@@ -1,0 +1,1261 @@
+{
+  "id": "mock_test_4",
+  "title": "Mock Test 4",
+  "sourceLabel": "Full Test 5 (QFT-05)",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The number of four-digit numbers, all of whose digits are odd, such that the sum of their digits is 20, is",
+      "options": [
+        "85",
+        "25",
+        "68",
+        "165"
+      ],
+      "correctAnswer": "A",
+      "solution": "Digits 2aᵢ+1 with aᵢ ∈ {0..4}: Σaᵢ = 8. Solutions C(11,3) = 165; subtract those with some aᵢ ≥ 5: 4 × C(6,3) = 80. Count = 85.",
+      "questionImageAsset": "diagrams/m4_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The coefficient of x⁵ in the expansion of (1 + x − x²)⁷ − (1 − x − x²)⁷ is",
+      "options": [
+        "−70",
+        "0",
+        "252",
+        "−28"
+      ],
+      "correctAnswer": "D",
+      "solution": "With A = 1−x²: (A+x)⁷ − (A−x)⁷ = 2[7A⁶x + 35A⁴x³ + 21A²x⁵ + x⁷]. x⁵ coeff = 2[7·15 + 35(−4) + 21] = 2(−14) = −28.",
+      "questionImageAsset": "diagrams/m4_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "In triangle OAB, C divides AB internally in the ratio 2 : 1 and D is the midpoint of OA. If lines OC and BD meet at P such that OP⃗ = α OA⃗ + β OB⃗, then 4(α + β) =",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solution": "OC = (OA+2OB)/3. P = λ(OA+2OB)/3 = μ(OA/2) + (1−μ)OB ⇒ μ = ½, λ = ¾ ⇒ α + β = 3/4 ⇒ 4(α + β) = 3.",
+      "questionImageAsset": "diagrams/m4_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "For the hyperbola x²/a² − y²/b² = 1 whose conjugate axis has length 4√3 and whose directrices are x = ±1, a latus rectum subtends an angle α at the centre. Then cos α =",
+      "options": [
+        "−5/13",
+        "12/13",
+        "−12/13",
+        "5/13"
+      ],
+      "correctAnswer": "A",
+      "solution": "2b = 4√3 ⇒ b² = 12. a/e = 1 ⇒ c = a², c² = a²+12 ⇒ a² = 4, c = 4. LR ends (4, ±6): cos α = (16−36)/(16+36) = −5/13.",
+      "questionImageAsset": "diagrams/m4_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Lines L₁: (x−4)/1 = (y−2)/1 = (z−5)/1 and L₂: (x−3)/2 = y/1 = (z−3)/1 intersect at T. Let A(α, β, γ), β < 0, be such that TA is perpendicular to both L₁ and L₂ and |TA| = √2. The line through A parallel to L₁ meets the zx-plane at B. The distance of B from the origin is",
+      "options": [
+        "5√2",
+        "√2",
+        "√34",
+        "√65"
+      ],
+      "correctAnswer": "C",
+      "solution": "T = (1, −1, 2). d₁ × d₂ = (0, 1, −1) ⇒ A = T + (0, −1, 1) = (1, −2, 3). Line meets y=0 at B(3, 0, 5) ⇒ OB = √34.",
+      "questionImageAsset": "diagrams/m4_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "A chord PQ of the parabola y² = 8x passes through (10, 0). If the ordinates of P and Q are y₁ and y₂ and y₁² + y₂² = 208, the absolute value of the slope of PQ is",
+      "options": [
+        "2/√11",
+        "2/√23",
+        "1/√2",
+        "2/√3"
+      ],
+      "correctAnswer": "D",
+      "solution": "x = my + 10 ⇒ y² − 8my − 80 = 0. y₁+y₂ = 8m, y₁y₂ = −80. 64m² + 160 = 208 ⇒ m² = 3/4 ⇒ |slope| = 2/√3.",
+      "questionImageAsset": "diagrams/m4_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The number of relations on {1, 2, 3} which are symmetric and transitive but not reflexive is",
+      "options": [
+        "5",
+        "15",
+        "9",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solution": "Total symmetric & transitive = Bell(3) + ... = 15. Reflexive ones = Bell(3) = 5. Non-reflexive = 15 − 5 = 10.",
+      "questionImageAsset": "diagrams/m4_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let f : ℝ → ℝ be differentiable with f(x+y) = f(x) + f(y) + 2xy − 1 for all x, y, and f'(0) = 3. If f(x) = kx has equal roots, the sum of all possible values of k is",
+      "options": [
+        "10",
+        "5",
+        "6",
+        "4"
+      ],
+      "correctAnswer": "C",
+      "solution": "f(0)=1, f(x) = x² + 3x + 1. x² + (3−k)x + 1 = 0 has equal roots ⇒ (3−k)² = 4 ⇒ k = 1, 5. Sum = 6.",
+      "questionImageAsset": "diagrams/m4_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let J = ∫₁³ [x + 1/x] dx = p + q√5, with p, q rational and [t] the greatest integer function. Then p + q =",
+      "options": [
+        "19/3",
+        "9",
+        "7",
+        "5"
+      ],
+      "correctAnswer": "C",
+      "solution": "x + 1/x = 3 at x = (3+√5)/2. Value is 3 in [1, (3−√5)/2) and ((3+√5)/2, 3], 2 otherwise. J = 8 − √5 ⇒ p + q = 7.",
+      "questionImageAsset": "diagrams/m4_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let R = {(x, y) : x² − 4x − 5 ≤ y ≤ 6 − |x−1| − |x−3|}. The area of R is",
+      "options": [
+        "36",
+        "52",
+        "48",
+        "20"
+      ],
+      "correctAnswer": "B",
+      "solution": "Upper boundary meets parabola at x = −1 and 5. Area = 40/3 + 76/3 + 40/3 = 52.",
+      "questionImageAsset": "diagrams/m4_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let y = y(x) solve x dy/dx = y(2 + 3x²), x > 0, y(1) = e. Then ∫₁² y(x) dx =",
+      "options": [
+        "(e⁸ − e²)/3",
+        "(e⁸ − e)/3",
+        "(e⁸ − e)/3 + e",
+        "e⁸ − e"
+      ],
+      "correctAnswer": "B",
+      "solution": "dy/y = (2/x + 3x²) dx ⇒ y = x² e^(x³) (using y(1)=e). ∫₁² x² e^(x³) dx = (e⁸ − e)/3.",
+      "questionImageAsset": "diagrams/m4_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let z, w be non-zero complex numbers, arg(z) ∈ (−π, π].\nStatement I: If |z+w| = |z−w| and |z| = 2|w|, then z⁴ + 4w⁴ = 0.\nStatement II: If |z| = |w| and arg(z) − arg(w) = 2π/3, then |(z+w)/(z−w)| = √3.",
+      "options": [
+        "Both I and II correct",
+        "Both I and II incorrect",
+        "I correct, II incorrect",
+        "I incorrect, II correct"
+      ],
+      "correctAnswer": "B",
+      "solution": "I: z/w = ±2i ⇒ z⁴ = 16w⁴ ⇒ z⁴+4w⁴ ≠ 0 (false). II: |(z+w)/(z−w)| = cot(π/3) = 1/√3 ≠ √3 (false).",
+      "questionImageAsset": "diagrams/m4_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "A factory has machines M₁ and M₂. Given P(M₁ out) = 0.4, P(at least one out) = 0.6, and P(M₂ out | M₁ out) = 0.25. The probability that exactly one machine is out of service is",
+      "options": [
+        "0.5",
+        "0.4",
+        "0.35",
+        "0.7"
+      ],
+      "correctAnswer": "A",
+      "solution": "P(M₁∩M₂) = 0.25×0.4 = 0.1. P(exactly one) = P(M₁∪M₂) − P(M₁∩M₂) = 0.6 − 0.1 = 0.5.",
+      "questionImageAsset": "diagrams/m4_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The graph of y = x² + px + q, q > 0, passes through (3, 5) and meets the x-axis at A and B with AB = 2√5. Then p + q =",
+      "options": [
+        "8 − 4√10",
+        "6 − 2√10",
+        "8 + 4√10",
+        "14 + 6√10"
+      ],
+      "correctAnswer": "C",
+      "solution": "9 + 3p + q = 5 ⇒ q = −4 − 3p. AB² = p² − 4q = 20 ⇒ p² + 12p − 4 = 0 ⇒ p = −6 + 2√10, q = 14 − 6√10 (or −6−2√10, 14+6√10). p+q = 8 + 4√10.",
+      "questionImageAsset": "diagrams/m4_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "An A.P. a₁, a₂, ..., aₙ has an odd number of terms and common difference 3. If ∑ (i=1 to n) aᵢ = 375 and ∑ (j=1 to (n−1)/2) a₂ⱼ = 175, then a₁ =",
+      "options": [
+        "46",
+        "25",
+        "15",
+        "4"
+      ],
+      "correctAnswer": "D",
+      "solution": "n = 2m+1: n·a_(m+1) = 375; m·a_(m+1) = 175 ⇒ n/m = 15/7 ⇒ m=7, n=15, a₈ = 25 ⇒ a₁ = 25 − 21 = 4.",
+      "questionImageAsset": "diagrams/m4_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "A fair die is rolled twice, giving a and b. The probability that a, b and 10 − a are distinct and form a G.P. is",
+      "options": [
+        "5/36",
+        "1/18",
+        "1/9",
+        "1/12"
+      ],
+      "correctAnswer": "B",
+      "solution": "b² = a(10−a), 1 ≤ a, b ≤ 6: (a,b) = (1,3) and (2,4) → 2/36 = 1/18.",
+      "questionImageAsset": "diagrams/m4_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "P(2+5cosθ, 3+5sinθ) and Q(2+5cosφ, 3+5sinφ) lie on x² + y² − 4x − 6y − 12 = 0 with φ − θ = π/2. If α and β are distances of P and Q from the x-axis, the maximum value of α² + β² is",
+      "options": [
+        "43 + 30√2",
+        "73",
+        "68 + 30√2",
+        "43 + 15√2"
+      ],
+      "correctAnswer": "A",
+      "solution": "α² + β² = (3+5sinθ)² + (3+5cosθ)² = 43 + 30(sinθ + cosθ) ≤ 43 + 30√2.",
+      "questionImageAsset": "diagrams/m4_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "A and B are 2×2 real matrices with A + B = AB. If A + B = [[1, −1], [1, 1]], the sum of all entries of (BA)⁷ is",
+      "options": [
+        "−16",
+        "16",
+        "−8",
+        "32"
+      ],
+      "correctAnswer": "B",
+      "solution": "BA = A + B = M = √2·Rot(45°). M⁷ = 8√2·Rot(315°) = [[8, 8], [−8, 8]]. Sum = 16.",
+      "questionImageAsset": "diagrams/m4_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the mirror image of line M: (x+1)/2 = (y−2)/3 = (z−6)/1 in line L: (x+1)/2 = (y−2)/2 = (z−6)/(−1) passes through (a, b, 0), then a + b =",
+      "options": [
+        "25",
+        "−2",
+        "−11",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solution": "Both lines pass through (−1, 2, 6). Reflected direction d_M' = (2, 3, 1) − 2·(d_M·d_L/|d_L|²)·d_L = (2, 1, −3)? Solving at z=0 gives (3, 4, 0) ⇒ a + b = 7.",
+      "questionImageAsset": "diagrams/m4_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let y = y(x) solve dy/dx + 2 tan y = e⁻ˣ sec y, y(0) = 0. The maximum value of y(x) for x > 0 is",
+      "options": [
+        "sin⁻¹(1/e)",
+        "sin⁻¹(1/8)",
+        "sin⁻¹(1/(2e))",
+        "sin⁻¹(1/4)"
+      ],
+      "correctAnswer": "D",
+      "solution": "u = sin y: du/dx + 2u = e⁻ˣ ⇒ u = e⁻ˣ − e⁻²ˣ. Max at e⁻ˣ = ½: u = ¼ ⇒ y = sin⁻¹(1/4).",
+      "questionImageAsset": "diagrams/m4_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let α, β ∈ (0, π/2) satisfy cos(α−β) = 3cos(α+β) and sinα sinβ = 1/4. Then [2(tanα + tanβ)]² = ______.",
+      "options": [],
+      "correctAnswer": "15",
+      "solution": "cos α cos β + sin α sin β = 3(cos α cos β − sin α sin β) ⇒ cos α cos β = 2 sin α sin β = 1/2. Thus cos(α + β) = 1/2 − 1/4 = 1/4, and sin(α + β) = √15/4. Therefore tan α + tan β = sin(α + β)/(cos α cos β) = √15/2, so [2(tan α + tan β)]² = 15.",
+      "questionImageAsset": "diagrams/m4_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let S be the set of all critical points of f(x) = (x² − 8)e^(−|x−1|). The sum of the squares of all elements of S is ______.",
+      "options": [],
+      "correctAnswer": "33",
+      "solution": "At x=1 not differentiable (f'(1⁻)=−5, f'(1⁺)=9). On x>1: x=4; on x<1: x=−4. S = {−4, 1, 4}. 16 + 1 + 16 = 33.",
+      "questionImageAsset": "diagrams/m4_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let A = [[1, 1], [1, 2]], B = [[1, 0], [1, 1]], C = [[k+1, 1], [7, k]], k ∈ ℝ. If X is a 2×2 matrix with AXB = C and trace of X equal to 4, then |X + I| = ______.",
+      "options": [],
+      "correctAnswer": "10",
+      "solution": "X = A⁻¹CB⁻¹. Trace 4k−8 = 4 ⇒ k = 3. X = [[2, −1], [1, 2]]. |X + I| = |[[3, −1], [1, 3]]| = 10.",
+      "questionImageAsset": "diagrams/m4_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If ∫₀^(π/4) [sin 2x (2sin x + cos x)² / (cos²x (sin x + cos x)⁴)] dx = α + β logₑ 2, α, β ∈ ℚ, then 6(α + β) = ______.",
+      "options": [],
+      "correctAnswer": "19",
+      "solution": "t = tan x: integrand = 2t(2t+1)²/(1+t)⁴. Integral = 8 ln 2 − 29/6 ⇒ α = −29/6, β = 8 ⇒ 6(α+β) = 19.",
+      "questionImageAsset": "diagrams/m4_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If ∑ (k=1 to 5) sin⁻¹(sin k) = aπ + b and cos⁻¹(cos 4) = cπ + d, where a, b, c, d are integers, then |b − d| = ______.",
+      "options": [],
+      "correctAnswer": "1",
+      "solution": "Evaluating each term in [−π/2, π/2]: sin⁻¹(sin 1) = 1, sin⁻¹(sin 2) = π − 2, sin⁻¹(sin 3) = π − 3, sin⁻¹(sin 4) = π − 4, sin⁻¹(sin 5) = 5 − 2π. Sum = π − 3 ⇒ a = 1, b = −3. Also cos⁻¹(cos 4) = 2π − 4 ⇒ c = 2, d = −4. Therefore |b − d| = |−3 − (−4)| = 1.",
+      "questionImageAsset": "diagrams/m4_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A nucleus at rest splits into two fragments whose radii are in the ratio 3 : 4. The energy Q released appears as their kinetic energy. The kinetic energy of the smaller fragment is",
+      "options": [
+        "16Q/25",
+        "64Q/91",
+        "4Q/7",
+        "27Q/91"
+      ],
+      "correctAnswer": "B",
+      "solution": "m ∝ R³ ⇒ 27 : 64. Equal momentum ⇒ KE ∝ 1/m ⇒ KE₁ = (64/91)Q.",
+      "questionImageAsset": "diagrams/m4_q26.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The speed of the electron in a certain orbit of Li²⁺ is the same as in the ground state of hydrogen. For these two orbits, the ratio of frequency of revolution in Li²⁺ to that in hydrogen is",
+      "options": [
+        "1",
+        "3",
+        "1/3",
+        "1/9"
+      ],
+      "correctAnswer": "C",
+      "solution": "v ∝ Z/n ⇒ n = 3 for Li²⁺ (Z=3). r = n²a₀/Z = 3a₀ ⇒ f = v/(2πr) is 1/3 of hydrogen's.",
+      "questionImageAsset": "diagrams/m4_q27.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Charges +4q and −2q lie inside a spherical surface of radius R and centre O; +5q lies outside. An infinitely long straight wire of linear charge density λ = √3 q / R passes through the sphere at perpendicular distance R/2 from O. The net electric flux through the spherical surface is",
+      "options": [
+        "2q/ε₀",
+        "5q/ε₀",
+        "7q/(2ε₀)",
+        "10q/ε₀"
+      ],
+      "correctAnswer": "B",
+      "solution": "Chord length = 2√(R² − R²/4) = √3 R ⇒ wire charge inside = λ·√3 R = 3q. Total q_in = 4q − 2q + 3q = 5q ⇒ φ = 5q/ε₀.",
+      "questionImageAsset": "diagrams/m4_q28.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A coil of 200 turns carries a current of 1 A and the flux linked with each turn is 4 × 10⁻⁴ Wb. The current is reduced uniformly to zero in 8 ms. The magnitude of the average induced emf is",
+      "options": [
+        "20 V",
+        "10 V",
+        "0.05 V",
+        "5 V"
+      ],
+      "correctAnswer": "B",
+      "solution": "ε = NΔφ/Δt = 200 × 4×10⁻⁴ / (8×10⁻³) = 10 V.",
+      "questionImageAsset": "diagrams/m4_q29.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 30,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A resistor across a cell of emf 9.0 V dissipates 4.0 W, and the terminal potential difference is 8.0 V. The resistor is replaced by a 4.0 Ω resistor. The heat generated in the internal resistance in 1 minute is",
+      "options": [
+        "270 J",
+        "30 J",
+        "540 J",
+        "4.5 J"
+      ],
+      "correctAnswer": "A",
+      "solution": "I = P/V = 0.5 A; r = (9−8)/0.5 = 2 Ω, R = 16 Ω. With 4 Ω: I = 9/6 = 1.5 A. Heat in r = I²rt = 2.25×2×60 = 270 J.",
+      "questionImageAsset": "diagrams/m4_q30.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A uniform solid sphere of radius R had mass M before a spherical cavity of radius R/3 was cut out. The centre O' of the cavity is R/2 from centre O. A point mass m is placed inside the cavity. If the gravitational force on m is GMm/(αR²), then α =",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solution": "Inside a spherical cavity of a uniform sphere, field is uniform: g = (GM/R³)(OO') = GM/(2R²) ⇒ α = 2.",
+      "questionImageAsset": "diagrams/m4_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Water stands 4 m high in a large open tank on the ground. It flows out through a small hole in its side, 1 m above the ground. The angle with the horizontal at which the water strikes the ground is",
+      "options": [
+        "45°",
+        "60°",
+        "tan⁻¹(1/2)",
+        "30°"
+      ],
+      "correctAnswer": "D",
+      "solution": "Depth h = 3 m ⇒ v_x = √(6g). Falls 1 m ⇒ v_y = √(2g). tan θ = v_y/v_x = 1/√3 ⇒ θ = 30°.",
+      "questionImageAsset": "diagrams/m4_q32.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 33,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A bar magnet of magnetic length L is placed vertically. Poles N, S and point Q form an equilateral triangle (side L), and P is on the axis at distance L from N. If B_P and B_Q are the field magnitudes at P and Q, then B_P / B_Q =",
+      "options": [
+        "3/8",
+        "2√3/9",
+        "3/4",
+        "√3/4"
+      ],
+      "correctAnswer": "C",
+      "solution": "P: B_P = km(1/L² − 1/4L²) = 3km/(4L²). Q: two equal fields km/L² at 120° ⇒ B_Q = km/L². Ratio = 3/4.",
+      "questionImageAsset": "diagrams/m4_q33.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 34,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A flexible circular loop of radius 30 cm and resistance 10 Ω is in a uniform magnetic field of 2.0 T normal to its plane. Its radius decreases uniformly at 2.0 cm/s (resistance unchanged). The charge that flows through the loop in the first 5.0 s is",
+      "options": [
+        "8π mC",
+        "10π mC",
+        "2π mC",
+        "12π mC"
+      ],
+      "correctAnswer": "B",
+      "solution": "Δφ = B·π(0.3² − 0.2²) = 0.1π Wb. q = Δφ/R = 0.01π C = 10π mC.",
+      "questionImageAsset": "diagrams/m4_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a hydraulic lift the smaller piston has area 4 cm² and the larger piston 400 cm². The smaller piston is pushed down by 25 cm. The distance through which the larger piston rises is",
+      "options": [
+        "2.5 cm",
+        "25 m",
+        "0.25 mm",
+        "2.5 mm"
+      ],
+      "correctAnswer": "D",
+      "solution": "4 × 25 = 400 × h ⇒ h = 0.25 cm = 2.5 mm.",
+      "questionImageAsset": "diagrams/m4_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Match List-I (EM wave) with List-II (Property/Application):",
+      "options": [
+        "A-II, B-I, C-III, D-IV",
+        "A-IV, B-I, C-III, D-II",
+        "A-II, B-III, C-I, D-IV",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "correctAnswer": "B",
+      "solution": "Microwaves: water molecule resonance (IV); Infrared: snakes detect (I); UV: insects see (III); Gamma: cancer therapy (II).",
+      "tableHeaders": [
+        "List-I",
+        "Wave",
+        "List-II",
+        "Property"
+      ],
+      "tableRows": [
+        [
+          "A",
+          "Microwaves",
+          "I",
+          "Snakes can detect these waves"
+        ],
+        [
+          "B",
+          "Infrared waves",
+          "II",
+          "Used to destroy cancer cells"
+        ],
+        [
+          "C",
+          "Ultraviolet rays",
+          "III",
+          "Visible range of many insects"
+        ],
+        [
+          "D",
+          "Gamma rays",
+          "IV",
+          "Resonant frequency of water molecules"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m4_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A uniform rod of mass M and length L is free to rotate in a horizontal plane about a fixed vertical axis through O (at distance L/6 from one end). A constant force F acts at one end, always perpendicular to the rod. Starting from rest, the time taken to complete the first revolution is",
+      "options": [
+        "√(14πML/(15F))",
+        "√(2πML/F)",
+        "√(14πML/(3F))",
+        "√(7πML/(3F))"
+      ],
+      "correctAnswer": "C",
+      "solution": "I = ML²/12 + M(L/3)² = 7ML²/36. τ = F(L/6) ⇒ α = 6F/(7ML). 2π = ½ α t² ⇒ t = √(14πML/(3F)).",
+      "questionImageAsset": "diagrams/m4_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two thin prisms P₁ and P₂ are combined to give dispersion without deviation. The angle of P₁ is 9°. Refractive indices (red, yellow, violet): P₁ (1.51, 1.52, 1.53); P₂ (1.76, 1.78, 1.80). The angle between the emergent violet and red rays is",
+      "options": [
+        "0.18°",
+        "0.42°",
+        "0.06°",
+        "0.24°"
+      ],
+      "correctAnswer": "C",
+      "solution": "No deviation: 0.52×9 = 0.78×A₂ ⇒ A₂ = 6°. Net dispersion = 0.02×9 − 0.04×6 = −0.06° ⇒ 0.06°.",
+      "questionImageAsset": "diagrams/m4_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A long solid cylinder of radius R = 1.5 cm has volume charge density ρ = ρ₀(r/R), ρ₀ = 12 μC m⁻³. A thin coaxial cylindrical shell of radius 2R carries uniform surface charge density σ. If the electric field outside the shell is zero, σ =",
+      "options": [
+        "+30 nC m⁻²",
+        "−45 nC m⁻²",
+        "−60 nC m⁻²",
+        "−30 nC m⁻²"
+      ],
+      "correctAnswer": "D",
+      "solution": "q_cyl/L = ∫ 2πr ρ₀(r/R) dr = 2πρ₀R²/3. Shell: σ·2π(2R) = −2πρ₀R²/3 ⇒ σ = −ρ₀R/6 = −30 nC m⁻².",
+      "questionImageAsset": "diagrams/m4_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Three samples of the same ideal gas, of masses m, 2m and 3m, are kept in containers of the same fixed volume. Which graph correctly shows the variation of pressure P with temperature t (°C) for the three samples?",
+      "options": [
+        "Straight lines meeting at t = −273.15 °C; slope 3m > 2m > m",
+        "Straight lines meeting at t = −273.15 °C; slope m > 2m > 3m",
+        "Straight lines meeting at t = 0 °C; slope 3m > 2m > m",
+        "Straight lines meeting at t = 0 °C; slope m > 2m > 3m"
+      ],
+      "correctAnswer": "A",
+      "solution": "P = (m/M)(R/V)(t + 273.15) is linear in t, zero at −273.15 °C, slope ∝ m ⇒ 3m steepest.",
+      "questionImageAsset": "diagrams/m4_q40.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 41,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two small loudspeakers S₁ and S₂, driven by the same oscillator, vibrate in opposite phase. A listener at P is 5.0 m from S₁ and 8.4 m from S₂ (speed of sound 340 m/s). The number of frequencies in 220 Hz to 780 Hz for which the listener hears minimum intensity is",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solution": "Opposite phase ⇒ minimum when Δx = nλ = 3.4 m ⇒ f = 100n. In [220, 780]: n = 3, 4, 5, 6, 7 → 5 frequencies.",
+      "questionImageAsset": "diagrams/m4_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Assertion (A): The internal energy of a system is an intensive variable.\nReason (R): The internal energy of an ideal gas depends only on its temperature.",
+      "options": [
+        "Both true, R explains A",
+        "Both true, R doesn't explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "correctAnswer": "D",
+      "solution": "Internal energy is extensive ⇒ (A) false. For an ideal gas, U depends only on T ⇒ (R) true.",
+      "questionImageAsset": "diagrams/m4_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Statement I: If two planets have masses in ratio 2 : 1 and surface accelerations due to gravity in ratio 8 : 1, the periods of satellites revolving close to their surfaces are in ratio 1 : 4.\nStatement II: If two planets have the same surface g, satellites revolving close to their surfaces have the same time period.",
+      "options": [
+        "Both I and II true",
+        "Both I and II false",
+        "I true, II false",
+        "I false, II true"
+      ],
+      "correctAnswer": "C",
+      "solution": "T = 2π√(R/g) and R ∝ √(M/g) ⇒ R₁/R₂ = 1/2 ⇒ T₁/T₂ = 1/4 (I true). II false (T also depends on R).",
+      "questionImageAsset": "diagrams/m4_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "For a logic circuit where gate1 = NAND(A, A), gate2 = NAND(Ā, B), and final gate = NOR(A, A + B̄) = Ā·B, the truth table output Y = 1 occurs ONLY when:",
+      "options": [
+        "A = 0, B = 0",
+        "A = 0, B = 1",
+        "A = 1, B = 0",
+        "A = 1, B = 1"
+      ],
+      "correctAnswer": "B",
+      "solution": "Gate 1 gives NAND(A, A) = A'. Gate 2 gives NAND(A', B) = (A'·B)' = A + B'. Final NOR gate gives Y = (A + A + B')' = (A + B')' = A'·B. Therefore Y = 1 only when A = 0 and B = 1.",
+      "questionImageAsset": "diagrams/m4_q44.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 45,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In free space, point charges +4 μC and −4 μC are fixed at (0, 0, 3) m and (0, 0, −3) m. A particle of mass 1 g and charge +2 μC is released from rest at (0, 0, 1) m. Its speed when it reaches the origin is (1/(4πε₀) = 9 × 10⁹ N m² C⁻²)",
+      "options": [
+        "6√3 m/s",
+        "6√2 m/s",
+        "3√2 m/s",
+        "6 m/s"
+      ],
+      "correctAnswer": "D",
+      "solution": "V(0,0,1) = kq(1/2 − 1/4) = 9000 V; V(0) = 0. ½ mv² = 2×10⁻⁶×9000 = 0.018 J ⇒ v = 6 m/s.",
+      "questionImageAsset": "diagrams/m4_q45.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 46,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "The speed of light in the material of a thin concave-convex lens is 1.8 × 10⁸ m/s. The radii of curvature of its convex and concave surfaces are 10 cm and 40 cm. The power of the lens is ______ D. (c = 3 × 10⁸ m/s)",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "n = 5/3. P = (n−1)(1/R₁ − 1/R₂) = (2/3)(10 − 2.5) = 5 D.",
+      "questionImageAsset": "diagrams/m4_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A river 1 km wide flows at 2 km/h. A swimmer crosses it swimming upstream at angle θ with the bank (cos θ = 5/13), and reaches the opposite bank 0.25 km upstream of the point directly opposite. The speed of the swimmer in still water is ______ km/h.",
+      "options": [],
+      "correctAnswer": "13",
+      "solution": "Time = 1/(12v/13). Drift = (5v/13 − 2)·13/(12v) = 0.25 ⇒ 5v − 26 = 3v ⇒ v = 13 km/h.",
+      "questionImageAsset": "diagrams/m4_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "The height of a liquid column is measured as 10.0 cm with least count 0.1 cm. The density of the liquid is (2.00 ± 0.04) g cm⁻³. Taking g as exact, the maximum percentage error in the pressure due to the liquid column is ______.",
+      "options": [],
+      "correctAnswer": "3",
+      "solution": "% error = %Δρ + %Δh = (0.04/2.00)×100 + (0.1/10.0)×100 = 2% + 1% = 3%.",
+      "questionImageAsset": "diagrams/m4_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A horizontal conducting rod of length 30 cm is pulled at constant speed 5 m/s up two parallel rails inclined at 37° in a uniform vertical magnetic field of 0.5 T. If resistance is 3 Ω, the current through the resistor is ______ mA. (sin 37° = 0.6)",
+      "options": [],
+      "correctAnswer": "200",
+      "solution": "emf = BvL cos 37° = 0.5×5×0.3×0.8 = 0.6 V. I = 0.6/3 = 0.2 A = 200 mA.",
+      "questionImageAsset": "diagrams/m4_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A uniform wire is bent into a circular ring of one turn; its moment of inertia about the axis through its centre perpendicular to its plane is I₁. The same wire bent into a coil of 3 turns has moment of inertia I₂ about the same axis. The ratio I₁/I₂ is ______.",
+      "options": [],
+      "correctAnswer": "9",
+      "solution": "I₁ = MR². For 3 turns, r = R/3 ⇒ I₂ = M(R/3)² = I₁/9 ⇒ I₁/I₂ = 9.",
+      "questionImageAsset": "diagrams/m4_q50.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 51,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Orders of basic strength of aromatic amines in aqueous medium:\nA. p-methoxyaniline > Aniline > m-methoxyaniline\nB. Aniline > m-chloroaniline > m-methoxyaniline\nC. p-methylaniline > p-methoxyaniline > Aniline\nD. Aniline > m-nitroaniline > p-nitroaniline\nE. Aniline > p-chloroaniline > m-chloroaniline\nThe number of correct orders is",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "C",
+      "solution": "A ✓, D ✓, E ✓ (p-Cl > m-Cl). B ✗ (m-OMe > m-Cl), C ✗ (p-OMe > p-Me). Count = 3.",
+      "questionImageAsset": "diagrams/m4_q51.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 52,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Match List-I (Deficiency disease) with List-II (Vitamin):",
+      "options": [
+        "A-II, B-IV, C-I, D-III",
+        "A-II, B-I, C-IV, D-III",
+        "A-III, B-I, C-IV, D-II",
+        "A-III, B-IV, C-I, D-II"
+      ],
+      "correctAnswer": "C",
+      "solution": "Osteomalacia → Vitamin D (III); Increased RBC fragility → Vitamin E (I); Blood clotting → Vitamin K (IV); Pernicious anaemia → Vitamin B₁₂ (II).",
+      "tableHeaders": [
+        "List-I",
+        "Disease",
+        "List-II",
+        "Vitamin"
+      ],
+      "tableRows": [
+        [
+          "A",
+          "Osteomalacia",
+          "I",
+          "Vitamin E"
+        ],
+        [
+          "B",
+          "Increased fragility of RBCs",
+          "II",
+          "Vitamin B₁₂"
+        ],
+        [
+          "C",
+          "Increased blood clotting time",
+          "III",
+          "Vitamin D"
+        ],
+        [
+          "D",
+          "Pernicious anaemia",
+          "IV",
+          "Vitamin K"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m4_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "A. One mole of CrCl₃·4NH₃ gives one mole of AgCl with excess AgNO₃; the coordination number of Cr is 6.\nB. [Ag(NH₃)₂]⁺ is linear.\nC. [Ni(CO)₄] is square planar.\nD. Coordination number of Co in [Co(en)₃]³⁺ is 3.\nE. Coordination number of Co in [Co(EDTA)]⁻ is 6.",
+      "options": [
+        "A, B and E only",
+        "A, B and D only",
+        "C, D and E only",
+        "A, C and E only"
+      ],
+      "correctAnswer": "A",
+      "solution": "A ✓, B ✓, E ✓. C ✗ (tetrahedral), D ✗ (CN = 6).",
+      "questionImageAsset": "diagrams/m4_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Statement I: Ethylcyclobutane reacts with HBr to give a tertiary bromide having a five-membered ring and no chiral carbon as the major product.\nStatement II: During the reaction of 2-methylbut-2-ene with bromine water, water attacks the intermediate bromonium ion at the less substituted carbon.",
+      "options": [
+        "Both I and II true",
+        "Both I and II false",
+        "I true, II false",
+        "I false, II true"
+      ],
+      "correctAnswer": "C",
+      "solution": "I ✓ (ring expansion to 1-bromo-1-methylcyclopentane, achiral). II ✗ (water attacks the MORE substituted carbon).",
+      "questionImageAsset": "diagrams/m4_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "An alkyl bromide (trans-2-methylcyclohexyl bromide) reacts with (i) NaI (1 equiv.)/acetone, then (ii) NaCN/DMSO. The major product has:",
+      "options": [
+        "Inverted CN relative to original Br",
+        "Retained CN (double inversion) relative to original Br",
+        "Elimination alkene",
+        "Racemic mixture"
+      ],
+      "correctAnswer": "B",
+      "solution": "Step (i) with NaI/acetone is an Sₙ2 (Finkelstein) reaction giving inversion (cis-2-methylcyclohexyl iodide). Step (ii) with NaCN/DMSO is a second Sₙ2 reaction giving a second inversion, so the final nitrile has net retention of configuration relative to the original Br (trans-2-methylcyclohexyl cyanide).",
+      "questionImageAsset": "diagrams/m4_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Among B₂, O₂⁻, B₂²⁻ and N₂⁺, the bond order and nature of bonds in the only diamagnetic species are:",
+      "options": [
+        "2 (two π bonds only)",
+        "1 (one π bond only)",
+        "2 (one σ and one π bond)",
+        "1 (one σ bond only)"
+      ],
+      "correctAnswer": "A",
+      "solution": "B₂²⁻ (12 e⁻) is diamagnetic with π(2p)⁴: bond order 2, two π bonds only.",
+      "questionImageAsset": "diagrams/m4_q56.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Match List-I (Reaction) with List-II (Spontaneity):",
+      "options": [
+        "A-III, B-IV, C-II, D-I",
+        "A-II, B-I, C-IV, D-III",
+        "A-IV, B-III, C-I, D-II",
+        "A-III, B-IV, C-I, D-II"
+      ],
+      "correctAnswer": "D",
+      "solution": "A (ΔH<0, ΔS<0): low T (III). B (ΔH>0, ΔS>0): high T (IV). C (ΔH<0, ΔS>0): always (I). D (ΔH>0, ΔS<0): never (II).",
+      "tableHeaders": [
+        "List-I",
+        "Reaction",
+        "List-II",
+        "Spontaneity"
+      ],
+      "tableRows": [
+        [
+          "A",
+          "N₂(g) + 3H₂(g) → 2NH₃(g)",
+          "I",
+          "Spontaneous at all temperatures"
+        ],
+        [
+          "B",
+          "CaCO₃(s) → CaO(s) + CO₂(g)",
+          "II",
+          "Non-spontaneous at all T"
+        ],
+        [
+          "C",
+          "2H₂O₂(l) → 2H₂O(l) + O₂(g)",
+          "III",
+          "Spontaneous only at low T"
+        ],
+        [
+          "D",
+          "3O₂(g) → 2O₃(g)",
+          "IV",
+          "Spontaneous only at high T"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m4_q57.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The total number of stereoisomers for the complex [Co(NH₃)₂(H₂O)₂Cl₂]⁺ is",
+      "options": [
+        "8",
+        "5",
+        "6",
+        "4"
+      ],
+      "correctAnswer": "C",
+      "solution": "[M(a)₂(b)₂(c)₂] has 5 geometric isomers, one (all-cis) is chiral ⇒ 6 stereoisomers.",
+      "questionImageAsset": "diagrams/m4_q58.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Statement I: The correct order of electronegativity is Cl > O > Br > C.\nStatement II: The electronegativity of aluminium is higher than that of gallium.",
+      "options": [
+        "Both I and II true",
+        "Both I and II false",
+        "I true, II false",
+        "I false, II true"
+      ],
+      "correctAnswer": "B",
+      "solution": "I ✗ (O 3.44 > Cl 3.16). II ✗ (Ga 1.81 > Al 1.61). Both false.",
+      "questionImageAsset": "diagrams/m4_q59.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "p-Chloroaniline → (i) NaNO₂/HCl, (ii) CuBr → A → CH₃Br (1 equiv.) + Na/dry ether → B → (i) KMnO₄/KOH, Δ, (ii) H₃O⁺ → C. The molar mass of major product C (g/mol) is (C = 12, H = 1, O = 16, Cl = 35.5, Br = 80)",
+      "options": [
+        "201",
+        "126.5",
+        "223",
+        "156.5"
+      ],
+      "correctAnswer": "D",
+      "solution": "p-Chloroaniline → p-bromochlorobenzene → 4-chlorotoluene → 4-chlorobenzoic acid (C₇H₅ClO₂): 84+5+35.5+32 = 156.5.",
+      "questionImageAsset": "diagrams/m4_q60.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "3-Methylpentan-2-ol → conc. H₂SO₄, Δ → A → (i) O₃, (ii) Zn/H₂O → B + C. Identify B and C:",
+      "options": [
+        "B = CH₃COCH₃, C = CH₃CHO",
+        "B = CH₃COCH₃, C = CH₃CH₂CHO",
+        "B = CH₃COCH₃, C = HCHO",
+        "B = CH₃CHO, C = CH₃COCH₂CH₃"
+      ],
+      "correctAnswer": "D",
+      "solution": "Zaitsev alkene: 3-methylpent-2-ene CH₃CH=C(CH₃)CH₂CH₃. Ozonolysis gives CH₃CHO (B) + CH₃COCH₂CH₃ (C).",
+      "questionImageAsset": "diagrams/m4_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Match List-I (Molecule) with List-II (Electrons around central atom):",
+      "options": [
+        "A-III, B-IV, C-II, D-I",
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-I, C-II, D-IV",
+        "A-II, B-IV, C-III, D-I"
+      ],
+      "correctAnswer": "D",
+      "solution": "PF₅: 10 (II); BF₃: 6 (IV); SF₆: 12 (III); NO₂: 7 (I).",
+      "tableHeaders": [
+        "List-I",
+        "Molecule",
+        "List-II",
+        "Electrons"
+      ],
+      "tableRows": [
+        [
+          "A",
+          "PF₅",
+          "I",
+          "7"
+        ],
+        [
+          "B",
+          "BF₃",
+          "II",
+          "10"
+        ],
+        [
+          "C",
+          "SF₆",
+          "III",
+          "12"
+        ],
+        [
+          "D",
+          "NO₂",
+          "IV",
+          "6"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m4_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "For a reversible reaction:\nA. The activation energy decreases as temperature is raised.\nB. A rise in T increases the rate constant of the endothermic direction by a larger factor than the exothermic direction.\nC. Plots of ln k vs 1/T for forward and reverse reactions are parallel straight lines.\nD. Equilibrium constant K increases with T when E_a(forward) > E_a(reverse).\nThe correct statements are",
+      "options": [
+        "A and D only",
+        "B and C only",
+        "B and D only",
+        "A and C only"
+      ],
+      "correctAnswer": "C",
+      "solution": "B ✓, D ✓ (endothermic ⇒ K rises with T). A ✗, C ✗.",
+      "questionImageAsset": "diagrams/m4_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Statement I: A mixture of aniline, phenol and nitrobenzene in ether is shaken with dil. HCl (aq layer removed) then with aq. NaOH. The ether layer finally contains only nitrobenzene.\nStatement II: The aromatic product obtained by air oxidation of cumene followed by dil. acid can be separated from cumene using aq. NaHCO₃.",
+      "options": [
+        "Both I and II true",
+        "I true, II false",
+        "Both I and II false",
+        "I false, II true"
+      ],
+      "correctAnswer": "B",
+      "solution": "I ✓ (HCl removes aniline, NaOH removes phenol). II ✗ (phenol is too weak an acid to react with NaHCO₃).",
+      "questionImageAsset": "diagrams/m4_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Benzene is completely hydrogenated over nickel to cyclohexane. If 3.50 L of H₂ at STP is used up, the mass of cyclohexane formed is (C = 12, H = 1; molar volume at STP = 22.7 L/mol)",
+      "options": [
+        "4.32 g",
+        "12.95 g",
+        "4.01 g",
+        "2.16 g"
+      ],
+      "correctAnswer": "A",
+      "solution": "Moles H₂ = 3.50/22.7 = 0.1542 ⇒ cyclohexane = 0.0514 mol × 84 = 4.32 g.",
+      "questionImageAsset": "diagrams/m4_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "For aryl chlorides:\nI: p-methoxy-chlorobenzene\nII: p-nitro-chlorobenzene\nIII: 2,4-dinitro-chlorobenzene\nIV: m-nitro-chlorobenzene\nThe correct decreasing order of reactivity towards replacement of Cl by OH with aqueous NaOH is",
+      "options": [
+        "IV > III > II > I",
+        "III > IV > II > I",
+        "III > IV > I > II",
+        "III > II > IV > I"
+      ],
+      "correctAnswer": "D",
+      "solution": "SₙAr reactivity increases with strongly electron-withdrawing −NO₂ groups at ortho/para positions and decreases with electron-donating −OCH₃ groups. Thus III (2,4-dinitro) > II (p-nitro) > IV (m-nitro) > I (p-methoxy).",
+      "questionImageAsset": "diagrams/m4_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Comparing oxygen with sulphur:\nA. Oxygen has a less negative electron gain enthalpy than sulphur.\nB. Strong hydrogen bonding is present in H₂O but not in H₂S.\nC. The O–O single bond is stronger than the S–S single bond.\nD. The H–O–H bond angle in H₂O is smaller than H–S–H in H₂S.",
+      "options": [
+        "A and C only",
+        "C and D only",
+        "B and D only",
+        "A and B only"
+      ],
+      "correctAnswer": "D",
+      "solution": "A ✓, B ✓. C ✗ (S–S > O–O). D ✗ (H–O–H 104.5° > H–S–H 92°).",
+      "questionImageAsset": "diagrams/m4_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Statement I: The energy of an electron in a 2p orbital of He⁺ equals that of an electron in the 1s orbital of a hydrogen atom.\nStatement II: In a hydrogen atom, the 4s, 4p, 4d and 4f orbitals together make 16 orbitals of equal energy.",
+      "options": [
+        "Both I and II true",
+        "Both I and II false",
+        "I true, II false",
+        "I false, II true"
+      ],
+      "correctAnswer": "A",
+      "solution": "I ✓ (−13.6×4/4 = −13.6 eV). II ✓ (1+3+5+7 = 16 degenerate orbitals for n=4 in H).",
+      "questionImageAsset": "diagrams/m4_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "58.0 g of Na₂SO₄·10H₂O is dissolved in 87.5 g of water at 300 K (complete dissociation). The vapour pressure of the solution is (M(salt)=322, M(H₂O)=18; p° = 26.78 mm Hg)",
+      "options": [
+        "24.1 mm Hg",
+        "24.8 mm Hg",
+        "26.1 mm Hg",
+        "25.4 mm Hg"
+      ],
+      "correctAnswer": "B",
+      "solution": "0.1801 mol salt → 0.5404 mol ions; 1.801 mol H₂O from salt + 4.861 mol = 6.662 mol water. x(H₂O) = 0.925 ⇒ p = 24.8 mm Hg.",
+      "questionImageAsset": "diagrams/m4_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Compounds (I) p-methylanisole and (II) p-chloroanisole react with Br₂ in CH₃COOH:\nA. Major product from (I) is ortho to OCH₃.\nB. Major product from (II) is ortho to Cl.\nC. (I) is more reactive than toluene towards electrophilic substitution.\nD. (II) is less reactive than chlorobenzene towards electrophilic substitution.",
+      "options": [
+        "A and D only",
+        "B and D only",
+        "B and C only",
+        "A and C only"
+      ],
+      "correctAnswer": "D",
+      "solution": "OCH₃ strongly directs ortho: A ✓, C ✓. B ✗, D ✗.",
+      "questionImageAsset": "diagrams/m4_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "A 5.0 L closed vessel initially holds 2.0 mol graphite and 4.0 mol H₂(g). Heated at constant temperature, 6.0 g of graphite remains at equilibrium for C(s) + 2H₂(g) ⇌ CH₄(g). The equilibrium constant K_c is ______ × 10⁻¹. (M(C) = 12 g/mol)",
+      "options": [],
+      "correctAnswer": "75",
+      "solution": "Graphite reacted = 1.5 mol ⇒ CH₄ = 1.5 mol, H₂ = 1 mol. K_c = (1.5/5) / (1/5)² = 7.5 = 75 × 10⁻¹.",
+      "questionImageAsset": "diagrams/m4_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "At 298 K, a dilute aqueous solution of Al₂(SO₄)₃ has resistance 600 Ω in a conductivity cell of electrode area 2.0 cm² placed 1.71 cm apart. The mass of Al₂(SO₄)₃ in 1 L of solution is ______ mg. (λ°(Al³⁺) = 187.5, λ°(SO₄²⁻) = 160 S cm² mol⁻¹; M = 342 g/mol)",
+      "options": [],
+      "correctAnswer": "570",
+      "solution": "κ = (1/600)(1.71/2) = 1.425×10⁻³ S/cm. Λ°_m = 2(187.5)+3(160) = 855. c = 1000κ/Λ = 1.667×10⁻³ M ⇒ mass = 570 mg.",
+      "questionImageAsset": "diagrams/m4_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "2-Methylcyclohexanone on heating with excess benzaldehyde in dilute aqueous NaOH gives X as the major product. The total number of sp³ hybridised carbon atoms in X is ______.",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "Claisen–Schmidt gives 2-benzylidene-6-methylcyclohexanone. sp³ carbons: ring CH(CH₃), CH₃, and 3 ring CH₂ = 5.",
+      "questionImageAsset": "diagrams/m4_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "Gaseous ammonia decomposes on a hot platinum surface (zero order): 2NH₃(g) → N₂(g) + 3H₂(g). If initial pressure is 500 torr and rate constant for disappearance of NH₃ is 1.5 torr s⁻¹, the total pressure after 120 s is ______ torr.",
+      "options": [],
+      "correctAnswer": "680",
+      "solution": "ΔP(NH₃) = 1.5 × 120 = 180 torr. P_NH₃ = 320, P_N₂ = 90, P_H₂ = 270. Total = 680 torr.",
+      "questionImageAsset": "diagrams/m4_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "30 mmol of AgNO₃ and 10 mmol of CaCl₂ are dissolved in water and made up to 200 mL at 300 K. The osmotic pressure of the resulting solution is ______ × 10⁻¹ bar (nearest integer; R = 0.083 L bar K⁻¹ mol⁻¹).",
+      "options": [],
+      "correctAnswer": "62",
+      "solution": "20 mmol AgCl precipitates. Ions left: Ag⁺ 10, NO₃⁻ 30, Ca²⁺ 10 = 50 mmol in 0.2 L ⇒ C = 0.25 M. π = 0.25×0.083×300 = 6.225 bar ≈ 62 × 10⁻¹ bar.",
+      "questionImageAsset": "diagrams/m4_q75.png",
+      "diagramAsset": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "JEE Mocks",
+  "description": "CBT-mode JEE Mains mock test app by Hariom featuring 4 full syllabus tests with subject-wise analysis and NTA percentile predictor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

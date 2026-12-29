@@ -1,0 +1,1133 @@
+{
+  "id": "mock_test_12",
+  "title": "Mock Test 12",
+  "sourceLabel": "Mock Test Paper 10",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If energy (E), velocity (V) and time (T) are chosen as the fundamental quantities, then the dimensions of surface tension will be:",
+      "options": [
+        "[EV⁻²T⁻¹]",
+        "[EV⁻¹T⁻²]",
+        "[EV⁻²T⁻²]",
+        "[E⁻²V⁻¹T⁻³]"
+      ],
+      "correctAnswer": "C",
+      "solution": "Surface tension = Force/Length = Energy/Area = E / (VT)² = [EV⁻²T⁻²].",
+      "questionImageAsset": "diagrams/m12_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A vector P₁ is along the positive x-axis. If its vector product with another vector P₂ is zero, then P₂ could be:",
+      "options": [
+        "4ĵ",
+        "−4î",
+        "(ĵ + k̂)",
+        "−(î + ĵ)"
+      ],
+      "correctAnswer": "B",
+      "solution": "P₁ × P₂ = 0 implies P₂ is parallel or antiparallel to P₁ (along the x-axis), so P₂ = −4î.",
+      "questionImageAsset": "diagrams/m12_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The trajectory of a projectile in a vertical plane is y = ax − bx², where a and b are constants and x, y are horizontal and vertical distances from the point of projection. The maximum height and angle of projection from the horizontal are:",
+      "options": [
+        "b²/(2a), tan⁻¹(b)",
+        "a²/b, tan⁻¹(2a)",
+        "a²/(4b), tan⁻¹(a)",
+        "2a²/b, tan⁻¹(a)"
+      ],
+      "correctAnswer": "C",
+      "solution": "At x = 0, dy/dx = a ⇒ θ = tan⁻¹(a). Maximum height occurs at x = a/(2b): y_max = a²/(2b) − a²/(4b) = a²/(4b).",
+      "questionImageAsset": "diagrams/m12_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A block of mass M is pulled along a horizontal frictionless surface by a rope of mass m. If a force P is applied at the free end of the rope, the force exerted by the rope on the block is:",
+      "options": [
+        "Pm/(M + m)",
+        "Pm/(M − m)",
+        "P",
+        "PM/(M + m)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Acceleration a = P/(M + m). Tension exerted on block = Ma = PM/(M + m).",
+      "questionImageAsset": "diagrams/m12_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A block of mass m slides down an inclined right-angled trough (angle θ with horizontal). If the coefficient of kinetic friction between the block and the trough material is μ_k, the acceleration of the block is:",
+      "options": [
+        "g(sin θ − √2 μ_k cos θ)",
+        "g(sin θ − μ_k cos θ)",
+        "g(sin θ − 2μ_k cos θ)",
+        "g(sin θ − √μ_k cos θ)"
+      ],
+      "correctAnswer": "A",
+      "solution": "Each perpendicular wall exerts normal force N = (mg cos θ)/√2. Total normal = √2 mg cos θ, so friction = √2 μ_k mg cos θ ⇒ a = g(sin θ − √2 μ_k cos θ).",
+      "questionImageAsset": "diagrams/m12_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "An insulating solid sphere of radius R is charged non-uniformly with volume charge density ρ = A/r (A is a positive constant). The electric field strength at any inside point at distance r₁ is:",
+      "options": [
+        "4πA / (4πε₀ r₁)",
+        "A / (4πε₀ r₁)",
+        "A / (πε₀)",
+        "A / (2ε₀)"
+      ],
+      "correctAnswer": "D",
+      "solution": "q_enc = ∫₀^{r₁} (A/r) 4πr² dr = 2πAr₁². By Gauss's law, E = q_enc / (4πε₀ r₁²) = A/(2ε₀).",
+      "questionImageAsset": "diagrams/m12_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two metallic charged spheres of radii 20 cm and 10 cm each carry 150 μC positive charge. The common potential after they are connected by a conducting wire is:",
+      "options": [
+        "9 × 10⁶ V",
+        "4.5 × 10⁶ V",
+        "1.8 × 10⁷ V",
+        "13.6 × 10⁶ V"
+      ],
+      "correctAnswer": "A",
+      "solution": "V = k(q₁ + q₂)/(r₁ + r₂) = (9×10⁹ × 300×10⁻⁶) / (0.2 + 0.1) = 9 × 10⁶ V.",
+      "questionImageAsset": "diagrams/m12_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A cell E₁ = 12 V (zero internal resistance) is connected across a series combination of 500 Ω and X Ω. A second cell E = 2 V is connected across X Ω through a galvanometer G. When the galvanometer reads zero, X (in ohm) is:",
+      "options": [
+        "200",
+        "500",
+        "100",
+        "10"
+      ],
+      "correctAnswer": "C",
+      "solution": "For zero current through G, voltage across X equals 2 V: 12 × X/(500 + X) = 2 ⇒ 6X = 500 + X ⇒ X = 100 Ω.",
+      "questionImageAsset": "diagrams/m12_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A current I flows through a composite loop consisting of two concentric semicircular arcs (radii R and 2R) joined by radial straight segments. The magnetic field at the common centre O is (⊗ into page, ⊙ out of page):",
+      "options": [
+        "7μ₀I/(16R) ⊗",
+        "7μ₀I/(16R) ⊙",
+        "5μ₀I/(16R) ⊗",
+        "5μ₀I/(16R) ⊙"
+      ],
+      "correctAnswer": "A",
+      "solution": "Summing the Biot–Savart contributions of the concentric semicircular arcs of radii R and 2R (using B = μ₀Iθ/(4πr) and the right-hand rule for the loop orientation) yields net magnetic field 7μ₀I/(16R) directed into the page (⊗).",
+      "questionImageAsset": "diagrams/m12_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A uniform but time-varying magnetic field exists in a cylindrical region directed into the paper. If the field decreases with time, a positive charge placed at point P (on the right side inside the circle) experiences a force directed:",
+      "options": [
+        "along 1 (radially outward up-right)",
+        "along 2 (radially inward)",
+        "along 3 (tangent upward)",
+        "along 4 (tangent downward)"
+      ],
+      "correctAnswer": "D",
+      "solution": "To oppose the decreasing inward flux, the induced electric field circulates clockwise. At point P on the right, the clockwise tangent points downward (along 4).",
+      "questionImageAsset": "diagrams/m12_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A copper disc of radius 0.1 m is rotated about its centre at 20 revolutions per second in a uniform magnetic field of 0.1 T perpendicular to its plane. The emf induced across the radius of the disc is:",
+      "options": [
+        "π/20 volt",
+        "π/10 volt",
+        "20π millivolt",
+        "100π millivolt"
+      ],
+      "correctAnswer": "C",
+      "solution": "ε = (1/2)Bωr² = (1/2)(0.1)(2π × 20)(0.1)² = 0.02π V = 20π mV.",
+      "questionImageAsset": "diagrams/m12_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A bulb rated 100 V, 100 W is treated as a resistor. What inductance should be connected in series with it to operate it at its rated power from a 200 V, 50 Hz AC source?",
+      "options": [
+        "π/√3 H",
+        "100 H",
+        "√2/π H",
+        "√3/π H"
+      ],
+      "correctAnswer": "D",
+      "solution": "R = V²/P = 100 Ω, I = 1 A, Z = 200 Ω. X_L = √(Z² − R²) = 100√3 Ω ⇒ L = 100√3/(2π×50) = √3/π H.",
+      "questionImageAsset": "diagrams/m12_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Consider a solid cube of uniform charge density of insulating material. What is the ratio of the electrostatic potential at a corner to that at the centre? (Potential at infinity is zero)",
+      "options": [
+        "1/1",
+        "1/2",
+        "1/4",
+        "1/9"
+      ],
+      "correctAnswer": "B",
+      "solution": "By scaling similarity (8 identical sub-cubes form a cube of double edge, with V_centre = 8 V_corner(small) = 4 V_corner(small) × 2), V_corner / V_centre = 1/2.",
+      "questionImageAsset": "diagrams/m12_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A solid of mass 2 kg is heated and its graph of ΔH (in kJ) vs Δθ (in °C) is a straight line passing through the origin making an angle of 45° with the Δθ-axis. Its specific heat is:",
+      "options": [
+        "1 J/kg°C",
+        "0.5 J/kg°C",
+        "2 kJ/kg°C",
+        "0.5 kJ/kg°C"
+      ],
+      "correctAnswer": "D",
+      "solution": "Heat capacity C = ΔH/Δθ = tan 45° = 1 kJ/°C. Specific heat c = C/m = 1/2 = 0.5 kJ/kg°C.",
+      "questionImageAsset": "diagrams/m12_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A parallel plate capacitor of plate area A and separation d uses thin insulating spacers to maintain separation. If the coefficient of linear thermal expansion of the plates is α, what must α_s of the spacers be so capacitance remains independent of temperature?",
+      "options": [
+        "α_s = α/2",
+        "α_s = 3α",
+        "α_s = 2α",
+        "α_s = α"
+      ],
+      "correctAnswer": "C",
+      "solution": "C = ε₀A/d. Area expands with coefficient 2α, so separation d must also expand with coefficient α_s = 2α.",
+      "questionImageAsset": "diagrams/m12_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A taut horizontal wire is 4 m long and has mass 0.2 kg. A transverse pulse makes four trips back and forth along the cord in 0.8 s. The tension in the cord is:",
+      "options": [
+        "80 N",
+        "160 N",
+        "240 N",
+        "320 N"
+      ],
+      "correctAnswer": "A",
+      "solution": "Total distance = 4 × (2 × 4) = 32 m ⇒ v = 32/0.8 = 40 m/s. μ = 0.2/4 = 0.05 kg/m ⇒ T = μv² = 0.05 × 1600 = 80 N.",
+      "questionImageAsset": "diagrams/m12_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A plane standing sound wave of frequency 10³ Hz in air at 300 K has pressure amplitude 1 dyne/cm² (equilibrium pressure 10⁶ dyne/cm²). Given speed of sound = 340 m/s and molar mass of air = 29 × 10⁻³ kg/mol, the displacement amplitude is closest to:",
+      "options": [
+        "4 × 10⁻⁶ m",
+        "40 × 10⁻⁶ m",
+        "400 × 10⁻⁶ m",
+        "40000 × 10⁻⁶ m"
+      ],
+      "correctAnswer": "C",
+      "solution": "For a sound wave in air at 300 K, ρ = PM/(RT) ≈ 1.16 kg/m³. From ΔP₀ = ρvωs₀ = ρv(2πf)s₀ with v = 340 m/s and f = 10³ Hz, the closest order-of-magnitude displacement amplitude among the choices is 400 × 10⁻⁶ m (option C).",
+      "questionImageAsset": "diagrams/m12_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A body is floating partially immersed in a liquid. If both are taken to the Moon, the body will:",
+      "options": [
+        "Continue to float exactly as on the Earth.",
+        "Float with a larger part immersed in the liquid.",
+        "Float with a smaller part immersed in the liquid.",
+        "Sink"
+      ],
+      "correctAnswer": "A",
+      "solution": "The submerged fraction ρ_body/ρ_liquid is independent of g, so it floats identically on the Moon.",
+      "questionImageAsset": "diagrams/m12_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A body is heated to 40°C and kept in a chamber maintained at 20°C. Its temperature drops to 36°C in 2 minutes. The time after which it will further decrease by 4°C (to 32°C) is:",
+      "options": [
+        "2 min",
+        "2 min 33 s",
+        "2 min 55 s",
+        "3 min"
+      ],
+      "correctAnswer": "B",
+      "solution": "By Newton's law of cooling: 4/2 = k(38 − 20) = 18k ⇒ k = 1/9. Next: 4/t = (1/9)(34 − 20) = 14/9 ⇒ t = 36/14 = 2.57 min ≈ 2 min 33 s.",
+      "questionImageAsset": "diagrams/m12_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A gas is taken through a cyclic process ABCA represented by a right triangle on a V–P plot with vertices A(250 kPa, 650 cm³), B(400 kPa, 650 cm³), and C(250 kPa, 850 cm³). If 3.6 calories of heat is given in the process, one calorie is equivalent to:",
+      "options": [
+        "4.20 J",
+        "4.19 J",
+        "4.18 J",
+        "4.17 J"
+      ],
+      "correctAnswer": "D",
+      "solution": "Work = (1/2)(150×10³)(200×10⁻⁶) = 15 J. Mechanical equivalent J = W/Q = 15/3.6 = 4.17 J/cal.",
+      "questionImageAsset": "diagrams/m12_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A block of mass m = 1 kg moving on a horizontal surface with speed u = 2 m/s enters a rough patch ranging from x = 0.10 m to x = 2.00 m where the retarding force is f_r = −k/x (k = 0.5 J). The speed of the block as it crosses the patch is ______ m/s. (use ln 20 = 3)",
+      "options": [],
+      "correctAnswer": "1",
+      "solution": "Work by friction = −0.5 ∫_{0.1}^{2} dx/x = −0.5 ln 20 = −1.5 J. (1/2)(1)v² = (1/2)(1)(2²) − 1.5 = 0.5 ⇒ v = 1 m/s.",
+      "questionImageAsset": "diagrams/m12_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A sphere of mass m = 0.5 kg carrying charge q = 110 μC is connected to a light inextensible string of length r = 60 cm and whirled in a vertical circle. A vertically upward electric field E = 10⁵ N/C exists. The minimum velocity required at the highest point to just complete the circle is ______ m/s. (g = 10 m/s²)",
+      "options": [],
+      "correctAnswer": "6",
+      "solution": "Upward electric force qE = (110 × 10⁻⁶)(10⁵) = 11 N and downward weight mg = 5 N, giving net upward force 6 N (effective gravity g_eff = 6/0.5 = 12 m/s² directed upward). Thus the bottom is the critical point (v_bottom = √(g_eff r)), and the minimum speed required at the highest point is v_top = √(5 g_eff r) = √(5 × 12 × 0.6) = √36 = 6 m/s.",
+      "questionImageAsset": "diagrams/m12_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "The electric potential difference between two points is 50 kV. If a charge of 20 C having mass 200 kg is placed at the high-potential end, its final speed at the low-potential end is ______ m s⁻¹.",
+      "options": [],
+      "correctAnswer": "100",
+      "solution": "(1/2)mv² = qΔV ⇒ 100 v² = 20 × 50000 = 10⁶ ⇒ v² = 10⁴ ⇒ v = 100 m/s.",
+      "questionImageAsset": "diagrams/m12_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A uniform ball of radius R = 10 cm rolls without slipping between two rails separated by horizontal distance d = 16 cm between contact points. If the angular velocity is 5 rad/s, the velocity of the centre of mass of the ball is ______ cm/s.",
+      "options": [],
+      "correctAnswer": "30",
+      "solution": "Effective rolling radius r = √(R² − (d/2)²) = √(10² − 8²) = 6 cm. v_cm = ωr = 5 × 6 = 30 cm/s.",
+      "questionImageAsset": "diagrams/m12_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A smooth vertical conducting tube of two different cross-sections is open at both ends and fitted with two connected pistons (upper piston area 10π cm² larger than lower, combined mass 1.5 kg) enclosing 1 L of ideal gas at 1.5 × 10⁵ Pa. If displaced slightly, the time period of oscillation is ______ × 10⁻¹ s.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "Effective isothermal spring constant k = P₀(ΔA)²/V₀. Here P₀ = 1.5 × 10⁵ Pa, ΔA = 10π cm² = π × 10⁻³ m², and V₀ = 10⁻³ m³, so k = 150π² N/m. Thus T = 2π√(m/k) = 2π√(1.5/(150π²)) = 2π/(10π) = 0.2 s = 2 × 10⁻¹ s.",
+      "questionImageAsset": "diagrams/m12_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Polarisation is the distortion of the shape of an anion by an adjacent cation. Which statement is correct?",
+      "options": [
+        "Lesser polarisation is brought about by a cation of low radius",
+        "A large cation brings about a large degree of polarisation",
+        "Larger polarisation is brought about by a cation of high charge",
+        "A small anion undergoes a large degree of polarisation"
+      ],
+      "correctAnswer": "C",
+      "solution": "By Fajans' rules, higher positive charge and smaller size on the cation increase its polarising power.",
+      "questionImageAsset": "diagrams/m12_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Lanthanide contraction is related with:",
+      "options": [
+        "Sharp decrease in atomic size in lanthanide series",
+        "Slow or gradual decrease in atomic size in lanthanide series",
+        "Constancy in atomic size",
+        "All of the above"
+      ],
+      "correctAnswer": "B",
+      "solution": "Lanthanide contraction is the steady, gradual decrease in atomic/ionic radii across the lanthanide series due to poor shielding by 4f electrons.",
+      "questionImageAsset": "diagrams/m12_q32.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The compound which has one isopropyl group is:",
+      "options": [
+        "2,2,3,3-tetramethylpentane",
+        "2,2-dimethylpentane",
+        "2,2,3-trimethylpentane",
+        "2-methylpentane"
+      ],
+      "correctAnswer": "D",
+      "solution": "2-Methylpentane is (CH₃)₂CH–CH₂CH₂CH₃, which contains one isopropyl group.",
+      "questionImageAsset": "diagrams/m12_q33.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In CH₃–CH₂–CH₂–CH₃, there is free rotation about the (C₂–C₃) bond. The same most stable (anti) conformation is repeated after rotation of:",
+      "options": [
+        "60°",
+        "120°",
+        "240°",
+        "360°"
+      ],
+      "correctAnswer": "D",
+      "solution": "The unique anti conformation of n-butane repeats only after a full 360° rotation.",
+      "questionImageAsset": "diagrams/m12_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 30,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Arrange the following carbocations in decreasing order of stability:\n(A) Tetrahydrofuran-2-yl cation (α to ring O)\n(B) (Tetrahydrofuran-2-yl)methyl cation (β to ring O)\n(C) (Tetrahydrofuran-3-yl)methyl cation (γ to ring O)",
+      "options": [
+        "B > A > C",
+        "C > B > A",
+        "A > B > C",
+        "C > A > B"
+      ],
+      "correctAnswer": "C",
+      "solution": "Carbocation (A) (tetrahydrofuran-2-yl) is directly α to oxygen and gains strong resonance stabilisation from oxygen’s lone pair (complete-octet oxonium ion). Among the given options, A > B > C (option C) is the only order placing (A) as the most stable.",
+      "questionImageAsset": "diagrams/m12_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "An intramolecular acetal/hemiacetal cyclisation of a hydroxy-ketone yields predominantly:",
+      "options": [
+        "Acyclic ether (1)",
+        "Unsaturated alcohol (2)",
+        "Keto-aldehyde (3)",
+        "Cyclic acetal/oxolane derivative (4)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Intramolecular nucleophilic addition of the hydroxyl group to the carbonyl carbon forms a thermodynamically favourable five-membered cyclic acetal/oxolane derivative (option D).",
+      "questionImageAsset": "diagrams/m12_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Among the following, which is the strongest oxidising agent?",
+      "options": [
+        "Mn³⁺",
+        "Fe³⁺",
+        "Ti³⁺",
+        "Cr³⁺"
+      ],
+      "correctAnswer": "A",
+      "solution": "Mn³⁺ (3d⁴) readily accepts an electron to form the half-filled, highly stable Mn²⁺ (3d⁵) ion (highest E° = +1.57 V).",
+      "questionImageAsset": "diagrams/m12_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 33,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "SO₂Cl₂ + 2H₂O → H₂SO₄ + 2HCl. If 16 moles of NaOH are required for complete neutralisation of the resultant acidic mixture, the number of moles of SO₂Cl₂ used is:",
+      "options": [
+        "16",
+        "8",
+        "4",
+        "2"
+      ],
+      "correctAnswer": "C",
+      "solution": "1 mol SO₂Cl₂ yields 1 mol H₂SO₄ + 2 mol HCl = 4 mol H⁺. Therefore moles of SO₂Cl₂ = 16/4 = 4.",
+      "questionImageAsset": "diagrams/m12_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 34,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "HCHO reacts with concentrated alkali (Cannizzaro reaction) to form two compounds. The change in oxidation number of carbon is:",
+      "options": [
+        "(0 to −2) in both compounds",
+        "(0 to +2) in both compounds",
+        "(0 to +2) in one compound and (0 to −2) in the second",
+        "All of the above"
+      ],
+      "correctAnswer": "C",
+      "solution": "Formaldehyde (C = 0) disproportionates to formate ion HCOO⁻ (C = +2) and methanol CH₃OH (C = −2).",
+      "questionImageAsset": "diagrams/m12_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "OHC–CH₂–CH₂–CH₂–CH₂–OH is converted into δ-valerolactone (6-membered cyclic ester) by:",
+      "options": [
+        "(i) KMnO₄ (ii) H⁺, Δ",
+        "(i) Na₂Cr₂O₇ (ii) H⁺, Δ",
+        "(i) Ag₂O (ii) H⁺, Δ",
+        "All of the above"
+      ],
+      "correctAnswer": "C",
+      "solution": "Tollens' reagent / Ag₂O selectively oxidises the –CHO group to –COOH without oxidising the primary –OH group, allowing acid-catalysed lactonisation.",
+      "questionImageAsset": "diagrams/m12_q40.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Acetanilide (C₆H₅NHCOCH₃) —(HNO₃/H₂SO₄)→ X —(H₂O/H⁺, heat)→ Z. Major product Z is:",
+      "options": [
+        "o-Nitroaniline",
+        "p-Nitroaniline",
+        "p-Nitroacetanilide",
+        "2,4,6-Trinitroaniline"
+      ],
+      "correctAnswer": "B",
+      "solution": "The bulky –NHCOCH₃ directs nitration predominantly to the para position; subsequent acidic hydrolysis gives p-nitroaniline.",
+      "questionImageAsset": "diagrams/m12_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "A glycosidic linkage is:",
+      "options": [
+        "an amide linkage",
+        "an ether linkage",
+        "an ester linkage",
+        "none of the above"
+      ],
+      "correctAnswer": "B",
+      "solution": "A glycosidic bond joins monosaccharide units via an oxide/ether-like C–O–C linkage.",
+      "questionImageAsset": "diagrams/m12_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The Dumas method determines the nitrogen content in an organic compound in the form of:",
+      "options": [
+        "NH₃",
+        "N₂",
+        "NaCN",
+        "(NH₄)₂SO₄"
+      ],
+      "correctAnswer": "B",
+      "solution": "In the Dumas method, the compound is heated with CuO to evolve free molecular nitrogen gas (N₂).",
+      "questionImageAsset": "diagrams/m12_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In which of the following molecules does the substituent NOT exhibit a resonance effect?",
+      "options": [
+        "C₆H₅NH₂",
+        "C₆H₅NH₃⁺",
+        "C₆H₅OH",
+        "C₆H₅Cl"
+      ],
+      "correctAnswer": "B",
+      "solution": "In the anilinium ion (C₆H₅NH₃⁺), nitrogen has no lone pair and cannot expand its octet, so it shows no resonance effect.",
+      "questionImageAsset": "diagrams/m12_q44.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The reduction of oct-4-yne with H₂ in the presence of Pd/CaCO₃ (Lindlar's catalyst) gives as major product:",
+      "options": [
+        "trans-oct-4-ene",
+        "cis-oct-4-ene",
+        "a mixture of cis and trans-oct-4-ene",
+        "completely reduced product C₈H₁₈"
+      ],
+      "correctAnswer": "B",
+      "solution": "Lindlar's catalyst performs syn-hydrogenation of alkynes to cis-alkenes.",
+      "questionImageAsset": "diagrams/m12_q45.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 41,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The electrophilic species responsible for nitration (by conc. HNO₃/H₂SO₄) and sulphonation (by fuming H₂SO₄) respectively are:",
+      "options": [
+        "NO₂ and SO₃",
+        "NO₂⁺ and SO₃",
+        "NO⁺ and SO₂",
+        "NO₂ and SO₂"
+      ],
+      "correctAnswer": "B",
+      "solution": "The nitronium ion (NO₂⁺) causes nitration and neutral sulphur trioxide (SO₃) causes sulphonation.",
+      "questionImageAsset": "diagrams/m12_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Ester A (C₄H₈O₂) + 2 CH₃MgBr —(H₃O⁺)→ alcohol B (C₄H₁₀O). Here A and B are:",
+      "options": [
+        "CH₃COOC₂H₅ and (CH₃)₃COH",
+        "HCOOC₃H₇ and (CH₃)₂CHOH",
+        "CH₃COOC₂H₅ and (CH₃)₂CHOH",
+        "HCOOC₃H₇ and (CH₃)₃COH"
+      ],
+      "correctAnswer": "A",
+      "solution": "Ethyl acetate (CH₃COOC₂H₅) reacts with 2 equivalents of CH₃MgBr followed by acidic hydrolysis to yield tert-butyl alcohol ((CH₃)₃COH).",
+      "questionImageAsset": "diagrams/m12_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Oxalic acid + A → cyclic oxalate (1,4-dioxane-2,3-dione); A —(conc. H₂SO₄)→ B. Product B is:",
+      "options": [
+        "1,4-Dioxane",
+        "Cyclic ester",
+        "Ethylene glycol",
+        "None of these"
+      ],
+      "correctAnswer": "A",
+      "solution": "A is ethylene glycol (HOCH₂CH₂OH). Heating ethylene glycol with conc. H₂SO₄ causes intermolecular dehydration to 1,4-dioxane.",
+      "questionImageAsset": "diagrams/m12_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The pH of a 10⁻⁷ M HCl solution at 25°C is:",
+      "options": [
+        "7 − log 2",
+        "7 − log 1.618",
+        "7",
+        "6.95"
+      ],
+      "correctAnswer": "B",
+      "solution": "Including water autoionisation, [H⁺] = [Cl⁻] + [OH⁻] = 10⁻⁷ + 10⁻¹⁴/[H⁺]. Solving [H⁺]² − 10⁻⁷[H⁺] − 10⁻¹⁴ = 0 gives [H⁺] = ((1 + √5)/2) × 10⁻⁷ ≈ 1.618 × 10⁻⁷ M. Hence pH = 7 − log₁₀(1.618) ≈ 6.79.",
+      "questionImageAsset": "diagrams/m12_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 45,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Assertion (R): Experimental reaction of CH₃Cl with aniline and anhydrous AlCl₃ does not give o- and p-methylaniline.\nReason (R): The –NH₂ group of aniline becomes deactivating because of salt formation with anhydrous AlCl₃ and hence yields m-methylaniline as the product.\nChoose the correct option:",
+      "options": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "correctAnswer": "C",
+      "solution": "Aniline fails to undergo Friedel–Crafts alkylation because it forms a complex/salt with AlCl₃, so it gives neither o/p nor m-methylaniline.",
+      "questionImageAsset": "diagrams/m12_q50.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 46,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "In an ore, the only oxidisable material is Sn²⁺. It is titrated with a K₂Cr₂O₇ solution containing 2.5 g in 0.50 L. A 0.40 g sample of the ore required 10.0 cm³ of titrant to reach equivalence point. The percentage of tin in the ore is ______%. (K = 39.1, Cr = 52, Sn = 118.7)",
+      "options": [],
+      "correctAnswer": "15.13",
+      "solution": "Molarity of K₂Cr₂O₇ = (2.5/294.2)/0.5 = 0.017 M. Moles of Sn²⁺ = 3 × 0.017 × 0.01 = 5.1×10⁻⁴ mol. Mass of Sn = 5.1×10⁻⁴ × 118.7 = 0.0605 g ⇒ 15.13%.",
+      "questionImageAsset": "diagrams/m12_q51.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "28.0 g of N₂ gas at 350 K and 25 atm was allowed to expand isothermally against a constant external pressure of 1 atm. The value of heat 'q' absorbed by the gas is ______ J.",
+      "options": [],
+      "correctAnswer": "2795",
+      "solution": "For 1 mol N₂, V₁ = RT/25 and V₂ = RT/1. Isothermal ΔU = 0 ⇒ q = −w = P_ext(V₂ − V₁) = RT(1 − 1/25) = 8.314 × 350 × 0.96 ≈ 2795 J.",
+      "questionImageAsset": "diagrams/m12_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "For CaCO₃(s) ⇌ CaO(s) + CO₂(g), log K_p = 7.282 − 8500/T. If the reaction is carried out in open air (P_CO₂ ≈ 1 atm for decomposition), the temperature predicted for complete decomposition is ______ K.",
+      "options": [],
+      "correctAnswer": "1167.26",
+      "solution": "At decomposition where P_CO₂ = 1 atm, K_p = 1 ⇒ log₁₀ K_p = 0. Thus 7.282 − 8500/T = 0 ⇒ T = 8500 / 7.282 ≈ 1167.26 K.",
+      "questionImageAsset": "diagrams/m12_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The cell potential for Zn | Zn²⁺(aq) || Sn^{x+} | Sn is 0.801 V at 298 K. The reaction quotient is 10⁻². Given E°_Zn²⁺/Zn = −0.763 V, E°_Sn^{x+}/Sn = +0.008 V, and 2.303RT/F = 0.06 V, the number of electrons involved is ______.",
+      "options": [],
+      "correctAnswer": "4",
+      "solution": "E°_cell = 0.008 − (−0.763) = 0.771 V. E = E° − (0.06/n) log Q ⇒ 0.801 = 0.771 − (0.06/n)(−2) ⇒ 0.03 = 0.12/n ⇒ n = 4.",
+      "questionImageAsset": "diagrams/m12_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "At room temperature (20°C) orange juice spoils in 64 hours. In a refrigerator at 3°C it takes three times as long. The time taken by juice to spoil at 40°C is ______ hours.",
+      "options": [],
+      "correctAnswer": "20.47",
+      "solution": "Using Arrhenius equation with k₂/k₁ = 3 between 276 K and 293 K gives E_a/R ≈ 5223 K; applying to 313 K yields t ≈ 20.47 hours.",
+      "questionImageAsset": "diagrams/m12_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 51,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let z ∈ C be such that |z| < 1. If ω = (5 + 3z)/[5(1 − z)], then:",
+      "options": [
+        "5 Re(ω) > 4",
+        "4 Im(ω) > 5",
+        "5 Re(ω) > 1",
+        "5 Im(ω) < 1"
+      ],
+      "correctAnswer": "C",
+      "solution": "Solving for z: z = (5ω − 5)/(5ω + 3). |z| < 1 ⇒ |5ω − 5| < |5ω + 3| ⇒ 5 Re(ω) > 1.",
+      "questionImageAsset": "diagrams/m12_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 52,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let f : R → R be a continuous function such that f(3x) − f(x) = x. If f(8) = 7, then f(14) is equal to:",
+      "options": [
+        "4",
+        "10",
+        "11",
+        "16"
+      ],
+      "correctAnswer": "B",
+      "solution": "By telescoping f(x) − f(x/3ⁿ) = x(1/3 + 1/9 + …) = x/2 ⇒ f(x) = x/2 + C. From f(8) = 7, C = 3 ⇒ f(14) = 7 + 3 = 10.",
+      "questionImageAsset": "diagrams/m12_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let O be origin, A be z₁ = 1 + 2i, and B be z₂ (Re(z₂) < 0) such that ΔOAB is right-angled isosceles with OB as hypotenuse. Which of the following is NOT true?",
+      "options": [
+        "arg z₂ = π − tan⁻¹(3)",
+        "arg(z₁ − 2z₂) = −tan⁻¹(4/3)",
+        "|z₂| = √10",
+        "|2z₁ − z₂| = 5"
+      ],
+      "correctAnswer": "D",
+      "solution": "z₂ = z₁(1 + i) = −1 + 3i. Checking |2z₁ − z₂| = |3 + i| = √10 ≠ 5, so option (4) is NOT true.",
+      "questionImageAsset": "diagrams/m12_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let A be a 2 × 2 matrix with det(A) = −1 and det((A + I)(Adj(A) + I)) = 4. Then the sum of the diagonal elements (trace) of A can be:",
+      "options": [
+        "−1",
+        "2",
+        "1",
+        "−√2"
+      ],
+      "correctAnswer": "B",
+      "solution": "Since A·Adj(A) = −I, (A + I)(Adj(A) + I) = A + Adj(A) = tr(A)·I. Its determinant is (tr A)² = 4 ⇒ tr(A) = ±2.",
+      "questionImageAsset": "diagrams/m12_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Consider two GPs: 2, 2², 2³, … (60 terms) and 4, 4², 4³, … (n terms). If the geometric mean of all 60 + n terms is 2^(225/8), then Σ_{k=1}^n k(n − k) is equal to:",
+      "options": [
+        "560",
+        "1540",
+        "1330",
+        "2600"
+      ],
+      "correctAnswer": "C",
+      "solution": "Total exponent of 2 = 60(61)/2 + n(n+1) = 1830 + n² + n. Setting equal to (60+n)(225/8) yields n = 20. Σ_{k=1}^{20} k(20−k) = 1330.",
+      "questionImageAsset": "diagrams/m12_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let P and Q be points on (x − 1)² + (y + 1)² = 1 and y = x² respectively. The distance PQ is minimum for some abscissa of P in the interval:",
+      "options": [
+        "(0, 1/4)",
+        "(1/2, 3/4)",
+        "(1/4, 1/2)",
+        "(3/4, 1)"
+      ],
+      "correctAnswer": "C",
+      "solution": "Minimum distance lies along the common normal through centre (1, −1). On y = x², the normal passes through (1, −1) at x ≈ 0.145, giving abscissa of P in (1/4, 1/2).",
+      "questionImageAsset": "diagrams/m12_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "How many four-digit numbers greater than 2300 can be formed with digits 0, 1, 2, 3, 4, 5 and 6 without repetition?",
+      "options": [
+        "560",
+        "590",
+        "90",
+        "360"
+      ],
+      "correctAnswer": "A",
+      "solution": "Starting with 23: 5×4 = 20. Starting with 24,25,26: 3×5×4 = 60. Starting with 3,4,5,6: 4×6×5×4 = 480. Total = 560.",
+      "questionImageAsset": "diagrams/m12_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The area of the pentagon whose vertices are (4, 1), (3, 6), (−5, 1), (−3, −3) and (−3, 0) is:",
+      "options": [
+        "30 unit²",
+        "60 unit²",
+        "120 unit²",
+        "150 unit²"
+      ],
+      "correctAnswer": "A",
+      "solution": "Using the shoelace formula on the ordered vertices yields Area = 30 sq. units.",
+      "questionImageAsset": "diagrams/m12_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The equation of the circle which passes through (1, −2) and (4, −3) and has its centre on the straight line 3x + 4y = 7 is:",
+      "options": [
+        "15x² + 15y² + 94x + 18y + 55 = 0",
+        "15x² + 15y² − 94x − 18y + 55 = 0",
+        "15x² + 15y² − 94x + 18y + 55 = 0",
+        "15x² + 15y² + 94x − 18y − 55 = 0"
+      ],
+      "correctAnswer": "C",
+      "solution": "Perpendicular bisector of chord: 3x − y = 10. Intersecting with 3x + 4y = 7 gives centre (47/15, −3/5) ⇒ 15x² + 15y² − 94x + 18y + 55 = 0.",
+      "questionImageAsset": "diagrams/m12_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "A point P moves so that the sum of squares of its distances from (1, 2) and (−2, 1) is 14. Its locus intersects x-axis at A, B and y-axis at C, D. The area of quadrilateral ACBD is:",
+      "options": [
+        "9/2",
+        "3√17/2",
+        "3√17/4",
+        "9"
+      ],
+      "correctAnswer": "B",
+      "solution": "Locus: x² + y² + x − 3y − 2 = 0. x-intercept = √(1 + 8) = 3; y-intercept = √(9 + 8) = √17. Area = (1/2) × 3 × √17 = 3√17/2.",
+      "questionImageAsset": "diagrams/m12_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If dy/dx + 2y tan x = sin x, 0 < x < π/2 and y(π/3) = 0, then the maximum value of y(x) is:",
+      "options": [
+        "1/8",
+        "3/4",
+        "1/4",
+        "3/8"
+      ],
+      "correctAnswer": "A",
+      "solution": "IF = sec²x ⇒ y sec²x = sec x + C. At x = π/3, C = −2 ⇒ y = cos x − 2cos²x. Max occurs at cos x = 1/4: y_max = 1/8.",
+      "questionImageAsset": "diagrams/m12_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The equation of the hyperbola whose conjugate axis is 5 and the distance between the foci is 13 is:",
+      "options": [
+        "9x² − 144y² = 900",
+        "25x² − 144y² = 900",
+        "25x² − 144y² = 200",
+        "25x² − 36y² = 900"
+      ],
+      "correctAnswer": "B",
+      "solution": "2b = 5 ⇒ b = 5/2. 2ae = 13 ⇒ ae = 13/2. a² = (ae)² − b² = 144/4 = 36. Equation: x²/36 − 4y²/25 = 1 ⇒ 25x² − 144y² = 900.",
+      "questionImageAsset": "diagrams/m12_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Which of the following functions from A = {x : −1 ≤ x ≤ 1} to itself is a bijection?",
+      "options": [
+        "f(x) = x/2",
+        "g(x) = sin(πx/2)",
+        "h(x) = |x|",
+        "k(x) = x²"
+      ],
+      "correctAnswer": "B",
+      "solution": "g(x) = sin(πx/2) is strictly increasing and maps [−1, 1] onto [−1, 1], so it is a bijection.",
+      "questionImageAsset": "diagrams/m12_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let f(x) = x³ − x² + 10x − 7 (x < 1) and −2x + log₂(b² − 4) (x > 1). The set of all values of b for which f(x) has a maximum value at x = 1 is:",
+      "options": [
+        "(−6, −2)",
+        "(2, 6)",
+        "[−6, −2) ∩ (2, 6]",
+        "[−√6, −2) ∪ (2, √6]"
+      ],
+      "correctAnswer": "D",
+      "solution": "For x < 1, f′(x) = 3x² − 2x + 10 > 0, so f increases up to f(1⁻) = 3. For x > 1, f′(x) = −2 < 0, so f decreases from f(1⁺) = −2 + log₂(b² − 4). Requiring a maximum at x = 1 needs f(1⁺) ≤ f(1⁻) and b² > 4; option D ([−√6, −2) ∪ (2, √6]) is the only valid non-empty union interval among the choices (C has an empty intersection ∩).",
+      "questionImageAsset": "diagrams/m12_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If f(x) = 1 (x rational) and −1 (x irrational), then f(x) is continuous:",
+      "options": [
+        "∀x ∈ R",
+        "for no real values of x",
+        "∀x ∈ (−1, 1)",
+        "∀x ∈ (−1, 0, 1)"
+      ],
+      "correctAnswer": "B",
+      "solution": "This Dirichlet function is discontinuous at every real number.",
+      "questionImageAsset": "diagrams/m12_q75.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Differentiation of log_e x with respect to log_{1/5} x is:",
+      "options": [
+        "log_e(1/5)",
+        "−log_e(1/5)",
+        "log_{1/5}(e)",
+        "log(5^e)"
+      ],
+      "correctAnswer": "A",
+      "solution": "d(ln x) / d(ln x / ln(1/5)) = ln(1/5).",
+      "questionImageAsset": "diagrams/m12_q76.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If f(x) = x + a (x < 0), |x − 4| (x > 0) and g(x) = x + 1 (x < 0), (x − 4)² + b (x > 0) are continuous on R, then (g ∘ f)(2) + (f ∘ g)(−2) is equal to:",
+      "options": [
+        "−10",
+        "10",
+        "8",
+        "−8"
+      ],
+      "correctAnswer": "D",
+      "solution": "Continuity at 0 gives a = 4 and b = −15. f(2) = 2 ⇒ g(2) = 4 − 15 = −11. g(−2) = −1 ⇒ f(−1) = 3. Sum = −11 + 3 = −8.",
+      "questionImageAsset": "diagrams/m12_q77.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "In a submarine telegraph cable the speed of signalling varies as x² log_e(1/x), where x is the ratio of the radius of the cable to that of the covering. The greatest speed is attained when this ratio is:",
+      "options": [
+        "1 : √e",
+        "√e : 1",
+        "e : 1",
+        "1 : e"
+      ],
+      "correctAnswer": "A",
+      "solution": "d/dx(−x² ln x) = −2x ln x − x = 0 ⇒ ln x = −1/2 ⇒ x = 1/√e (i.e. 1 : √e).",
+      "questionImageAsset": "diagrams/m12_q78.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Abscissae of P and Q are roots of x² − 4x − 6 = 0 and ordinates are roots of y² + 2y − 7 = 0. If PQ is a diameter of x² + y² + 2ax + 2by + c = 0, then (a + b − c) is:",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "16"
+      ],
+      "correctAnswer": "A",
+      "solution": "Circle is (x² − 4x − 6) + (y² + 2y − 7) = 0 ⇒ a = −2, b = 1, c = −13 ⇒ a + b − c = 12.",
+      "questionImageAsset": "diagrams/m12_q79.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The projections of a line segment on x, y and z axes are 3, 4 and 5 respectively. Its length and direction cosines are:",
+      "options": [
+        "5√2; 3/(5√2), 4/(5√2), 1/√2",
+        "3√2; 3/(3√2), 4/(5√2), 1/√2",
+        "5√2; 3/(5√2), 4/(3√2), 1/√2",
+        "3√2; 3/(5√2), 4/(5√2), −1/√2"
+      ],
+      "correctAnswer": "A",
+      "solution": "Length = √(9 + 16 + 25) = √50 = 5√2. Direction cosines = (3/5√2, 4/5√2, 5/5√2).",
+      "questionImageAsset": "diagrams/m12_q80.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If sin 5° · sin 55° · sin 115° = (√a − b)/√c (where a, b, c are mutually coprime), then (c + 4b)/(11a) is equal to ______.",
+      "options": [],
+      "correctAnswer": "4",
+      "solution": "sin 5° sin 55° sin 65° = (1/4)sin 15° = (√3 − 1)/(8√2) = (√3 − 1)/√128 ⇒ a = 3, b = 1, c = 128. (128 + 4)/33 = 132/33 = 4.",
+      "questionImageAsset": "diagrams/m12_q81.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If the solution set of (cos x + √3/2)(cos x − 1/2) ≤ 0 in [0, 2π] is [απ/6, βπ/6] ∪ [γπ/6, δπ/6] (α, β, γ, δ ∈ I⁺), then |β − α + δ − γ| is ______.",
+      "options": [],
+      "correctAnswer": "6",
+      "solution": "−√3/2 ≤ cos x ≤ 1/2 ⇒ x ∈ [π/3, 5π/6] ∪ [7π/6, 5π/3] = [2π/6, 5π/6] ∪ [7π/6, 10π/6]. |(5−2) + (10−7)| = 6.",
+      "questionImageAsset": "diagrams/m12_q82.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If x and y are positive integers satisfying tan⁻¹(1/x) + tan⁻¹(1/y) = tan⁻¹(1/7), then the number of ordered pairs (x, y) is ______.",
+      "options": [],
+      "correctAnswer": "6",
+      "solution": "(x − 7)(y − 7) = 50. Positive divisors of 50 (1, 2, 5, 10, 25, 50) give 6 ordered pairs (x, y).",
+      "questionImageAsset": "diagrams/m12_q83.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "In a round-robin tournament of four players (no ties, 50% win chance each), the probability that there is neither a winless nor an undefeated player is a/b (coprime). Then |2a − b| is equal to ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "Total outcomes = 2⁶ = 64. Outcomes with an undefeated or winless player: 4×8 + 4×8 − 4×3×2 = 40. Favourable = 24 ⇒ p = 24/64 = 3/8 ⇒ |2(3) − 8| = 2.",
+      "questionImageAsset": "diagrams/m12_q84.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If for some p, q, r ∈ R (not all same sign), one of the roots of (p² + q²)x² − 2q(p + r)x + q² + r² = 0 is also a root of x² + 2x − 8 = 0, then (q² + r²)/p² is equal to ______.",
+      "options": [],
+      "correctAnswer": "272",
+      "solution": "Rewriting (p² + q²)x² − 2q(p + r)x + (q² + r²) = 0 as (px − q)² + (qx − r)² = 0 forces q = px and r = qx = px². Roots of x² + 2x − 8 = 0 are x = 2 and x = −4. Since p, q, r are not all the same sign, x = −4 (q = −4p, r = 16p). Thus (q² + r²)/p² = (−4)² + 16² = 16 + 256 = 272.",
+      "questionImageAsset": "diagrams/m12_q85.png",
+      "diagramAsset": null
+    }
+  ]
+}

@@ -1,0 +1,1133 @@
+{
+  "id": "mock_test_9",
+  "title": "Mock Test 9",
+  "sourceLabel": "Mock Test Paper 5",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If energy (E), velocity (V) and force (F) be taken as fundamental quantities, then what are the dimensions of mass?",
+      "options": [
+        "[EV²]",
+        "[EV⁻²]",
+        "[FV⁻¹]",
+        "[FV⁻²]"
+      ],
+      "correctAnswer": "B",
+      "solution": "Since E = [M V²], we get [M] = [EV⁻²].",
+      "questionImageAsset": "diagrams/m9_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A body starts from rest with constant acceleration a; its velocity after n second is v. The displacement of the body in the last two seconds is:",
+      "options": [
+        "2v(n − 1)/n",
+        "v(n − 1)/n",
+        "v(n + 1)/n",
+        "2v(n + 1)/n"
+      ],
+      "correctAnswer": "A",
+      "solution": "a = v/n. s = (1/2)an² − (1/2)a(n − 2)² = 2a(n − 1) = 2v(n − 1)/n.",
+      "questionImageAsset": "diagrams/m9_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Heat energy required in converting one gram of ice at −10°C into steam at 100°C is:",
+      "options": [
+        "3045 J",
+        "6056 J",
+        "721 J",
+        "616 J"
+      ],
+      "correctAnswer": "A",
+      "solution": "Q = 1×0.5×10 + 1×80 + 1×1×100 + 1×536 = 721 cal ≈ 3045 J.",
+      "questionImageAsset": "diagrams/m9_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Which of the following quantities is zero on an average for the molecules of an ideal gas in equilibrium?",
+      "options": [
+        "Kinetic energy",
+        "Momentum",
+        "Density",
+        "Speed"
+      ],
+      "correctAnswer": "B",
+      "solution": "Due to random isotropic motion in all directions, average velocity and hence average momentum is zero.",
+      "questionImageAsset": "diagrams/m9_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A gas is compressed at a constant pressure of 50 N/m² from a volume of 10 m³ to a volume of 4 m³. Energy of 100 J is then added to the gas by heating. Its internal energy is:",
+      "options": [
+        "Increased by 400 J",
+        "Increased by 200 J",
+        "Increased by 100 J",
+        "Decreased by 200 J"
+      ],
+      "correctAnswer": "A",
+      "solution": "ΔW = PΔV = 50(4 − 10) = −300 J. ΔU = ΔQ − ΔW = 100 − (−300) = +400 J.",
+      "questionImageAsset": "diagrams/m9_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two rectangular blocks A and B of different metals have the same length and same area of cross-section. They are kept in such a way that their cross-sectional areas touch each other. The temperature at one end of A is 100°C and that of B at the other end is 0°C. If the ratio of their thermal conductivities is 1 : 3, then under steady state the temperature of the junction in contact will be:",
+      "options": [
+        "25°C",
+        "50°C",
+        "75°C",
+        "100°C"
+      ],
+      "correctAnswer": "A",
+      "solution": "1(100 − T) = 3(T − 0) ⇒ 4T = 100 ⇒ T = 25°C.",
+      "questionImageAsset": "diagrams/m9_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "An anisotropic material has coefficients of linear thermal expansion α₁, α₂ and α₃ along x, y and z-axes respectively. The coefficient of cubical expansion of its material will be equal to:",
+      "options": [
+        "α₁ + α₂ + α₃",
+        "α₁ + 2α₂ + 3α₃",
+        "3α₁ + 2α₂ + α₃",
+        "(α₁ + α₂ + α₃)/3"
+      ],
+      "correctAnswer": "A",
+      "solution": "For small expansions, V' = V(1 + α₁ΔT)(1 + α₂ΔT)(1 + α₃ΔT) ≈ V[1 + (α₁ + α₂ + α₃)ΔT] ⇒ γ = α₁ + α₂ + α₃.",
+      "questionImageAsset": "diagrams/m9_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two strings A and B, made of the same material, are stretched by the same tension. The radius of string A is double the radius of B. A transverse wave travels on A with speed v_A and on B with speed v_B. The ratio v_A/v_B is:",
+      "options": [
+        "1/2",
+        "2",
+        "1/4",
+        "4"
+      ],
+      "correctAnswer": "A",
+      "solution": "v = √(T/μ) ∝ 1/r. Since r_A = 2r_B, v_A/v_B = 1/2.",
+      "questionImageAsset": "diagrams/m9_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A road at a circular turn of radius 10 m is banked by an angle of 10°. With what speed should a vehicle move on the turn so that the normal contact force is able to provide the necessary centripetal force? [tan 10° = 0.176]",
+      "options": [
+        "4.0 m/s",
+        "3.8 m/s",
+        "2.4 m/s",
+        "4.2 m/s"
+      ],
+      "correctAnswer": "D",
+      "solution": "v = √(rg tan θ) = √(10 × 9.8 × 0.176) = √17.25 ≈ 4.2 m/s.",
+      "questionImageAsset": "diagrams/m9_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The period of revolution of a certain planet in an orbit of radius R is T. Its period of revolution in an orbit of radius 4R will be:",
+      "options": [
+        "2T",
+        "T",
+        "4T",
+        "8T"
+      ],
+      "correctAnswer": "D",
+      "solution": "By Kepler's third law, T₂/T₁ = (4R/R)^(3/2) = 8 ⇒ T₂ = 8T.",
+      "questionImageAsset": "diagrams/m9_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The value of the series limit wavelength in the case of the Paschen series of hydrogen is:",
+      "options": [
+        "1875 nm",
+        "122 nm",
+        "822 nm",
+        "tending to zero"
+      ],
+      "correctAnswer": "C",
+      "solution": "1/λ = R(1/3² − 1/∞²) = R/9 ⇒ λ = 9/R = 9 × 91.2 nm ≈ 822 nm.",
+      "questionImageAsset": "diagrams/m9_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A small satellite is revolving near Earth's surface. Its orbital velocity will be nearly:",
+      "options": [
+        "8 km/s",
+        "11.2 km/s",
+        "4 km/s",
+        "6 km/s"
+      ],
+      "correctAnswer": "A",
+      "solution": "v₀ = √(gR_e) = √(9.8 × 6.4×10⁶) ≈ 7.92 km/s ≈ 8 km/s.",
+      "questionImageAsset": "diagrams/m9_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If the frequency of light in a photoelectric experiment is doubled, the stopping potential will:",
+      "options": [
+        "be doubled",
+        "be halved",
+        "become more than double",
+        "become less than double"
+      ],
+      "correctAnswer": "C",
+      "solution": "eV₀' = 2hν − φ₀ = 2(hν − φ₀) + φ₀ = 2eV₀ + φ₀ > 2eV₀, so stopping potential becomes more than double.",
+      "questionImageAsset": "diagrams/m9_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The magnitude of the magnetic field produced by a short bar magnet at a distance of 20 cm from the centre of the magnet on its equatorial line is 5 × 10⁻⁶ T. The magnetic moment of the bar magnet is:",
+      "options": [
+        "0.1 J T⁻¹",
+        "0.4 J T⁻¹",
+        "0.6 J T⁻¹",
+        "1.2 J T⁻¹"
+      ],
+      "correctAnswer": "B",
+      "solution": "B = (μ₀/4π)(M/r³) ⇒ 5×10⁻⁶ = 10⁻⁷ × M / (0.2)³ ⇒ M = 50 × 0.008 = 0.4 J T⁻¹.",
+      "questionImageAsset": "diagrams/m9_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A point object is placed at a distance of 30 cm from a convex mirror of focal length 30 cm. What is the separation between the image and the object?",
+      "options": [
+        "40 cm",
+        "45 cm",
+        "50 cm",
+        "55 cm"
+      ],
+      "correctAnswer": "B",
+      "solution": "1/v = 1/30 − 1/(−30) = 1/15 ⇒ v = +15 cm (behind mirror). Separation = 30 + 15 = 45 cm.",
+      "questionImageAsset": "diagrams/m9_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A glass slab of thickness 4 cm contains the same number of waves as 5 cm of water when traversed by the same monochromatic light. If the refractive index of water is 4/3, what is that of glass?",
+      "options": [
+        "5/3",
+        "5/4",
+        "16/15",
+        "1.5"
+      ],
+      "correctAnswer": "A",
+      "solution": "Optical path equality: μ_g × 4 = μ_w × 5 ⇒ μ_g = (5/4)(4/3) = 5/3.",
+      "questionImageAsset": "diagrams/m9_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The maximum value of index of refraction of a prism material which allows the passage of light through it when the refracting angle of the prism is A is:",
+      "options": [
+        "√(1 + sin(A/2))",
+        "√(1 + cos(A/2))",
+        "√(1 + tan²(A/2))",
+        "√(1 + cot²(A/2))"
+      ],
+      "correctAnswer": "D",
+      "solution": "For no emergence, A > 2θ_c ⇒ sin(A/2) > 1/μ ⇒ μ_max = cosec(A/2) = √(1 + cot²(A/2)).",
+      "questionImageAsset": "diagrams/m9_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A convex lens of focal length 15 cm is placed coaxially in front of a convex mirror, 5 cm from the pole of the mirror. When an object is placed at a distance of 20 cm from the lens, the image coincides with the object. Calculate the radius of curvature of the mirror:",
+      "options": [
+        "45 cm",
+        "55 cm",
+        "65 cm",
+        "85 cm"
+      ],
+      "correctAnswer": "B",
+      "solution": "Image formed by lens: 1/v = 1/15 − 1/20 = 1/60 ⇒ v = 60 cm. For retroreflection, rays strike mirror normally ⇒ R = 60 − 5 = 55 cm.",
+      "questionImageAsset": "diagrams/m9_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a YDSE, the separation between slits is d = 3λ. A thin film of thickness 3λ and refractive index 2 is placed in front of the upper slit. The distance of the central maxima on the screen (at distance D) from the centre O is:",
+      "options": [
+        "D",
+        "λd/D",
+        "λD/d",
+        "None of these"
+      ],
+      "correctAnswer": "A",
+      "solution": "Shift x = (μ − 1)t·D/d = (2 − 1)(3λ)D/(3λ) = D.",
+      "questionImageAsset": "diagrams/m9_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a hydraulic press there is a larger piston of diameter 35 cm at a height of 1.5 m relative to the smaller piston of diameter 10 cm. A 20 kg mass is loaded on the smaller piston. Density of oil is 750 kg/m³. The thrust on the load by the larger piston is:",
+      "options": [
+        "1.1 × 10³ N",
+        "1.3 × 10³ N",
+        "1.1 × 10⁴ N",
+        "1.3 × 10⁴ N"
+      ],
+      "correctAnswer": "B",
+      "solution": "P₁ − P₂ = hρg = 11025 Pa ⇒ 20×9.8/[π(0.05)²] − F/[π(0.175)²] = 11025 ⇒ F ≈ 1338 N ≈ 1.3 × 10³ N.",
+      "questionImageAsset": "diagrams/m9_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A wet open umbrella is held upright and rotated about the handle at a uniform rate of 21 revolutions in 44 s. If the rim of the umbrella is a circle of 1 m diameter and is 1.5 m above the floor, drops of water spun off the rim hit the floor at a horizontal distance of ______ m from the rim.",
+      "options": [],
+      "correctAnswer": "0.829",
+      "solution": "ω = 2π(21/44) = 3 rad/s. v = ωr = 1.5 m/s. t = √(2×1.5/9.8) = 0.553 s. Range = v·t = 0.829 m.",
+      "questionImageAsset": "diagrams/m9_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A block of mass 2.0 kg is pulled up on a smooth incline of angle 30° with the horizontal. If the block moves with an acceleration of 1.0 m/s², the power delivered by the pulling force at time t = 4.0 s after the motion starts is ______ J/s.",
+      "options": [],
+      "correctAnswer": "48",
+      "solution": "F = mg sin 30° + ma = 10 + 2 = 12 N. At t = 4 s, v = 4 m/s. Power P = Fv = 12 × 4 = 48 J/s.",
+      "questionImageAsset": "diagrams/m9_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A ball of mass m = 20 kg released from height h = 10 m falls on the Earth's surface (M = 6 × 10²⁴ kg). The speed of the Earth when the ball reaches the Earth's surface is ______ × 10⁻²³ m/s.",
+      "options": [],
+      "correctAnswer": "4.66",
+      "solution": "v_ball = √(2gh) = 14 m/s. By conservation of momentum, v_Earth = (20 × 14)/(6 × 10²⁴) = 4.66 × 10⁻²³ m/s.",
+      "questionImageAsset": "diagrams/m9_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A car takes a circular turn of radius 20 m at a speed of 54 km/h. The least coefficient of friction between tyres and road that can prevent side slipping is ______.",
+      "options": [],
+      "correctAnswer": "1.15",
+      "solution": "v = 54 × 5/18 = 15 m/s. μ_s = v²/(rg) = 225/(20 × 9.8) = 1.15.",
+      "questionImageAsset": "diagrams/m9_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "An artificial satellite is moving in a circular orbit around the Earth with a speed equal to half the magnitude of escape velocity from the Earth. If the satellite is stopped in its orbit and allowed to fall freely onto the Earth, the speed with which it hits the surface is ______ km/s. [g = 9.8 m/s², R_e = 6400 km]",
+      "options": [],
+      "correctAnswer": "7.92",
+      "solution": "v = v_e/2 ⇒ orbit height h = R. Falling from r = 2R to R gives v = √(gR) = √(9.8 × 6400×10³) = 7.92 km/s.",
+      "questionImageAsset": "diagrams/m9_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The correct IUPAC name of CH₃–CH(CH₂CH₃)–C≡C–CH₃ is:",
+      "options": [
+        "3-methyl hexyne-4",
+        "4-ethyl pentyne-2",
+        "4-methyl hex-2-yne",
+        "None of the above"
+      ],
+      "correctAnswer": "C",
+      "solution": "Longest chain containing the triple bond has 6 carbons, numbered from the right to give the triple bond locant 2: 4-methyl hex-2-yne.",
+      "questionImageAsset": "diagrams/m9_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "How many conformations does ethane have?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "Infinite"
+      ],
+      "correctAnswer": "D",
+      "solution": "Because rotation about the C–C σ bond is continuous through any dihedral angle between 0° and 360°, ethane has infinitely many conformations (with staggered and eclipsed as the two extremes).",
+      "questionImageAsset": "diagrams/m9_q32.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Bonding in which of the following diatomic molecules becomes stronger, on the basis of MO theory, by removal of an electron?",
+      "options": [
+        "N₂",
+        "O₂",
+        "C₂",
+        "B₂"
+      ],
+      "correctAnswer": "B",
+      "solution": "Removing an electron from an antibonding π*2p orbital of O₂ raises bond order from 2.0 (O₂) to 2.5 (O₂⁺), strengthening the bond.",
+      "questionImageAsset": "diagrams/m9_q33.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The correct order of magnitude of electron gain enthalpies of Cl, F, Te and Po is:",
+      "options": [
+        "F < Cl < Te < Po",
+        "Po < Te < F < Cl",
+        "Te < Po < Cl < F",
+        "Cl < F < Te < Po"
+      ],
+      "correctAnswer": "B",
+      "solution": "Electron gain enthalpy becomes less negative down a group, except F < Cl due to inter-electronic repulsion in compact 2p orbitals: Po < Te < F < Cl.",
+      "questionImageAsset": "diagrams/m9_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 30,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Ethylbenzene (C₈H₁₀) undergoes: (1) HNO₃/H₂SO₄ → A; (2) Br₂/Δ → B; (3) alcoholic KOH → C. The major product C is:",
+      "options": [
+        "1-nitro-1-phenylethene",
+        "p-nitrostyrene",
+        "p-nitro-α-nitrostyrene",
+        "o-nitrostyrene"
+      ],
+      "correctAnswer": "B",
+      "solution": "Nitration gives p-nitroethylbenzene (A), benzylic bromination gives the α-bromo derivative (B), and dehydrobromination yields p-nitrostyrene (C).",
+      "questionImageAsset": "diagrams/m9_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "For CH₃–CH=C(N(CH₃)₂)–O–CH₂–CH₃, the acceptable resonating structures (where all atoms complete their octets) among the following are:\n(x) CH₃–CH⁻–C(=N⁺(CH₃)₂)–O–CH₂CH₃\n(y) CH₃–CH⁻–C(N(CH₃)₂)=O⁺–CH₂CH₃\n(z) CH₃–CH⁺–C(=N⁻(CH₃)₂)–O–CH₂CH₃\n(w) CH₃–CH⁺–C(N(CH₃)₂)=O⁻–CH₂CH₃",
+      "options": [
+        "x, y",
+        "x, z",
+        "y, z",
+        "z, w"
+      ],
+      "correctAnswer": "A",
+      "solution": "Only structures (x) and (y) keep complete octets on all second-period atoms without expanding valence shells.",
+      "questionImageAsset": "diagrams/m9_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "What would be the product when ethene is oxidised with cold dilute KMnO₄ solution (Baeyer's reagent)?",
+      "options": [
+        "HO–CH₂–CH₂–OH",
+        "HCHO",
+        "HCOOH",
+        "CO₂ + H₂O"
+      ],
+      "correctAnswer": "A",
+      "solution": "Cold dilute alkaline KMnO₄ carries out syn-dihydroxylation of alkenes to give ethylene glycol (ethane-1,2-diol).",
+      "questionImageAsset": "diagrams/m9_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 33,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Styrene (C₆H₅CH=CH₂) reacts with (i) KMnO₄/OH⁻, (ii) H⁺ to give C₆H₅–Y, and on ozonolysis gives C₆H₅–X. Functional groups Y, –CH=CH₂ and X respectively are … directing:",
+      "options": [
+        "Meta, ortho–para and ortho–para",
+        "Meta, meta and meta",
+        "Meta, ortho–para and meta",
+        "All the three ortho–para"
+      ],
+      "correctAnswer": "C",
+      "solution": "Y is –COOH (meta), –CH=CH₂ is ortho–para, and X is –CHO (meta).",
+      "questionImageAsset": "diagrams/m9_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 34,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The observed dipole moment of HCl molecule is 1.03 D. If H–Cl bond distance is 1.275 Å and electronic charge is 4.8 × 10⁻¹⁰ esu, what is the percent polarity (ionic character) of HCl?",
+      "options": [
+        "1.275 × 1.03",
+        "(4.8×10⁻¹⁰ × 1.275×10⁻⁸) / 1.03",
+        "(1.03 × 100 × 10⁻¹⁸) / (4.8×10⁻¹⁰ × 1.275×10⁻⁸)",
+        "(4.8×10⁻¹⁰ / 1.03) × 10"
+      ],
+      "correctAnswer": "C",
+      "solution": "% ionic character = (μ_obs / μ_calc) × 100 = (1.03×10⁻¹⁸ × 100) / (4.8×10⁻¹⁰ × 1.275×10⁻⁸).",
+      "questionImageAsset": "diagrams/m9_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Cinnamaldehyde (C₆H₅–CH=CH–CHO) is reduced with (1) H₂/Pt → A and (2) NaBH₄ → B. Products A and B are:",
+      "options": [
+        "A = C₆H₅CH₂CH₂CHO, B = C₆H₅CH=CHCH₂OH",
+        "A = C₆H₅CH₂CH₂CH₂OH, B = C₆H₅CH=CHCH₂OH",
+        "C₆H₅CH=CHCH₂OH in both cases",
+        "C₆H₅CH₂CH₂CH₂OH in both cases"
+      ],
+      "correctAnswer": "B",
+      "solution": "H₂/Pt reduces both C=C and –CHO to give 3-phenylpropan-1-ol (A); NaBH₄ selectively reduces –CHO to give cinnamyl alcohol (B).",
+      "questionImageAsset": "diagrams/m9_q40.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "C₃H₈O —(K₂Cr₂O₇/H₂SO₄)→ C₃H₆O —(I₂ + NaOH)→ CHI₃. In this reaction the first compound is:",
+      "options": [
+        "CH₃CH₂CH₂OH",
+        "CH₃–CH(OH)–CH₃",
+        "CH₃OCH₂CH₃",
+        "CH₃CH₂CHO"
+      ],
+      "correctAnswer": "B",
+      "solution": "Propan-2-ol oxidises to acetone (CH₃COCH₃), which contains the CH₃CO– group and gives a positive iodoform test.",
+      "questionImageAsset": "diagrams/m9_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Benzoic acid gives benzene on being heated with X and phenol gives benzene on being heated with Y. Therefore X and Y are respectively:",
+      "options": [
+        "Soda lime and copper",
+        "Zinc dust and sodium hydroxide",
+        "Zinc dust and soda lime",
+        "Soda lime and zinc dust"
+      ],
+      "correctAnswer": "D",
+      "solution": "Decarboxylation of benzoic acid uses soda lime (NaOH/CaO); reduction of phenol uses zinc dust.",
+      "questionImageAsset": "diagrams/m9_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Among the following marked α-protons, which compound shows the lowest pK_a value (highest acidity)?",
+      "options": [
+        "CH₃–COOH (α-H)",
+        "CH₃–CO–CH₃ (α-H)",
+        "C₆H₅–CO–CH₂–CH₃ (α-H, propiophenone)",
+        "C₆H₅–CH₂–COOH (α-H, phenylacetic acid)"
+      ],
+      "correctAnswer": "C",
+      "solution": "Deprotonation at the α-carbon of propiophenone forms an enolate stabilised by resonance into both the carbonyl oxygen and the phenyl ring.",
+      "questionImageAsset": "diagrams/m9_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Two elements X (atomic weight = 75) and Y (atomic weight = 16) combine to give a compound having 75.8% X. The formula of the compound is:",
+      "options": [
+        "XY",
+        "X₂Y",
+        "X₂Y₂",
+        "X₂Y₃"
+      ],
+      "correctAnswer": "D",
+      "solution": "Mole ratio X : Y = (75.8/75) : (24.2/16) = 1.01 : 1.51 ≈ 2 : 3 ⇒ X₂Y₃.",
+      "questionImageAsset": "diagrams/m9_q44.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In polymerisation of propene to polypropylene: n CH₂=CH–CH₃ —([X])→ –[–CH(CH₃)–CH₂–]_n–, reagent X is:",
+      "options": [
+        "Triethyl aluminium and titanium tetrachloride",
+        "Triethyl aluminium",
+        "Ziegler–Natta Catalyst",
+        "Both 1 and 3"
+      ],
+      "correctAnswer": "D",
+      "solution": "Ziegler–Natta catalyst is a mixture of Al(C₂H₅)₃ (triethyl aluminium) and TiCl₄.",
+      "questionImageAsset": "diagrams/m9_q45.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 41,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "On heating Cu(NO₃)₂ strongly, the solid material finally obtained is:",
+      "options": [
+        "Cu",
+        "Cu₂O",
+        "Cu(NO₂)₂",
+        "Cu(NO₃)₂"
+      ],
+      "correctAnswer": "B",
+      "solution": "Cu(NO₃)₂ first decomposes on heating to CuO, and upon very strong heating (>1100°C) CuO further decomposes into red-brown Cu₂O and O₂. Among the given choices (Cu, Cu₂O, Cu(NO₂)₂, Cu(NO₃)₂), Cu₂O is the correct product.",
+      "questionImageAsset": "diagrams/m9_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The value of Δ₀ for [RhCl₆]³⁻ is 234 kJ/mol. What wavelength of light will promote an electron from t₂g to e_g set?",
+      "options": [
+        "100 nm",
+        "612 nm",
+        "280 nm",
+        "511 nm"
+      ],
+      "correctAnswer": "D",
+      "solution": "E per photon = 234000 / 6.023×10²³ = 3.885×10⁻¹⁹ J. λ = hc/E = (6.626×10⁻³⁴ × 3×10⁸) / 3.885×10⁻¹⁹ ≈ 511 nm.",
+      "questionImageAsset": "diagrams/m9_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Arrange the following in increasing order of reactivity towards nitration:\nA. p-xylene   B. bromobenzene   C. mesitylene   D. nitrobenzene   E. benzene",
+      "options": [
+        "C < D < E < A < B",
+        "D < B < E < A < C",
+        "D < C < E < A < B",
+        "C < D < E < B < A"
+      ],
+      "correctAnswer": "B",
+      "solution": "Strong deactivation (−NO₂) < weak deactivation (−Br) < benzene < 2 activating −CH₃ (p-xylene) < 3 activating −CH₃ (mesitylene): D < B < E < A < C.",
+      "questionImageAsset": "diagrams/m9_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "A white powder when strongly heated gives off brown fumes. A solution of this powder gives a yellow precipitate with KI. When BaCl₂ solution is added to it, a white precipitate results. This white powder may be:",
+      "options": [
+        "A soluble sulphate",
+        "KBr or NaBr",
+        "Ba(NO₃)₂",
+        "AgNO₃"
+      ],
+      "correctAnswer": "D",
+      "solution": "AgNO₃ decomposes on heating to give brown NO₂ fumes, gives yellow AgI precipitate with KI, and white AgCl precipitate with BaCl₂.",
+      "questionImageAsset": "diagrams/m9_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 45,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In neutral or faintly alkaline medium, KMnO₄ oxidises thiosulphate almost quantitatively to sulphate. The overall change in oxidation state of manganese is:",
+      "options": [
+        "5",
+        "1",
+        "0",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solution": "In neutral/faintly alkaline medium, MnO₄⁻ (+7) is reduced to MnO₂ (+4). Change = 7 − 4 = 3.",
+      "questionImageAsset": "diagrams/m9_q50.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 46,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "A definite volume of H₂O₂ undergoing spontaneous decomposition required 22.8 mL of standard KMnO₄ solution for titration. After 10 and 20 minutes respectively, the volumes required were 13.8 and 8.25 mL. The half-life of decomposition is ______ min.",
+      "options": [],
+      "correctAnswer": "13.71",
+      "solution": "First order: k = (2.303/10) log(22.8/13.8) = 0.0505 min⁻¹. t₁/₂ = 0.693/0.0505 ≈ 13.71 min.",
+      "questionImageAsset": "diagrams/m9_q51.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The half-life of cobalt-60 is 5.26 years. The percentage activity remaining after 4 years is ______%.",
+      "options": [],
+      "correctAnswer": "59",
+      "solution": "log(N₀/N) = (0.693/5.26) × (4/2.303) = 0.2288 ⇒ N₀/N = 1.693 ⇒ N/N₀ = 59%.",
+      "questionImageAsset": "diagrams/m9_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The emf of cell Zn | ZnSO₄ || CuSO₄ | Cu at 25°C is 0.03 V and the temperature coefficient of emf is −1.4 × 10⁻⁴ V/K. The heat of reaction is −(______) kJ/mol.",
+      "options": [],
+      "correctAnswer": "13.842",
+      "solution": "ΔH = nF[T(∂E/∂T) − E] = 2×96500[298×(−1.4×10⁻⁴) − 0.03] = −13842 J = −13.842 kJ/mol.",
+      "questionImageAsset": "diagrams/m9_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "A cyclopentane ring carries a –C(CH₃)(COOEt) group and an adjacent –CH₂–CO–CH₃ group. On treatment with OEt⁻ (intramolecular Claisen/Dieckmann cyclisation followed by decarboxylation, per solution scheme), the number of chiral carbons in product A is ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "The fused bicyclic β-diketone product formed by intramolecular attack contains 2 chiral centres.",
+      "questionImageAsset": "diagrams/m9_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "At 345 K, the half-life for decomposition of a gaseous compound initially at 55.5 kPa was 340 s. When pressure was 27.8 kPa, half-life was 170 s. The order of the reaction is ______.",
+      "options": [],
+      "correctAnswer": "0",
+      "solution": "t₁/₂ ∝ P₀^(1−n). Since halving P₀ halves t₁/₂, 1 − n = 1 ⇒ n = 0 (zero-order reaction).",
+      "questionImageAsset": "diagrams/m9_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 51,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "∫ [log(log x) + 1/(log x)²] dx equals:",
+      "options": [
+        "x log(log x) + x/log x + c",
+        "x log(log x) + 2x/log x + c",
+        "x log(log x) − x/log x + c",
+        "x log(log x) − 2x/log x + c"
+      ],
+      "correctAnswer": "C",
+      "solution": "Let t = log x, x = e^t. Integral becomes ∫e^t(log t + 1/t²) dt = ∫e^t(log t + 1/t) dt − ∫e^t(1/t − 1/t²) dt = e^t(log t − 1/t) + c = x log(log x) − x/log x + c.",
+      "questionImageAsset": "diagrams/m9_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 52,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "lim_{n→∞} [(1 + 1/n²)^(2/n²) · (1 + 2²/n²)^(4/n²) ··· (1 + n²/n²)^(2n/n²)] is equal to:",
+      "options": [
+        "e/4",
+        "4/e",
+        "1",
+        "e/2"
+      ],
+      "correctAnswer": "B",
+      "solution": "ln L = ∫₀¹ 2x ln(1 + x²) dx = ∫₁² ln t dt = [t ln t − t]₁² = 2 ln 2 − 1 = ln(4/e) ⇒ L = 4/e.",
+      "questionImageAsset": "diagrams/m9_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The probability that in a randomly selected 3-digit number at least two digits are odd is:",
+      "options": [
+        "19/36",
+        "15/36",
+        "13/36",
+        "23/36"
+      ],
+      "correctAnswer": "A",
+      "solution": "(125 + 300 + 50)/900 = 475/900 = 19/36.",
+      "questionImageAsset": "diagrams/m9_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If f'(x) = log_{1/3}(log₃(sin x + a)) is negative (so f(x) is decreasing) for all real values of x, then the exhaustive solution set of a is:",
+      "options": [
+        "(1, 4)",
+        "(4, ∞)",
+        "(2, 3)",
+        "(2, ∞)"
+      ],
+      "correctAnswer": "B",
+      "solution": "log_{1/3}(log₃(sin x + a)) < 0 ⇒ log₃(sin x + a) > 1 ⇒ sin x + a > 3 for all x ⇒ a > 4.",
+      "questionImageAsset": "diagrams/m9_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If y = y(x) is the solution of 2x² dy/dx − 2xy + 3y² = 0 such that y(e) = e/3, then y(1) is equal to:",
+      "options": [
+        "1/3",
+        "2/3",
+        "3/2",
+        "3"
+      ],
+      "correctAnswer": "B",
+      "solution": "Solving homogeneous ODE gives y = 2x/[3(log x + 1)] ⇒ y(1) = 2/3.",
+      "questionImageAsset": "diagrams/m9_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The length of the perpendicular from the point (2, −1, 4) on the straight line (x + 3)/10 = (y − 2)/(−7) = z/1 is:",
+      "options": [
+        "greater than 3 but less than 4",
+        "less than 2",
+        "greater than 2 but less than 3",
+        "greater than 4"
+      ],
+      "correctAnswer": "A",
+      "solution": "Foot of perpendicular corresponds to λ = 1/2: P(2, −3/2, 1/2). Distance = √(0 + 1/4 + 49/4) = √12.5 ≈ 3.54.",
+      "questionImageAsset": "diagrams/m9_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The vector p perpendicular to a = 2i + 3j − k and b = i − 2j + 3k and satisfying p·(2i − j + k) = −6 is:",
+      "options": [
+        "−i + j + k",
+        "3(−i + j + k)",
+        "2(−i + j + k)",
+        "i − j + k"
+      ],
+      "correctAnswer": "B",
+      "solution": "a × b = 7(i − j − k). Let p = λ(i − j − k). Dot product gives λ(2 + 1 − 1) = −6 ⇒ λ = −3 ⇒ p = 3(−i + j + k).",
+      "questionImageAsset": "diagrams/m9_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If a² + b² + c² = −2 and f(x) = det[[1 + a²x, (1 + b²)x, (1 + c²)x], [(1 + a²)x, 1 + b²x, (1 + c²)x], [(1 + a²)x, (1 + b²)x, 1 + c²x]], then f(x) is a polynomial of degree:",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "correctAnswer": "D",
+      "solution": "C₁ → C₁ + C₂ + C₃ makes column 1 all equal to 1 + (a² + b² + c² + 2)x = 1. Row reduction yields f(x) = (x − 1)², degree 2.",
+      "questionImageAsset": "diagrams/m9_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If ax⁴ + bx³ + cx² + dx + e = det[[2x, x − 1, x + 1], [x + 1, x² − x, x − 1], [x − 1, x + 1, 3x]], then the value of e is:",
+      "options": [
+        "0",
+        "−2",
+        "3",
+        "−1"
+      ],
+      "correctAnswer": "A",
+      "solution": "Put x = 0: e = det[[0, −1, 1], [1, 0, −1], [−1, 1, 0]] = 0 (skew-symmetric 3×3 determinant).",
+      "questionImageAsset": "diagrams/m9_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Number of integral values of x satisfying (3/4)^(6x + 10 − x²) < 27/64 is:",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "Infinite"
+      ],
+      "correctAnswer": "B",
+      "solution": "Since 3/4 < 1, 6x + 10 − x² > 3 ⇒ x² − 6x − 7 < 0 ⇒ (x + 1)(x − 7) < 0 ⇒ x ∈ (−1, 7). Integers: 0, 1, 2, 3, 4, 5, 6 (7 values).",
+      "questionImageAsset": "diagrams/m9_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If α and β are roots of x² + px + 2 = 0 and 1/α, 1/β are roots of 2x² + 2qx + 1 = 0, then (α − 1/α)(β − 1/β)(α + 1/β)(β + 1/α) is equal to:",
+      "options": [
+        "(9/4)(9 + q²)",
+        "(9/4)(9 − q²)",
+        "(9/4)(9 + p²)",
+        "(9/4)(9 − p²)"
+      ],
+      "correctAnswer": "D",
+      "solution": "αβ = 2, α + β = −p. Simplifying gives (αβ + 1/(αβ) − (α² + β²)/(αβ))(αβ + 1/(αβ) + 2) = (9/2)(5/2 − (p² − 4)/2) = (9/4)(9 − p²).",
+      "questionImageAsset": "diagrams/m9_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The sum of the series 1·3² + 2·5² + 3·7² + … up to 20 terms is:",
+      "options": [
+        "188090",
+        "180890",
+        "189820",
+        "180889"
+      ],
+      "correctAnswer": "A",
+      "solution": "Σ_{n=1}^{20} n(2n + 1)² = Σ(4n³ + 4n² + n) = 4(210)² + 4(2870) + 210 = 176400 + 11480 + 210 = 188090.",
+      "questionImageAsset": "diagrams/m9_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If ᵐC₃ + ᵐC₄ > ᵐ⁺¹C₃, then the least value of m is:",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solution": "By Pascal's identity, LHS = ᵐ⁺¹C₄ > ᵐ⁺¹C₃ ⇒ (m − 2)/4 > 1 ⇒ m > 6 ⇒ least m = 7.",
+      "questionImageAsset": "diagrams/m9_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Ten different letters of an alphabet are given. Words with five letters are formed from these given letters. Determine the number of words which have at least one letter repeated:",
+      "options": [
+        "69762",
+        "69676",
+        "69760",
+        "69766"
+      ],
+      "correctAnswer": "C",
+      "solution": "Total words = 10⁵ = 100000. Distinct-letter words = ¹⁰P₅ = 30240. At least one repeated = 100000 − 30240 = 69760.",
+      "questionImageAsset": "diagrams/m9_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If m₁ and m₂ are roots of x² + (√3 + 2)x + (√3 − 1) = 0, then the area of the triangle formed by the lines y = m₁x, y = m₂x and y = c is:",
+      "options": [
+        "((√33 − √11)/4)c²",
+        "((√33 + √11)/4)c²",
+        "((√33 + √11)/2)c²",
+        "((√33 − √11)/2)c²"
+      ],
+      "correctAnswer": "B",
+      "solution": "Area = (c²/2)·|m₂ − m₁|/|m₁m₂| = (c²/2)·√11/(√3 − 1) = ((√33 + √11)/4)c².",
+      "questionImageAsset": "diagrams/m9_q75.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the length of the chord of the circle x² + y² = r² (r > 0) along the line y − 2x = 3 is r, then r² is equal to:",
+      "options": [
+        "9/5",
+        "12",
+        "24/5",
+        "12/5"
+      ],
+      "correctAnswer": "D",
+      "solution": "Chord of length r subtends 60° at centre, so distance d = r√3/2. Also d = 3/√5 ⇒ 3r²/4 = 9/5 ⇒ r² = 12/5.",
+      "questionImageAsset": "diagrams/m9_q76.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The centre of the circle passing through (0, 1) and touching the parabola y = x² at (2, 4) is:",
+      "options": [
+        "(−53/10, 16/5)",
+        "(6/5, 53/10)",
+        "(3/10, 16/5)",
+        "(−16/5, 53/10)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Perpendicular bisector of (0,1)–(2,4): 4x + 6y = 19. Normal to y = x² at (2,4): x + 4y = 18. Solving gives (−16/5, 53/10).",
+      "questionImageAsset": "diagrams/m9_q77.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The eccentricity, foci and length of latus rectum of the ellipse x² + 4y² + 8y − 2x + 1 = 0 are respectively:",
+      "options": [
+        "√3/2; (1 ± √3, −1); 2",
+        "√3/2; (1 ± √3, 1); 1",
+        "√3/2; (1 ± √3, −1); 1",
+        "√3/2; (1 ± √3, 1); 2"
+      ],
+      "correctAnswer": "C",
+      "solution": "Rewrite as (x − 1)²/4 + (y + 1)²/1 = 1. Thus a = 2, b = 1, e = √3/2, foci (1 ± √3, −1), LR = 2b²/a = 1.",
+      "questionImageAsset": "diagrams/m9_q78.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "(x − 1)² + (y − 2)² = 3(2x + 3y + 2)² / 13 represents a hyperbola whose eccentricity is:",
+      "options": [
+        "√13/√3",
+        "√13/3",
+        "√3",
+        "3"
+      ],
+      "correctAnswer": "C",
+      "solution": "Distance from focus (1, 2) squared = e² × distance from directrix (2x + 3y + 2 = 0) squared ⇒ e² = 3 ⇒ e = √3.",
+      "questionImageAsset": "diagrams/m9_q79.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the point (1, 3) serves as a point of inflection of the curve y = ax³ + bx², then the values of a and b are:",
+      "options": [
+        "a = 3/2 and b = −3/2",
+        "a = 3/2 and b = 9/2",
+        "a = −3/2 and b = −9/2",
+        "a = −3/2 and b = 9/2"
+      ],
+      "correctAnswer": "D",
+      "solution": "y''(1) = 6a + 2b = 0 ⇒ b = −3a. On curve: a + b = 3 ⇒ −2a = 3 ⇒ a = −3/2, b = 9/2.",
+      "questionImageAsset": "diagrams/m9_q80.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If f(x) = 3 cos(x + 5π/6) − 5 sin x + 2, then the maximum value of f(x) is ______.",
+      "options": [],
+      "correctAnswer": "9",
+      "solution": "Expanding gives f(x) = −(3√3/2)cos x − (13/2)sin x + 2. Amplitude = √(27/4 + 169/4) = √49 = 7. Max = 7 + 2 = 9.",
+      "questionImageAsset": "diagrams/m9_q81.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let x = sin³θ/cos²θ, y = cos³θ/sin²θ and sin θ + cos θ = 1/2. If x + y = p/q where p and q are coprime, then (p + q) is equal to ______.",
+      "options": [],
+      "correctAnswer": "97",
+      "solution": "sin 2θ = −3/4. x + y = 2(1 − (1/2)sin 2θ)/sin²2θ − 1/2 = 44/9 − 1/2 = 79/18 ⇒ p + q = 79 + 18 = 97.",
+      "questionImageAsset": "diagrams/m9_q82.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Consider f(x) = sin⁻¹[2x] + cos⁻¹([x] − 1) (where [·] is the greatest integer function). If the domain of f(x) is [a, b) and range is {c, d} (c < d), then a + b + 2d/c is equal to ______.",
+      "options": [],
+      "correctAnswer": "4",
+      "solution": "Domain [0, 1) (a = 0, b = 1). [x] = 0, [2x] ∈ {0, 1} ⇒ range {π, 3π/2}. a + b + 2(3π/2)/π = 0 + 1 + 3 = 4.",
+      "questionImageAsset": "diagrams/m9_q83.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If tan x = (m − √n)/3 for x ∈ (0, π) and sin x + cos x = 1/2, then (m + n) is equal to ______.",
+      "options": [],
+      "correctAnswer": "3",
+      "solution": "sin 2x = −3/4 ⇒ 3 tan²x + 8 tan x + 3 = 0. Since x ∈ (π/2, π), tan x = (−4 − √7)/3 ⇒ m = −4, n = 7 ⇒ m + n = 3.",
+      "questionImageAsset": "diagrams/m9_q84.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Let a real-valued function f(x) satisfy f(x + y) + f(x − y) = f(x)f(y) (f(0) ≠ 0) for all x, y ∈ R. Then f(−2) − f(−1) + f(0) + f(1) − f(2) is equal to ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "Put x = y = 0 ⇒ f(0) = 2. Put x = 0 ⇒ f(−y) = f(y) (even function). Thus f(−2) − f(2) and −f(−1) + f(1) cancel, leaving f(0) = 2.",
+      "questionImageAsset": "diagrams/m9_q85.png",
+      "diagramAsset": null
+    }
+  ]
+}

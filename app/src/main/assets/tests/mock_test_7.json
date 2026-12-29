@@ -1,0 +1,1133 @@
+{
+  "id": "mock_test_7",
+  "title": "Mock Test 7",
+  "sourceLabel": "Mock Test Paper 3 (75 Qs)",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A projectile is fired with speed u at angle θ above the horizontal field. The coefficient of restitution between the projectile and field is e. Find the position from the starting point where the projectile will land at its second collision:",
+      "options": [
+        "e²u² sin 2θ / g",
+        "(1 − e²)u² sin 2θ / g",
+        "(1 − e)u² sin θ cos θ / g",
+        "(1 + e)u² sin 2θ / g"
+      ],
+      "correctAnswer": "D",
+      "solution": "Total distance = R + eR = (1 + e)u² sin 2θ / g.",
+      "questionImageAsset": "diagrams/m7_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two pendulums each of length l start with the first pendulum (mass m₁) raised by vertical height d above the second (mass m₂). The first is released and collides completely inelastically with the second. How high does the centre of mass rise after the collision?",
+      "options": [
+        "d [m₁/(m₁ + m₂)]²",
+        "d [m₁/(m₁ + m₂)]",
+        "d [(m₁ + m₂)/m₂]²",
+        "d [m₂/(m₁ + m₂)]²"
+      ],
+      "correctAnswer": "A",
+      "solution": "v = [m₁/(m₁+m₂)]√(2gd). Height h = v²/(2g) = d[m₁/(m₁+m₂)]².",
+      "questionImageAsset": "diagrams/m7_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "At an instant t, the coordinates of a particle are x = at², y = bt² and z = 0. Then its speed at instant t will be:",
+      "options": [
+        "t√(a² + b²)",
+        "2t√(a² + b²)",
+        "√(a² + b²)",
+        "2t²√(a² + b²)"
+      ],
+      "correctAnswer": "B",
+      "solution": "vₓ = 2at, vᵧ = 2bt, v_z = 0 ⇒ |v⃗| = 2t√(a² + b²).",
+      "questionImageAsset": "diagrams/m7_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "What is the average velocity of a projectile between the instants it crosses half the maximum height, if projected with speed u at angle θ with the horizontal?",
+      "options": [
+        "u sin θ",
+        "u cos θ",
+        "u tan θ",
+        "u"
+      ],
+      "correctAnswer": "B",
+      "solution": "Vertical displacement between the two instants is zero, while horizontal velocity remains constant at u cos θ.",
+      "questionImageAsset": "diagrams/m7_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A force–time graph shows a symmetric wave from t = 0 to 8 s: negative half-loop from 0 to 2 s (peak −2 N), positive half-loop from 2 to 6 s (peak +2 N), and negative half-loop from 6 to 8 s (peak −2 N). Change in linear momentum between 0 and 8 s is:",
+      "options": [
+        "zero",
+        "4 N·s",
+        "8 N·s",
+        "None"
+      ],
+      "correctAnswer": "A",
+      "solution": "Area of positive loop equals sum of the two negative half-loops, so net impulse Δp = 0.",
+      "questionImageAsset": "diagrams/m7_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A block of mass m = 1 kg rests on a rough incline of 37° with μ = 0.8 and is attached to a string parallel to the incline preventing it from sliding down. The tension in the string is: (g = 10 m/s²)",
+      "options": [
+        "6 N",
+        "6.4 N",
+        "0.4 N",
+        "None of these"
+      ],
+      "correctAnswer": "D",
+      "solution": "mg sin 37° = 6 N; max static friction = μmg cos 37° = 6.4 N > 6 N. So friction alone prevents sliding and T = 0.",
+      "questionImageAsset": "diagrams/m7_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two small balls each having equal positive charge Q are suspended by two insulating strings of equal length L from a hook fixed to a stand in zero gravity (satellite). Then the angle θ between the two strings and tension in each string is:",
+      "options": [
+        "0, kQ²/L²",
+        "π, kQ²/(2L²)",
+        "π, kQ²/(4L²)",
+        "π/2, kQ²/(2L²)"
+      ],
+      "correctAnswer": "C",
+      "solution": "Repulsion pushes them diametrically opposite (θ = π), separation = 2L. Thus T = kQ²/(2L)² = kQ²/(4L²).",
+      "questionImageAsset": "diagrams/m7_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A charge Q is uniformly distributed over a large plastic plate. The electric field at a point P close to the centre is 10 V/m. If the plastic plate is replaced by a copper plate of the same geometrical dimensions carrying the same charge Q, the electric field at P will become:",
+      "options": [
+        "Zero",
+        "5 V/m",
+        "10 V/m",
+        "20 V/m"
+      ],
+      "correctAnswer": "B",
+      "solution": "A thin uniformly charged plastic sheet produces field E = σ/(2ε₀) on each side, whereas a charge Q on a single surface of the copper plate gives half the sheet field for the same local surface split: E′ = E/2 = 5 V/m.",
+      "questionImageAsset": "diagrams/m7_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In copper, each copper atom releases one electron. If a current of 1.1 A flows in a copper wire of diameter 1 mm, the drift velocity of electrons will approximately be: (ρ = 9 × 10³ kg/m³, atomic weight = 63)",
+      "options": [
+        "10.3 mm/s",
+        "0.1 mm/s",
+        "0.2 mm/s",
+        "0.2 cm/s"
+      ],
+      "correctAnswer": "B",
+      "solution": "v_d = I/(neA) ≈ 0.1 mm/s.",
+      "questionImageAsset": "diagrams/m7_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A wire of length L carrying current i is bent into a circular loop with (i) one turn, (ii) n turns. Find the ratio of magnetic induction at the centre in the two cases:",
+      "options": [
+        "4 : n²",
+        "n² : 1",
+        "1 : n²",
+        "2 : n²"
+      ],
+      "correctAnswer": "C",
+      "solution": "With 1 turn of radius R = L/(2π), B₁ = μ₀i/(2R) = μ₀πi/L. With n turns of radius r = L/(2πn), B₂ = μ₀ni/(2r) = μ₀πn²i/L. Therefore B₁ : B₂ = 1 : n².",
+      "questionImageAsset": "diagrams/m7_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two plane mirrors A and B are parallel and spaced 20 cm apart. An object is kept between them at 15 cm from A. At which distance (measured from mirror A) is an image NOT formed in mirror A?",
+      "options": [
+        "15 cm",
+        "25 cm",
+        "45 cm",
+        "55 cm"
+      ],
+      "correctAnswer": "C",
+      "solution": "Images in mirror A occur at 15 cm, 25 cm, 55 cm, 65 cm, ... No image forms at 45 cm.",
+      "questionImageAsset": "diagrams/m7_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a double slit experiment, fringe width is 1.0 mm with λ = 5000 Å. If λ is changed to 6000 Å (setup unaltered), the new fringe width will be:",
+      "options": [
+        "0.5 mm",
+        "1.00 mm",
+        "1.2 mm",
+        "1.5 mm"
+      ],
+      "correctAnswer": "C",
+      "solution": "β ∝ λ ⇒ β₂ = 1.0 × (6000/5000) = 1.2 mm.",
+      "questionImageAsset": "diagrams/m7_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Three pieces of silver have masses 2.3 kg, 41.15 g and 30.19 g. The total mass to correct significant figures is:",
+      "options": [
+        "2.37032 kg",
+        "2.370 kg",
+        "2.37 kg",
+        "2.4 kg"
+      ],
+      "correctAnswer": "C",
+      "solution": "Converting to kg: 2.3 + 0.04115 + 0.03019 = 2.37134 kg. Rounding to two decimal places (or keeping the centigram precision shown in the options) gives 2.37 kg.",
+      "questionImageAsset": "diagrams/m7_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Two media I and II have speeds of light 2 × 10⁸ m/s and 2.4 × 10⁸ m/s, respectively. What is the critical angle for a ray going from medium I to II?",
+      "options": [
+        "sin⁻¹(1/2)",
+        "sin⁻¹(5/6)",
+        "sin⁻¹(5/12)",
+        "sin⁻¹(1/√2)"
+      ],
+      "correctAnswer": "B",
+      "solution": "sin θ_c = v₁/v₂ = 2/2.4 = 5/6 ⇒ θ_c = sin⁻¹(5/6).",
+      "questionImageAsset": "diagrams/m7_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A ray of light enters a right-angled isosceles prism ABC (AB = BC, ∠B = 90°) normally through BC, reflects internally off hypotenuse AC at 45° and exits normally through AB. The refractive index must be at least:",
+      "options": [
+        "4/3",
+        "√2",
+        "1.5",
+        "√3"
+      ],
+      "correctAnswer": "B",
+      "solution": "For TIR at 45°: sin 45° ≥ 1/μ ⇒ μ ≥ √2.",
+      "questionImageAsset": "diagrams/m7_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A trapezium prism has sides 5 cm, 5 cm, 5 cm and 10 cm (apex angle between extended slant faces = 60°). A ray enters one slant face at i = 45° and exits the other at e = 45°. The angle of deviation is:",
+      "options": [
+        "60°",
+        "30°",
+        "37°",
+        "53°"
+      ],
+      "correctAnswer": "B",
+      "solution": "δ = i + e − A = 45° + 45° − 60° = 30°.",
+      "questionImageAsset": "diagrams/m7_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If n >> 1, the frequency ν of a photon emitted during transition of an electron from nᵗʰ orbit to (n−1)ᵗʰ orbit in a hydrogen atom varies as:",
+      "options": [
+        "ν ∝ 1/n",
+        "ν ∝ 1/n²",
+        "ν ∝ 1/n³",
+        "ν ∝ 1/ν³"
+      ],
+      "correctAnswer": "C",
+      "solution": "ΔE = E₀[1/(n−1)² − 1/n²] ≈ 2E₀/n³ ⇒ ν ∝ 1/n³.",
+      "questionImageAsset": "diagrams/m7_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A proton moving with velocity v₀ moves towards another proton initially at rest and free to move. Find the distance of closest approach:",
+      "options": [
+        "e²/(2πε₀mv₀²)",
+        "e/(4πε₀mv₀)",
+        "e²/(πε₀mv₀²)",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solution": "At closest approach both move at v₀/2. (1/2)mv₀² − (1/4)mv₀² = ke²/r ⇒ r = e²/(πε₀mv₀²).",
+      "questionImageAsset": "diagrams/m7_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Photoelectric emission is observed for frequencies ν₁ and ν₂ (ν₁ > ν₂). If the maximum kinetic energies are in the ratio 1 : k, then the threshold frequency is:",
+      "options": [
+        "(ν₁ − ν₂)/(k − 1)",
+        "(kν₁ − ν₂)/(k − 1)",
+        "(kν₂ − ν₁)/(k − 1)",
+        "(ν₂ − ν₁)/k"
+      ],
+      "correctAnswer": "B",
+      "solution": "k(hν₁ − hν₀) = hν₂ − hν₀ ⇒ (k − 1)ν₀ = kν₁ − ν₂ ⇒ ν₀ = (kν₁ − ν₂)/(k − 1).",
+      "questionImageAsset": "diagrams/m7_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The ratio of rotational to translational kinetic energy of a rolling solid sphere is:",
+      "options": [
+        "2/9",
+        "2/7",
+        "2/5",
+        "2/3"
+      ],
+      "correctAnswer": "C",
+      "solution": "For a solid sphere rolling without slipping, I = (2/5)mR² and v = ωR. Thus K_rot / K_trans = [(1/2)Iω²] / [(1/2)mv²] = I/(mR²) = 2/5. (Note: 2/7 is K_rot / K_total.)",
+      "questionImageAsset": "diagrams/m7_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A motor car is travelling at 60 m/s on a circular road of radius 1200 m. It increases its speed at the rate of 4 m/s². The net acceleration of the car is ______ m/s².",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "a_c = v²/r = 3600/1200 = 3 m/s². Net a = √(4² + 3²) = 5 m/s².",
+      "questionImageAsset": "diagrams/m7_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A 10 kg block is initially at rest on a horizontal surface (μ = 0.5). A horizontal force F increases linearly from 0 at t = 0 to 100 N at t = 2 s, stays at 100 N until t = 4 s, and drops linearly to 0 at t = 6 s. The work done in the first 5 s is 225α J. The value of α is ______ (g = 10 m/s²).",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "Motion starts at t = 1 s (F = 50 N = μmg). Impulse from 1 to 5 s minus friction = 150 N·s ⇒ v = 15 m/s. Work = (1/2)(10)(15)² = 1125 J ⇒ α = 5.",
+      "questionImageAsset": "diagrams/m7_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A uniformly bent semicircular wire arc of radius R = 3π cm sits with its diameter along the x-axis centred at the origin. Find the distance (in cm) of its centre of mass from the origin:",
+      "options": [],
+      "correctAnswer": "6",
+      "solution": "y_cm = 2R/π = (2 × 3π)/π = 6 cm.",
+      "questionImageAsset": "diagrams/m7_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "The moment of inertia of a uniform rod about an axis through its centre inclined at angle θ to the rod varies as I = I_max sin²θ with peak value 1 kg·m² at θ = π/2. Its moment of inertia (in kg·m²) about an axis through one end making angle θ = π/3 with the rod is ______.",
+      "options": [],
+      "correctAnswer": "3",
+      "solution": "ML²/12 = 1 ⇒ ML² = 12. About end: I = (ML²/3) sin²(π/3) = 4 × (3/4) = 3 kg·m².",
+      "questionImageAsset": "diagrams/m7_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "Binary stars of comparable masses m₁ and m₂ rotate with angular velocity ω. If stopped suddenly, their relative collision speed is [2G(m₁+m₂)/(R₁+R₂) − (ω²/(G(m₁+m₂)))^α]^β. Find (1/α + 1/β)³:",
+      "options": [],
+      "correctAnswer": "125",
+      "solution": "r = [G(m₁+m₂)/ω²]^(1/3), so α = 1/3 and β = 1/2. (1/α + 1/β)³ = (3 + 2)³ = 125.",
+      "questionImageAsset": "diagrams/m7_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Hex-4-ene-2-ol on treatment with PCC gives 'A'. 'A' on reaction with sodium hypoiodite gives 'B', which on further heating with soda lime gives 'C'. The compound 'C' is:",
+      "options": [
+        "2-pentene",
+        "propanaldehyde",
+        "2-butene",
+        "4-methylpent-2-ene"
+      ],
+      "correctAnswer": "C",
+      "solution": "A = hex-4-en-2-one; iodoform reaction gives B = pent-3-enoic acid salt; soda lime decarboxylation gives C = 2-butene.",
+      "questionImageAsset": "diagrams/m7_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following pairs of species have the same bond order?",
+      "options": [
+        "N₂, NO⁺",
+        "O₂, NO⁺",
+        "N₂, O₂⁻",
+        "CO, NO"
+      ],
+      "correctAnswer": "A",
+      "solution": "Both N₂ and NO⁺ are 14-electron isoelectronic species with bond order 3.",
+      "questionImageAsset": "diagrams/m7_q32.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The K_sp for bismuth sulphide (Bi₂S₃) is 1.08 × 10⁻⁷³. The solubility of Bi₂S₃ in mol L⁻¹ at 298 K is:",
+      "options": [
+        "1.0 × 10⁻¹⁵",
+        "2.7 × 10⁻¹²",
+        "3.2 × 10⁻¹⁰",
+        "4.2 × 10⁻⁸"
+      ],
+      "correctAnswer": "A",
+      "solution": "K_sp = (2S)²(3S)³ = 108 S⁵ ⇒ S⁵ = 10⁻⁷⁵ ⇒ S = 1.0 × 10⁻¹⁵ mol L⁻¹.",
+      "questionImageAsset": "diagrams/m7_q33.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Indicate the groups in which elements with atomic numbers Z = 107, 108, 109 are placed:",
+      "options": [
+        "7, 8, 9",
+        "5, 6, 7",
+        "8, 9, 10",
+        "4, 5, 6"
+      ],
+      "correctAnswer": "A",
+      "solution": "Z = 107 (Bh), 108 (Hs), 109 (Mt) belong to Groups 7, 8, and 9 respectively.",
+      "questionImageAsset": "diagrams/m7_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 30,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Kₐ₁, Kₐ₂, and Kₐ₃ are the ionization constants for:\n(a) H₂C₂O₄ ⇌ H⁺ + HC₂O₄⁻\n(b) HC₂O₄⁻ ⇌ H⁺ + C₂O₄²⁻\n(c) H₂C₂O₄ ⇌ 2H⁺ + C₂O₄²⁻\nThe relationship between them is:",
+      "options": [
+        "Kₐ₃ = Kₐ₁ + Kₐ₂",
+        "Kₐ₃ = Kₐ₁ − Kₐ₂",
+        "Kₐ₃ = Kₐ₁/Kₐ₂",
+        "Kₐ₃ = Kₐ₁ × Kₐ₂"
+      ],
+      "correctAnswer": "D",
+      "solution": "When equilibrium (c) = (a) + (b), Kₐ₃ = Kₐ₁ × Kₐ₂.",
+      "questionImageAsset": "diagrams/m7_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Enthalpy of fusion of a liquid is 1.435 kcal mol⁻¹ and molar entropy change is 5.26 cal mol⁻¹ K⁻¹. Hence melting point of the liquid is:",
+      "options": [
+        "100°C",
+        "0°C",
+        "373°C",
+        "−273°C"
+      ],
+      "correctAnswer": "B",
+      "solution": "T = ΔH/ΔS = 1435/5.26 ≈ 272.8 K ≈ 0°C.",
+      "questionImageAsset": "diagrams/m7_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In Fe₄[Fe(CN)₆]₃, the oxidation state of the complexed iron is:",
+      "options": [
+        "+3",
+        "+2",
+        "+4",
+        "+6"
+      ],
+      "correctAnswer": "B",
+      "solution": "The anion is [Fe(CN)₆]⁴⁻ ⇒ x + 6(−1) = −4 ⇒ x = +2.",
+      "questionImageAsset": "diagrams/m7_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 33,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "For the gas phase reaction C₂H₄ + H₂ ⇌ C₂H₆, ΔH = −32.7 kcal, the equilibrium concentration of C₂H₄ can be increased by:",
+      "options": [
+        "Increasing the temperature",
+        "Increasing concentration of H₂",
+        "Decreasing temperature",
+        "Increasing pressure"
+      ],
+      "correctAnswer": "A",
+      "solution": "Since the forward reaction is exothermic, raising temperature shifts equilibrium backward, increasing [C₂H₄].",
+      "questionImageAsset": "diagrams/m7_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 34,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In the equilibrium HCl + CH₃COOH ⇌ Cl⁻ + CH₃COOH₂⁺, the conjugate acid–base pairs are:",
+      "options": [
+        "(HCl, CH₃COOH) and (CH₃COOH₂⁺, Cl⁻)",
+        "(HCl, CH₃COOH₂⁺) and (CH₃COOH, Cl⁻)",
+        "(CH₃COOH₂⁺, HCl) and (Cl⁻, CH₃COOH)",
+        "(HCl, Cl⁻) and (CH₃COOH₂⁺, CH₃COOH)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Conjugate pairs differ by a single proton: (HCl, Cl⁻) and (CH₃COOH₂⁺, CH₃COOH).",
+      "questionImageAsset": "diagrams/m7_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Ethyl methyl vinyl amine has the structure:",
+      "options": [
+        "CH₃CH₂−N(CH₃)−CH₂CH=CH₂",
+        "CH₃CH₂−N(CH₃)−CH=CH₂",
+        "CH₂=CH−N(CH₃)−CH=CH₂",
+        "CH₃−N(CH₃)−CH=CH₂"
+      ],
+      "correctAnswer": "B",
+      "solution": "Nitrogen bears ethyl (CH₃CH₂−), methyl (−CH₃), and vinyl (−CH=CH₂) groups.",
+      "questionImageAsset": "diagrams/m7_q40.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The correct IUPAC name of Fe₂(CO)₉ [(CO)₃Fe(μ-CO)₃Fe(CO)₃] is:",
+      "options": [
+        "Tri-μ-carbonyl bis(tricarbonyl iron(0))",
+        "Hexacarbonyl iron(III) μ-tricarbonyl ferrate(0)",
+        "Tricarbonyl iron(0) μ-tricarbonyl iron(0) tricarbonyl",
+        "Nonacarbonyl iron"
+      ],
+      "correctAnswer": "A",
+      "solution": "Three bridging carbonyls (tri-μ-carbonyl) plus two identical Fe(CO)₃ units: tri-μ-carbonyl bis(tricarbonyl iron(0)).",
+      "questionImageAsset": "diagrams/m7_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The complex that has the lowest magnetic moment is:",
+      "options": [
+        "[NiCl₄]²⁻",
+        "[CoF₆]³⁻",
+        "[Mn(CN)₆]³⁻",
+        "[Ni(CO)₄]"
+      ],
+      "correctAnswer": "D",
+      "solution": "[Ni(CO)₄] has Ni(0) d¹⁰ configuration (0 unpaired electrons) ⇒ μ = 0 BM.",
+      "questionImageAsset": "diagrams/m7_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Isopropyl phenyl ether is heated with conc. HI to give hydroxy compound A, which is heated with Zn dust to give B. Identify A and B:",
+      "options": [
+        "A = isopropyl alcohol, B = propane",
+        "A = phenol, B = p-benzoquinone",
+        "A = 2-isopropylphenol, B = cumene",
+        "A = phenol, B = benzene"
+      ],
+      "correctAnswer": "D",
+      "solution": "Conc. HI cleaves the alkyl–oxygen bond giving phenol (A) + isopropyl iodide. Phenol heated with Zn dust reduces to benzene (B).",
+      "questionImageAsset": "diagrams/m7_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Isobutyronitrile [(CH₃)₂CH−CN] is treated with (1) CH₃MgBr, (2) H₃O⁺, (3) LiAlH₄. The major product is:",
+      "options": [
+        "(CH₃)₂CH−CH₂−NH₂",
+        "(CH₃)₂CH−CH(CH₃)−NH₂",
+        "(CH₃)₂CH−CH(OH)−CH₃",
+        "(CH₃)₂CH−CO−CH₃"
+      ],
+      "correctAnswer": "C",
+      "solution": "CH₃MgBr/H₃O⁺ forms the ketone 3-methylbutan-2-one; LiAlH₄ reduces it to the 2° alcohol 3-methylbutan-2-ol.",
+      "questionImageAsset": "diagrams/m7_q44.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The product formed when adipic acid [HOOC−(CH₂)₄−COOH] is heated strongly is:",
+      "options": [
+        "Pentanoic acid",
+        "Cyclopentanone",
+        "Adipic anhydride",
+        "Hexanedioic acid"
+      ],
+      "correctAnswer": "B",
+      "solution": "Heating adipic acid causes dehydration and decarboxylation, forming cyclopentanone + CO₂ + H₂O.",
+      "questionImageAsset": "diagrams/m7_q45.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 41,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Benzamide (C₆H₅CONH₂) reacts with Br₂/KOH to give product (A). Product (A) is:",
+      "options": [
+        "Benzoic acid",
+        "Aniline",
+        "Bromobenzene",
+        "None of the above"
+      ],
+      "correctAnswer": "B",
+      "solution": "Hoffmann bromamide degradation converts benzamide to aniline.",
+      "questionImageAsset": "diagrams/m7_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "(C₆H₁₀O₅)ₙ + nH₂O --(X)--> nC₁₂H₂₂O₁₁; C₁₂H₂₂O₁₁ + H₂O --(Y)--> 2C₆H₁₂O₆. Enzymes X and Y are:",
+      "options": [
+        "Zymase and Invertase",
+        "Diastase and Maltase",
+        "Maltase and Diastase",
+        "Diastase and Zymase"
+      ],
+      "correctAnswer": "B",
+      "solution": "Diastase converts starch to maltose; maltase hydrolyses maltose to glucose.",
+      "questionImageAsset": "diagrams/m7_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The given cyclic hemiacetal (D-mannopyranose open-ring Fischer representation with C2–OH and C3–OH left, C4–OH right, C5–O ring) corresponds to which pyranose structure?",
+      "options": [
+        "Pyranose option 1",
+        "Pyranose option 2",
+        "Pyranose option 3",
+        "β-D-mannopyranose (option 4)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Forming the C1–C5 pyranose ring places the −OH groups as shown in option (4).",
+      "questionImageAsset": "diagrams/m7_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In the Hunsdiecker reaction:",
+      "options": [
+        "Number of carbon atoms decrease",
+        "Number of carbon atoms increase",
+        "Number of carbon atoms remain same",
+        "None of the above"
+      ],
+      "correctAnswer": "A",
+      "solution": "RCOOAg + Br₂ → RBr + CO₂ + AgBr. One carbon is lost as CO₂.",
+      "questionImageAsset": "diagrams/m7_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 45,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "In the sequence: CaC₂ --H₂O--> A --dil. H₂SO₄ / Hg²⁺--> B --H₂/Ni--> C, product C is:",
+      "options": [
+        "CH₃OH",
+        "CH₃CHO",
+        "C₂H₅OH",
+        "C₂H₄"
+      ],
+      "correctAnswer": "C",
+      "solution": "A = C₂H₂ (acetylene), B = CH₃CHO (acetaldehyde), C = C₂H₅OH (ethanol).",
+      "questionImageAsset": "diagrams/m7_q50.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 46,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "Given that the temperature coefficient for the saponification of ethyl acetate by NaOH is 1.75 (between 25°C and 35°C), the activation energy is ______ kcal mol⁻¹.",
+      "options": [],
+      "correctAnswer": "10.21",
+      "solution": "From the Arrhenius equation, ln(k₂/k₁) = (Eₐ/R)(1/T₁ − 1/T₂). With k₂/k₁ = 1.75, T₁ = 298 K, T₂ = 308 K, and R = 1.987 cal mol⁻¹ K⁻¹, Eₐ = 1.987 × ln(1.75) × (298 × 308)/10 ≈ 10.21 kcal mol⁻¹.",
+      "questionImageAsset": "diagrams/m7_q51.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "Cyclohexane-1,4-dione has net dipole moment 1.2 D. If the mole fraction of its chair form (μ = 0) is 0.80, the dipole moment of the twisted boat form is ______ D.",
+      "options": [],
+      "correctAnswer": "6",
+      "solution": "Using the mole-fraction weighted average: μ_net = x_chair·μ_chair + x_tb·μ_tb ⇒ 1.2 = 0.80(0) + 0.20·μ_tb ⇒ μ_tb = 1.2 / 0.20 = 6.0 D.",
+      "questionImageAsset": "diagrams/m7_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "How many of the following compounds give a positive Biuret test?\nGlycine, Glycylalanine, Tripeptide, Biuret",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "Biuret test requires at least two peptide linkages. Only Tripeptide and Biuret test positive (2).",
+      "questionImageAsset": "diagrams/m7_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The potential of the standard Iron–Cadmium cell (E° = 0.04 V, n = 2) after the reaction has proceeded to 80% completion (initially 1 M each) is ______ V.",
+      "options": [],
+      "correctAnswer": "0.02",
+      "solution": "By the Nernst equation with n = 2 and 80% completion (Q = 0.8/0.2 = 4): E = E° − (0.0591/2) log₁₀(4) = 0.04 − 0.02955 × 0.60206 ≈ 0.0222 V ≈ 0.02 V.",
+      "questionImageAsset": "diagrams/m7_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The resistance of a conductivity cell containing 0.01 M KCl solution at 298 K is 1750 Ω. If conductivity is 0.152 × 10⁻³ S cm⁻¹, the cell constant is ______ × 10⁻³ cm⁻¹.",
+      "options": [],
+      "correctAnswer": "266",
+      "solution": "Cell constant = κ × R = 0.152 × 10⁻³ × 1750 = 266 × 10⁻³ cm⁻¹.",
+      "questionImageAsset": "diagrams/m7_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 51,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "(sin 7x + 6 sin 5x + 17 sin 3x + 12 sin x) / (sin 6x + 5 sin 4x + 12 sin 2x) =",
+      "options": [
+        "cos x",
+        "2 cos x",
+        "sin x",
+        "2 sin x"
+      ],
+      "correctAnswer": "B",
+      "solution": "Grouping terms in numerator gives 2 cos x (sin 6x + 5 sin 4x + 12 sin 2x), which cancels the denominator leaving 2 cos x.",
+      "questionImageAsset": "diagrams/m7_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 52,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "tan(2 tan⁻¹(1/5) + sec⁻¹(√5/2) + 2 tan⁻¹(1/8)) is equal to:",
+      "options": [
+        "1",
+        "2",
+        "1/4",
+        "5/4"
+      ],
+      "correctAnswer": "B",
+      "solution": "tan⁻¹(1/5) + tan⁻¹(1/8) = tan⁻¹(1/3); 2 tan⁻¹(1/3) = tan⁻¹(3/4); sec⁻¹(√5/2) = tan⁻¹(1/2). tan(tan⁻¹(3/4) + tan⁻¹(1/2)) = (5/4)/(5/8) = 2.",
+      "questionImageAsset": "diagrams/m7_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The value of sin[arccos(−1/2)] is:",
+      "options": [
+        "1/√2",
+        "1",
+        "√3/2",
+        "√3"
+      ],
+      "correctAnswer": "C",
+      "solution": "arccos(−1/2) = 2π/3; sin(2π/3) = √3/2.",
+      "questionImageAsset": "diagrams/m7_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If in a triangle ABC, (a² − b²)/(a² + b²) = sin(A − B)/sin(A + B), then the triangle is:",
+      "options": [
+        "Right angled or isosceles",
+        "Right angled and isosceles",
+        "Equilateral",
+        "Isosceles only"
+      ],
+      "correctAnswer": "A",
+      "solution": "By sine rule: sin(A−B)[1/sin C − sin C/(sin²A+sin²B)] = 0 ⇒ A = B (isosceles) or a² + b² = c² (right angled).",
+      "questionImageAsset": "diagrams/m7_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "For any θ ∈ (π/4, π/2), the expression 3(sin θ − cos θ)⁴ + 6(sin θ + cos θ)² + 4 sin⁶θ equals:",
+      "options": [
+        "13 − 4 cos²θ + 6 sin²θ cos²θ",
+        "13 − 4 cos⁶θ",
+        "13 − 4 cos²θ + 6 cos⁴θ",
+        "13 − 4 cos⁴θ + 2 sin²θ cos²θ"
+      ],
+      "correctAnswer": "B",
+      "solution": "Expanding and substituting sin²θ = 1 − cos²θ simplifies directly to 13 − 4 cos⁶θ.",
+      "questionImageAsset": "diagrams/m7_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If a² + 4b² = 12ab, then log(a + 2b) =",
+      "options": [
+        "(1/2)(log a + log b − log 2)",
+        "log(a/2) + log(b/2) + log 2",
+        "(1/2)(log a + log b + 4 log 2)",
+        "(1/2)(log a − log b + 4 log 2)"
+      ],
+      "correctAnswer": "C",
+      "solution": "(a + 2b)² = 16ab ⇒ log(a + 2b) = (1/2)(log a + log b + 4 log 2).",
+      "questionImageAsset": "diagrams/m7_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let f(x) = Ax² − Bx + C where A = (sec θ − cos θ)(cosec θ − sin θ)(tan θ + cot θ), B = (sin θ + cosec θ)² + (cos θ + sec θ)² − (tan²θ + cot²θ), and C = 12. Which represents the graph of f(x)?",
+      "options": [
+        "Downward parabola crossing origin",
+        "Upward parabola with roots at x = 3 and x = 4 (both positive)",
+        "Upward parabola with negative vertex",
+        "Downward parabola"
+      ],
+      "correctAnswer": "B",
+      "solution": "A = 1, B = 7, C = 12 ⇒ f(x) = x² − 7x + 12 = (x − 3)(x − 4), upward parabola crossing x-axis at 3 and 4.",
+      "questionImageAsset": "diagrams/m7_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The sum of all even positive integers less than 200 which are NOT divisible by 6 is:",
+      "options": [
+        "6534",
+        "6354",
+        "3456",
+        "6454"
+      ],
+      "correctAnswer": "A",
+      "solution": "Sum(2,4,...,198) − Sum(6,12,...,198) = 9900 − 3366 = 6534.",
+      "questionImageAsset": "diagrams/m7_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the angle between the circles x² + y² − 2x + 4y − 4 = 0 and x² + y² − 8x − 2y + 8 = 0 is θ, then the value of cos 2θ is:",
+      "options": [
+        "−1",
+        "−1/2",
+        "0",
+        "√3/2"
+      ],
+      "correctAnswer": "A",
+      "solution": "For the two circles, g₁ = −1, f₁ = 2, c₁ = −4 and g₂ = −4, f₂ = −1, c₂ = 8. Check orthogonality: 2g₁g₂ + 2f₁f₂ = 2(4) + 2(−2) = 4 = c₁ + c₂. Hence θ = π/2, so cos 2θ = cos π = −1.",
+      "questionImageAsset": "diagrams/m7_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The numerically greatest terms in the expansion of (3 − 5x)¹⁵ when x = 1/5 are:",
+      "options": [
+        "T₄, T₅",
+        "T₅, T₆",
+        "T₆, T₇",
+        "T₃, T₄"
+      ],
+      "correctAnswer": "A",
+      "solution": "m = (15 + 1)/(|3/(−5·1/5)| + 1) = 16/4 = 4 (integer). Hence T₄ and T₅ are tied as greatest terms.",
+      "questionImageAsset": "diagrams/m7_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If A = {x : π/6 ≤ x ≤ π/3} and f(x) = cos x − x(1 + x), then f(A) is equal to:",
+      "options": [
+        "[π/6, π/3]",
+        "[−π/3, −π/6]",
+        "[1/2 − (π/3)(1 + π/3), √3/2 − (π/6)(1 + π/6)]",
+        "[1/2 + (π/3)(1 − π/3), √3/2 + (π/6)(1 − π/6)]"
+      ],
+      "correctAnswer": "C",
+      "solution": "f'(x) = −sin x − 2x − 1 < 0 on A, so f is strictly decreasing. Range is [f(π/3), f(π/6)].",
+      "questionImageAsset": "diagrams/m7_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If f(x) = aeˣ + be⁻ˣ (−1 ≤ x < 1); cx² (1 ≤ x ≤ 3); ax² + 2cx (3 < x ≤ 4) is continuous for some a, b, c ∈ ℝ and f'(0) + f'(2) = e, then a is:",
+      "options": [
+        "1/(e² − 3e + 13)",
+        "e/(e² − 3e − 13)",
+        "e/(e² + 3e + 13)",
+        "e/(e² − 3e + 13)"
+      ],
+      "correctAnswer": "D",
+      "solution": "Continuity gives c = 3a, b = ae(3 − e). With f'(0) + f'(2) = a − b + 4c = e ⇒ a(e² − 3e + 13) = e ⇒ a = e/(e² − 3e + 13).",
+      "questionImageAsset": "diagrams/m7_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "∫ [dx / (3 + sin 2x)] equals:",
+      "options": [
+        "[1/(2√2)] tan⁻¹((3 tan x + 1)/(2√2)) + c",
+        "[1/(2√2)] tan⁻¹(3 tan x/(2√2)) + c",
+        "(1/√2) tan⁻¹((2 tan x + 1)/(2√2)) + c",
+        "(1/2) tan⁻¹(√3 tan x) + c"
+      ],
+      "correctAnswer": "A",
+      "solution": "Put t = tan x: ∫ dt/(3t² + 2t + 3) = [1/(2√2)] tan⁻¹((3t + 1)/(2√2)) + c.",
+      "questionImageAsset": "diagrams/m7_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "∫₀^(400π) √(1 − cos 2x) dx is equal to:",
+      "options": [
+        "400√2",
+        "800√2",
+        "0",
+        "400/√2"
+      ],
+      "correctAnswer": "B",
+      "solution": "√2 ∫₀^(400π) |sin x| dx = 400√2 ∫₀^π sin x dx = 400√2 × 2 = 800√2.",
+      "questionImageAsset": "diagrams/m7_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The area of the region given by A = {(x, y) : x² ≤ y ≤ min{x + 2, 4 − 3x}} is:",
+      "options": [
+        "31/8",
+        "17/6",
+        "19/6",
+        "27/8"
+      ],
+      "correctAnswer": "B",
+      "solution": "Split at x = 1/2 (where x+2 = 4−3x). ∫₋₁^(1/2)(x+2−x²)dx + ∫_(1/2)¹(4−3x−x²)dx = 17/6.",
+      "questionImageAsset": "diagrams/m7_q75.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The general solution of the differential equation (x − y²)dx + y(5x + y²)dy = 0 is:",
+      "options": [
+        "(y² + x)⁴ = C|(y² + 2x)³|",
+        "(y² + 2x)⁴ = C|(y² + x)³|",
+        "|(y² + x)³| = C(2y² + x)⁴",
+        "|(y² + 2x)³| = C(2y² + x)⁴"
+      ],
+      "correctAnswer": "A",
+      "solution": "Substitute y² = t, then t = vx (homogeneous). Integrating yields (y² + x)⁴ = C|(y² + 2x)³|.",
+      "questionImageAsset": "diagrams/m7_q76.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The value of Σ_{n=0}^{100} i^(n!) equals (where i = √−1):",
+      "options": [
+        "−1",
+        "i",
+        "2i + 95",
+        "97 + i"
+      ],
+      "correctAnswer": "C",
+      "solution": "For n ≥ 4, 4 | n! so i^(n!) = 1 (97 terms). First four terms: i¹ + i¹ + i² + i⁶ = i + i − 1 − 1 = 2i − 2. Total = 2i + 95.",
+      "questionImageAsset": "diagrams/m7_q77.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let A = [[0, 0, −1], [0, −1, 0], [−1, 0, 0]]. The only correct statement about matrix A is:",
+      "options": [
+        "A² = I",
+        "A = (−1)I",
+        "A⁻¹ does not exist",
+        "A is a zero matrix"
+      ],
+      "correctAnswer": "A",
+      "solution": "Direct multiplication gives A² = I.",
+      "questionImageAsset": "diagrams/m7_q78.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If A = [[4, 2], [−1, 1]], then (A − 2I)(A − 3I) equals:",
+      "options": [
+        "A² + 6I",
+        "I",
+        "Zero matrix",
+        "6I"
+      ],
+      "correctAnswer": "C",
+      "solution": "Characteristic equation of A is λ² − 5λ + 6 = 0 ⇒ (A − 2I)(A − 3I) = O (Cayley–Hamilton).",
+      "questionImageAsset": "diagrams/m7_q79.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Points with position vectors a⃗ + b⃗ + c⃗, 4a⃗ + 3b⃗, 10a⃗ + 7b⃗ − 2c⃗ are:",
+      "options": [
+        "collinear",
+        "non-coplanar",
+        "non-collinear",
+        "form a triangle"
+      ],
+      "correctAnswer": "A",
+      "solution": "AB⃗ = 3a⃗ + 2b⃗ − c⃗ and AC⃗ = 9a⃗ + 6b⃗ − 3c⃗ = 3 AB⃗ ⇒ collinear.",
+      "questionImageAsset": "diagrams/m7_q80.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If k is the least distance between the curves y² = 6x and x² + y² − 16x + 60 = 0, then the value of [k] (greatest integer function) is ______.",
+      "options": [],
+      "correctAnswer": "4",
+      "solution": "Circle centre (8, 0), radius 2. Closest point on parabola is (5, ±√30). Distance from centre = √39 ⇒ k = √39 − 2 ≈ 4.24 ⇒ [k] = 4.",
+      "questionImageAsset": "diagrams/m7_q81.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If the area of the quadrilateral formed by the common tangents of the circle x² + y² = 25 and the ellipse x²/36 + y²/16 = 1 is A, then (3√11 A − 1) is ______.",
+      "options": [],
+      "correctAnswer": "999",
+      "solution": "Common tangent slope m² = 9/11 ⇒ intercepts ±√(500/11) and ±√(500/11)·(√11/3). A = 1000/(3√11) ⇒ 3√11 A − 1 = 999.",
+      "questionImageAsset": "diagrams/m7_q82.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If the area of the triangle formed by a latus rectum and the tangents at the endpoints of that latus rectum of x²/16 − y²/9 = 1 is A, then 80A is ______.",
+      "options": [],
+      "correctAnswer": "324",
+      "solution": "e = 5/4, LR = 2b²/a = 9/2, distance from focus to directrix intersection = 5 − 16/5 = 9/5. A = (1/2)(9/2)(9/5) = 81/20 ⇒ 80A = 324.",
+      "questionImageAsset": "diagrams/m7_q83.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Given a regular tetrahedron OABC with side length 1 unit. Let D and E be midpoints of AB and OC respectively. If the angle between DE⃗ and AC⃗ is (m/n)π (m, n coprime), then (m + n) is ______.",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "Place O = (0,0,0), A = (1,0,0), B = (1/2, √3/2, 0), C = (1/2, √3/6, √(2/3)). Midpoints: D = (3/4, √3/4, 0), E = (1/4, √3/12, √(2/3)/2). Then DE⃗ = (−1/2, −√3/6, √6/6), AC⃗ = (−1/2, √3/6, √6/3). |DE⃗| = 1/√2, |AC⃗| = 1, DE⃗·AC⃗ = 1/4 − 1/12 + 1/3 = 1/2. Thus cos θ = (1/2)/(1/√2) = 1/√2 ⇒ θ = π/4 = (1/4)π, so m + n = 1 + 4 = 5.",
+      "questionImageAsset": "diagrams/m7_q84.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "An unbiased coin is tossed indefinitely. Probability that the fourth head is obtained on the sixth toss is k/32. Then k is equal to ______.",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "3 heads in first 5 tosses and head on 6th: ⁵C₃ (1/2)⁶ = 10/64 = 5/32 ⇒ k = 5.",
+      "questionImageAsset": "diagrams/m7_q85.png",
+      "diagramAsset": null
+    }
+  ]
+}

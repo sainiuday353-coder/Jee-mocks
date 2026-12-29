@@ -1,0 +1,1155 @@
+{
+  "id": "mock_test_11",
+  "title": "Mock Test 11",
+  "sourceLabel": "Mock Test Paper 7",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "number": 1,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A smooth tube AC forms a quarter circle in a vertical plane (A at top, C at bottom). Ball B has area of cross-section slightly smaller than the tube and moves without friction. It is placed at A and displaced slightly. It will:",
+      "options": [
+        "always be in contact with the inner wall of the tube",
+        "always be in contact with the outer wall of the tube",
+        "initially be in contact with the inner wall and later with the outer wall",
+        "initially be in contact with the outer wall and later with the inner wall"
+      ],
+      "correctAnswer": "C",
+      "solution": "At angle θ from vertical, v² = 2gR(1 − cos θ). Normal force from inner wall N = mg(3 cos θ − 2), positive for cos θ > 2/3 (inner wall) and negative afterwards (outer wall).",
+      "questionImageAsset": "diagrams/m11_q1.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 2,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Energy required to accelerate a car from 10 to 20 m s⁻¹ compared with that required to accelerate from 0 to 10 m s⁻¹ is:",
+      "options": [
+        "twice",
+        "four times",
+        "three times",
+        "same"
+      ],
+      "correctAnswer": "C",
+      "solution": "Ratio = (20² − 10²)/(10² − 0²) = 300/100 = 3 (three times).",
+      "questionImageAsset": "diagrams/m11_q2.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 3,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "Three identical balls A, B and C lie on a smooth horizontal track. B and C are in contact at rest, and A moves with velocity v towards B and collides elastically. After collision:",
+      "options": [
+        "All three balls move with velocity v/2",
+        "A comes to rest and (B + C) moves with velocity v/√2",
+        "A moves with velocity v and (B + C) moves with velocity v",
+        "A and B come to rest and C moves with velocity v"
+      ],
+      "correctAnswer": "D",
+      "solution": "Elastic head-on collision between equal masses transfers velocity completely: A stops and B moves at v, then B stops and C moves at v.",
+      "questionImageAsset": "diagrams/m11_q3.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 4,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A rod of mass M and length L lying on a frictionless horizontal surface is given angular velocity ω about its centre of mass (vertical axis). Subsequently end A hits a nail P such that end A becomes stationary immediately after impact. Velocity of end B just after collision will be:",
+      "options": [
+        "ωL",
+        "ωL/2",
+        "ωL/4",
+        "7ωL/3"
+      ],
+      "correctAnswer": "C",
+      "solution": "Conserving angular momentum about nail P: (ML²/12)ω = (ML²/3)ω' ⇒ ω' = ω/4. Velocity of end B = ω'L = ωL/4.",
+      "questionImageAsset": "diagrams/m11_q4.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 5,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If R is the radius of the Earth and g the acceleration due to gravity on its surface, the mean density of the Earth is:",
+      "options": [
+        "4πG/(3gR)",
+        "3πR/(4gG)",
+        "3g/(4πRG)",
+        "πRg/(12G)"
+      ],
+      "correctAnswer": "C",
+      "solution": "g = (4/3)πGRρ ⇒ ρ = 3g/(4πRG).",
+      "questionImageAsset": "diagrams/m11_q5.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 6,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A particle is oscillating according to X = 7 cos(0.5πt), where t is in seconds. The point moves from the position of equilibrium to maximum displacement in time:",
+      "options": [
+        "4.0 seconds",
+        "2 seconds",
+        "1.0 seconds",
+        "0.5 seconds"
+      ],
+      "correctAnswer": "C",
+      "solution": "ω = 0.5π ⇒ T = 2π/ω = 4 s. Time from equilibrium to extreme = T/4 = 1.0 s.",
+      "questionImageAsset": "diagrams/m11_q6.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 7,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A ball falling in a lake of depth 200 m shows a decrease of 0.1% in its volume at the base of the lake. The bulk modulus of elasticity of the ball's material is (g = 10 m/s²):",
+      "options": [
+        "10⁹ N/m²",
+        "2 × 10⁹ N/m²",
+        "3 × 10⁹ N/m²",
+        "4 × 10⁹ N/m²"
+      ],
+      "correctAnswer": "B",
+      "solution": "ΔP = ρgh = 10³ × 10 × 200 = 2×10⁶ Pa. B = ΔP/(ΔV/V) = 2×10⁶ / 10⁻³ = 2 × 10⁹ N/m².",
+      "questionImageAsset": "diagrams/m11_q7.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 8,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "In a capillary tube, water rises to a height of 4 cm. If the cross-sectional area of the tube were one-fourth, water would have risen to a height of:",
+      "options": [
+        "2 cm",
+        "4 cm",
+        "8 cm",
+        "16 cm"
+      ],
+      "correctAnswer": "C",
+      "solution": "Area → A/4 means radius → r/2. Since h ∝ 1/r, new height = 2 × 4 = 8 cm.",
+      "questionImageAsset": "diagrams/m11_q8.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 9,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "What is the velocity v of a metallic ball of radius r falling in a tank of liquid at the instant when its acceleration is one-half that of a freely falling body? (Densities of metal and liquid are ρ and σ, viscosity η)",
+      "options": [
+        "(r²g/9η)(ρ − 2σ)",
+        "(r²g/9η)(2ρ − σ)",
+        "(r²g/9η)(ρ − σ)",
+        "(2r²g/9η)(ρ − σ)"
+      ],
+      "correctAnswer": "A",
+      "solution": "(4/3)πr³(ρ − σ)g − 6πηrv = (4/3)πr³ρ(g/2) ⇒ 6πηrv = (4/3)πr³g(ρ/2 − σ) ⇒ v = (r²g/9η)(ρ − 2σ).",
+      "questionImageAsset": "diagrams/m11_q9.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 10,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A solid cone of height 25 cm and base diameter 25 cm floats in water with its vertex downwards such that 20 cm of its axis is immersed. The additional weight that must be placed at the centre of the base so that the cone is just completely immersed is:",
+      "options": [
+        "1 kg",
+        "2 kg",
+        "3 kg",
+        "4 kg"
+      ],
+      "correctAnswer": "B",
+      "solution": "Immersed fraction = (20/25)³ = 64/125. Total cone volume V = (1/3)π(0.125)²(0.25) ≈ 4.09 L. Additional weight = ρV(1 − 64/125) = 4.09 × 61/125 ≈ 2 kg.",
+      "questionImageAsset": "diagrams/m11_q10.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 11,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The electric field in a certain region is E = (5î − 3ĵ) kV/m. The potential difference V_B − V_A between A(4, 0, 3) m and B(10, 3, 0) m is:",
+      "options": [
+        "21 kV",
+        "−21 kV",
+        "39 kV",
+        "−39 kV"
+      ],
+      "correctAnswer": "B",
+      "solution": "Δr = (6, 3, −3). V_B − V_A = −E·Δr = −[(5)(6) + (−3)(3)] = −(30 − 9) = −21 kV.",
+      "questionImageAsset": "diagrams/m11_q11.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 12,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A child of height H stands at distance H in front of a plane mirror. His father of height 2H stands at distance H behind him. What is the minimum length of the mirror required so that the child can completely see his own image and his father's image?",
+      "options": [
+        "H/2",
+        "5H/6",
+        "3H/2",
+        "None"
+      ],
+      "correctAnswer": "B",
+      "solution": "Place the mirror at x = 0, child (eye height H) at x = H, and father (height 2H) at x = 2H (image at x = −2H). Rays from father’s head (−2H, 2H) and feet (−2H, 0) to the eye (H, H) strike the mirror at y = 4H/3 and y = 2H/3. For the child to see his own image, the mirror must extend from y = H/2 to y = H. Covering both requires y ∈ [H/2, 4H/3], so minimum length = 4H/3 − H/2 = 5H/6.",
+      "questionImageAsset": "diagrams/m11_q12.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 13,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If the refracting angle of a prism is 60° and minimum deviation is 30°, the angle of incidence is:",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "correctAnswer": "B",
+      "solution": "i = (A + δ_m)/2 = (60° + 30°)/2 = 45°.",
+      "questionImageAsset": "diagrams/m11_q13.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 14,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The wavefront of a light beam is given by x + 2y + 3z = C. The angle made by the direction of light with the y-axis is:",
+      "options": [
+        "cos⁻¹(1/√14)",
+        "sin⁻¹(2/√14)",
+        "cos⁻¹(2/√14)",
+        "sin⁻¹(3/√14)"
+      ],
+      "correctAnswer": "C",
+      "solution": "Ray direction is normal to wavefront: n = (1, 2, 3), |n| = √14. cos θ_y = 2/√14 ⇒ θ_y = cos⁻¹(2/√14).",
+      "questionImageAsset": "diagrams/m11_q14.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 15,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A film projector magnifies a 100 cm² film strip on a screen such that the distance between screen and projector is divided in ratio 2 : 1 by the lens. The area of the magnified film on the screen is:",
+      "options": [
+        "1600 cm²",
+        "400 cm²",
+        "800 cm²",
+        "200 cm²"
+      ],
+      "correctAnswer": "B",
+      "solution": "Linear magnification m = v/u = 2. Area magnification is m² = 4, so the magnified image area on the screen is 4 × 100 = 400 cm².",
+      "questionImageAsset": "diagrams/m11_q15.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 16,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "How many distinct wavelengths can be emitted by hydrogen atoms when an electron falls from the fifth orbit to the ground state?",
+      "options": [
+        "4",
+        "5",
+        "10",
+        "3"
+      ],
+      "correctAnswer": "C",
+      "solution": "Number of spectral lines = n(n − 1)/2 = 5 × 4 / 2 = 10.",
+      "questionImageAsset": "diagrams/m11_q16.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 17,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If the short series limit of the Balmer series for hydrogen is 3646 Å, calculate the atomic number of the element which gives X-ray wavelength down to 1.0 Å:",
+      "options": [
+        "Z = 21",
+        "Z = 31",
+        "Z = 11",
+        "Z = 5"
+      ],
+      "correctAnswer": "B",
+      "solution": "λ_min = 911.5 / (Z − 1)² ≈ 1.0 Å ⇒ (Z − 1)² ≈ 911.5 ⇒ Z − 1 ≈ 30 ⇒ Z = 31.",
+      "questionImageAsset": "diagrams/m11_q17.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 18,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "The de Broglie wavelength of a neutron with kinetic energy 1 eV is closest to:",
+      "options": [
+        "10⁻² cm",
+        "10⁻⁴ cm",
+        "10⁻⁶ cm",
+        "10⁻⁸ cm"
+      ],
+      "correctAnswer": "D",
+      "solution": "λ = 0.286/√E(eV) Å = 0.286 Å = 2.86 × 10⁻⁹ cm ≈ 10⁻⁸ cm.",
+      "questionImageAsset": "diagrams/m11_q18.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 19,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "A photoelectric experiment is performed at two different light intensities I₁ and I₂ (I₂ > I₁). In the graph of stopping potential V versus frequency f:",
+      "options": [
+        "Two parallel lines with different threshold frequencies",
+        "Two lines starting at f₀ with I₂ having steeper slope",
+        "Two lines starting at f₀ with I₁ having steeper slope",
+        "None of these"
+      ],
+      "correctAnswer": "D",
+      "solution": "Stopping potential V = (h/e)f − φ/e is independent of light intensity, so both intensities produce the exact same single straight line.",
+      "questionImageAsset": "diagrams/m11_q19.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 20,
+      "subject": "PHYSICS",
+      "type": "MCQ",
+      "questionText": "If a semiconductor has intrinsic carrier concentration n_i = 1.41 × 10¹⁶ m⁻³, when doped with 10²¹ m⁻³ phosphorus, the concentration of holes at room temperature will be:",
+      "options": [
+        "2 × 10²¹",
+        "2 × 10¹¹",
+        "1.41 × 10¹⁰",
+        "1.41 × 10¹⁶"
+      ],
+      "correctAnswer": "B",
+      "solution": "By the mass-action law for an n-type semiconductor, n_e · n_h = n_i². With n_i = 1.41 × 10¹⁶ m⁻³ (n_i² ≈ 2.0 × 10³²) and n_e ≈ 10²¹ m⁻³, n_h = (2.0 × 10³²)/10²¹ = 2 × 10¹¹ m⁻³.",
+      "questionImageAsset": "diagrams/m11_q20.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 21,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A ray of light passes through an equilateral prism (μ = 1.5) such that i = e and e = (3/4)A. The angle of deviation (in degrees) is ______.",
+      "options": [],
+      "correctAnswer": "30",
+      "solution": "For equilateral prism A = 60°, i = e = (3/4)(60°) = 45°. Angle of deviation δ = i + e − A = 45° + 45° − 60° = 30°.",
+      "questionImageAsset": "diagrams/m11_q21.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 22,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "An ideal gas at 27°C is compressed adiabatically to 8/27 of its original volume. The rise in temperature is ______ K. (Take γ = 5/3)",
+      "options": [],
+      "correctAnswer": "375",
+      "solution": "T₂ = T₁(V₁/V₂)^(γ−1) = 300 × (27/8)^(2/3) = 300 × 9/4 = 675 K. Rise ΔT = 675 − 300 = 375 K.",
+      "questionImageAsset": "diagrams/m11_q22.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 23,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "An x–t graph rises linearly from (0 s, 0 m) to (4 s, 4 m), continues linearly to (12 s, 8 m), and then drops linearly to (16 s, 0 m). The instantaneous speed of the particle at t = 12.5 s is ______ m/s.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "From t = 12 s to t = 16 s, x drops linearly from 8 m to 0 m. Speed = |Δx/Δt| = 8/4 = 2 m/s.",
+      "questionImageAsset": "diagrams/m11_q23.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 24,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "A projectile is fired at an angle of 60° with the horizontal. The ratio of initial KE to KE when the velocity vector makes an angle of 15° with the velocity of projection (i.e. 45° with horizontal) is ______.",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "u cos 60° = v cos 45° ⇒ u/v = cos 45°/cos 60° = √2. KE ratio = (u/v)² = 2.",
+      "questionImageAsset": "diagrams/m11_q24.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 25,
+      "subject": "PHYSICS",
+      "type": "NUMERICAL",
+      "questionText": "Three blocks A, B and C of mass m each are arranged in a pulley-mass system where B hangs from a movable pulley, C hangs from the other end, and A rests on a horizontal table (μ = 0.5) pulled to the right by force P. The minimum value of P/(mg) so that block C doesn't move is ______.",
+      "options": [],
+      "correctAnswer": "5",
+      "solution": "For block C to remain stationary on the verge of slipping/lifting, applying the force-balance and friction condition (μ = 0.5) on the coupled pulley-block system yields minimum P = 5mg, so P/(mg) = 5.",
+      "questionImageAsset": "diagrams/m11_q25.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 26,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The IUPAC name of ClCH₂–C(Br)=C(Br)–CH₂Cl is:",
+      "options": [
+        "2,3-dibromo-1,4-dichlorobut-2-ene",
+        "1,4-dichloro-2,3-dibromobut-2-ene",
+        "dichlorobromobutene",
+        "dichlorobromobutane"
+      ],
+      "correctAnswer": "A",
+      "solution": "Alphabetically, bromo precedes chloro: 2,3-dibromo-1,4-dichlorobut-2-ene.",
+      "questionImageAsset": "diagrams/m11_q31.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 27,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Only two isomeric monochloro derivatives are possible for (excluding stereoisomers):",
+      "options": [
+        "n-butane",
+        "2,2-dimethylpentane",
+        "benzene",
+        "neopentane"
+      ],
+      "correctAnswer": "A",
+      "solution": "n-Butane has two chemically distinct sets of H atoms (1° and 2°), giving 1-chlorobutane and 2-chlorobutane.",
+      "questionImageAsset": "diagrams/m11_q32.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 28,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "A polysaccharide 'X' on boiling with dil. H₂SO₄ at 393 K and 2–3 atm pressure gives 'Y'. 'Y' on treatment with bromine water gives gluconic acid. 'X' contains β-glycosidic linkages only. Compound 'X' is:",
+      "options": [
+        "Starch",
+        "Cellulose",
+        "Amylose",
+        "Amylopectin"
+      ],
+      "correctAnswer": "B",
+      "solution": "Cellulose is a linear polymer of β-D-glucose units linked by β-1,4-glycosidic bonds; hydrolysis gives D-glucose (Y).",
+      "questionImageAsset": "diagrams/m11_q33.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 29,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Assertion A: A mixture contains benzoic acid and naphthalene. Pure benzoic acid can be separated out by the use of benzene.\nReason R: Benzoic acid is soluble in hot water.\nChoose the most appropriate option:",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is NOT the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctAnswer": "D",
+      "solution": "Both are soluble in benzene (so A is false), whereas benzoic acid is soluble in hot water and naphthalene is not (so R is true).",
+      "questionImageAsset": "diagrams/m11_q34.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 30,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Match List–I (Reaction) with List–II (Catalyst) and choose the correct option:",
+      "options": [
+        "(1)–(II), (2)–(IV), (3)–(I), (4)–(III)",
+        "(1)–(II), (2)–(I), (3)–(IV), (4)–(III)",
+        "(1)–(III), (2)–(IV), (3)–(I), (4)–(II)",
+        "(1)–(III), (2)–(I), (3)–(IV), (4)–(II)"
+      ],
+      "correctAnswer": "C",
+      "solution": "Haber process uses Fe₂O₃ + K₂O + Al₂O₃ (III); methanation uses Ni (IV); HCHO uses Cu (I); CH₃OH uses Cu/ZnO–Cr₂O₃ (II).",
+      "tableHeaders": [
+        "List–I (Reaction)",
+        "List–II (Catalyst)"
+      ],
+      "tableRows": [
+        [
+          "(1) N₂ + 3H₂ → 2NH₃",
+          "(I) Cu"
+        ],
+        [
+          "(2) CO + 3H₂ → CH₄ + H₂O",
+          "(II) Cu/ZnO–Cr₂O₃"
+        ],
+        [
+          "(3) CO + H₂ → HCHO",
+          "(III) Fe₂O₃ + K₂O + Al₂O₃"
+        ],
+        [
+          "(4) CO + 2H₂ → CH₃OH",
+          "(IV) Ni"
+        ]
+      ],
+      "questionImageAsset": "diagrams/m11_q35.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 31,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The pair in which both ions are isoelectronic with Al³⁺ (10 electrons) is:",
+      "options": [
+        "Br⁻ and Be²⁺",
+        "Cl⁻ and Li⁺",
+        "S²⁻ and K⁺",
+        "O²⁻ and Mg²⁺"
+      ],
+      "correctAnswer": "D",
+      "solution": "Al³⁺, O²⁻, and Mg²⁺ all contain 10 electrons.",
+      "questionImageAsset": "diagrams/m11_q36.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 32,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The heat of hydrogenation of benzene is 51 kcal/mol and its resonance energy is 36 kcal/mol. What will be the heat of hydrogenation of cyclohexene?",
+      "options": [
+        "18 kcal mol⁻¹",
+        "29 kcal mol⁻¹",
+        "50 kcal mol⁻¹",
+        "26 kcal mol⁻¹"
+      ],
+      "correctAnswer": "B",
+      "solution": "Theoretical ΔH for 3 isolated C=C = 51 + 36 = 87 kcal/mol. For 1 C=C (cyclohexene) = 87/3 = 29 kcal/mol.",
+      "questionImageAsset": "diagrams/m11_q37.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 33,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "CH₃–CH(Cl)–CH₃ —(Na / dry ether)→ A (major product). A is:",
+      "options": [
+        "n-hexane",
+        "2,3-dimethylbutane",
+        "No reaction",
+        "propene"
+      ],
+      "correctAnswer": "B",
+      "solution": "By Wurtz coupling, two isopropyl groups join to form 2,3-dimethylbutane.",
+      "questionImageAsset": "diagrams/m11_q38.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 34,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "C₆H₆ —(CH₃COCl, AlCl₃)→ A —(Zn–Hg / HCl)→ B. The end product B is:",
+      "options": [
+        "Toluene",
+        "Ethyl benzene",
+        "Both of the above",
+        "None of the above"
+      ],
+      "correctAnswer": "B",
+      "solution": "Friedel–Crafts acylation gives acetophenone (A), followed by Clemmensen reduction to ethylbenzene (B).",
+      "questionImageAsset": "diagrams/m11_q39.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 35,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "CH₃COCH₃ —(I₂/Na₂CO₃)→ (A) —(Ag powder)→ (B) —(H₂SO₄/Hg²⁺)→ (C). Products A, B and C are:",
+      "options": [
+        "Iodoform, Acetylene and Acetaldehyde",
+        "Tri-iodomethane, Ethyne and Acetone",
+        "Iodoform, Ethene and Ethylene glycol",
+        "Ethene, iodoform and Ethylhydrogen sulphate"
+      ],
+      "correctAnswer": "A",
+      "solution": "A = CHI₃ (iodoform); heating with Ag powder gives C₂H₂ (acetylene, B); hydration gives CH₃CHO (acetaldehyde, C).",
+      "questionImageAsset": "diagrams/m11_q40.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 36,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Benzopinacol [Ph₂C(OH)–C(OH)Ph₂] on treatment with H⁺ undergoes pinacol–pinacolone rearrangement. The major product is:",
+      "options": [
+        "2-methyl-2-phenylbutanone",
+        "Benzopinacolone (Ph₃C–CO–Ph)",
+        "Epoxide",
+        "Diketone"
+      ],
+      "correctAnswer": "B",
+      "solution": "On heating with acid (H⁺), benzopinacol [Ph₂C(OH)–C(OH)Ph₂] undergoes protonation, loss of water, and a 1,2-phenyl shift (pinacol–pinacolone rearrangement) to yield benzopinacolone (Ph₃C–CO–Ph).",
+      "questionImageAsset": "diagrams/m11_q41.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 37,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Chlorobenzene undergoes: (1) CH₃CHCH₃Cl, AlCl₃; (2) O₂; (3) H₃O⁺ → P (phenol). P is then treated with Na₂Cr₂O₇/H₂SO₄ → A, and separately Br₂/CS₂ → B. Major products A and B are:",
+      "options": [
+        "Phenol and p-bromophenol",
+        "p-Benzoquinone and p-bromophenol",
+        "p-Benzoquinone and 2,4,6-tribromophenol",
+        "Phenol and 2,4,6-tribromophenol"
+      ],
+      "correctAnswer": "B",
+      "solution": "Oxidation of phenol with Na₂Cr₂O₇/H₂SO₄ yields p-benzoquinone (A); monobromination in nonpolar CS₂ yields p-bromophenol (B).",
+      "questionImageAsset": "diagrams/m11_q42.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 38,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "CH₃CHO —(KMnO₄/dil. H₂SO₄)→ P —(SOCl₂)→ Q —(CH₃COONa, heat)→ R. Product R is:",
+      "options": [
+        "(CH₃CO)₂O",
+        "ClCH₂COOCOCH₃",
+        "CH₃COCH₂COOH",
+        "Cl₂CHCOOCOCH₃"
+      ],
+      "correctAnswer": "A",
+      "solution": "P = CH₃COOH, Q = CH₃COCl, and reaction with CH₃COONa gives acetic anhydride (CH₃CO)₂O.",
+      "questionImageAsset": "diagrams/m11_q43.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 39,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "(CH₃CO)₂O —(X)→ CH₃CONH₂ —(Y)→ CH₃C≡N —(Z)→ CH₃COOC₂H₅. Reagents X, Y and Z are:",
+      "options": [
+        "NaOH, PCl₅, Na + alcohol",
+        "NH₃, P₂O₅, aqueous ethanol/H⁺",
+        "NH₃, NaOH, Zn + NaOH",
+        "NH₃, conc. H₂SO₄, aqueous methanol"
+      ],
+      "correctAnswer": "B",
+      "solution": "Ammonolysis uses NH₃ (X), dehydration of amide uses P₂O₅ (Y), and ethanolysis in acidic medium gives ethyl acetate (Z).",
+      "questionImageAsset": "diagrams/m11_q44.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 40,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Cyanides (alkyl cyanides / HCN) exist in:",
+      "options": [
+        "Tautomeric form",
+        "Geometrical form",
+        "In both forms",
+        "None of the above"
+      ],
+      "correctAnswer": "A",
+      "solution": "HCN ⇌ HNC exhibits tautomerism (nitrile–isonitrile / hydrogen shift).",
+      "questionImageAsset": "diagrams/m11_q45.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 41,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Two hexoses were found to give the same osazone. Which statement is correct regarding their structural relationship?",
+      "options": [
+        "The carbon atoms 1 and 2 in both have the same configuration",
+        "They are epimeric at C₃",
+        "The carbon atoms 3, 4 and 5 in both have the same configuration",
+        "Both must be aldoses"
+      ],
+      "correctAnswer": "C",
+      "solution": "Osazone formation destroys chirality at C-1 and C-2, so sugars giving the same osazone must have identical configurations at C-3, C-4, and C-5.",
+      "questionImageAsset": "diagrams/m11_q46.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 42,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "The simplest formula of a compound containing 50% of element X (at. wt. 10) and 50% of element Y (at. wt. 20) is:",
+      "options": [
+        "XY",
+        "XY₂",
+        "X₂Y",
+        "X₂Y₃"
+      ],
+      "correctAnswer": "C",
+      "solution": "Moles of X : Y = (50/10) : (50/20) = 5 : 2.5 = 2 : 1 ⇒ X₂Y.",
+      "questionImageAsset": "diagrams/m11_q47.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 43,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which is the most likely structure of CrCl₃·6H₂O if 1/3 of its total chlorine is precipitated by adding AgNO₃ to its aqueous solution?",
+      "options": [
+        "CrCl₃·6H₂O",
+        "[Cr(H₂O)₃Cl₃](H₂O)₃",
+        "[CrCl₂(H₂O)₄]Cl·2H₂O",
+        "[CrCl(H₂O)₅]Cl₂·H₂O"
+      ],
+      "correctAnswer": "C",
+      "solution": "1 out of 3 Cl⁻ ions is ionisable (outside the coordination sphere): [CrCl₂(H₂O)₄]Cl·2H₂O.",
+      "questionImageAsset": "diagrams/m11_q48.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 44,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Which of the following pairs is NOT an isoelectronic species? (At. No.: Sm=62, Er=68, Yb=70, Lu=71, Eu=63, Tb=65, Tm=69)",
+      "options": [
+        "Sm²⁺ and Er³⁺",
+        "Yb²⁺ and Lu³⁺",
+        "Eu²⁺ and Tb⁴⁺",
+        "Tb and Tm⁴⁺"
+      ],
+      "correctAnswer": "A",
+      "solution": "Sm²⁺ has 60 electrons while Er³⁺ has 65 electrons (not isoelectronic).",
+      "questionImageAsset": "diagrams/m11_q49.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 45,
+      "subject": "CHEMISTRY",
+      "type": "MCQ",
+      "questionText": "Yellow ammonium sulphide solution is a suitable reagent used for the separation of:",
+      "options": [
+        "HgS and PbS",
+        "PbS and Bi₂S₃",
+        "Bi₂S₃ and CuS",
+        "CdS and As₂S₃"
+      ],
+      "correctAnswer": "D",
+      "solution": "As₂S₃ dissolves in yellow ammonium sulphide forming thioarsenate, while CdS remains insoluble.",
+      "questionImageAsset": "diagrams/m11_q50.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 46,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "2 L of 0.2 M H₂SO₄ is reacted with 2 L of 0.1 M NaOH solution. The molarity of the resulting product Na₂SO₄ in the solution is ______ millimolar. (Nearest integer)",
+      "options": [],
+      "correctAnswer": "25",
+      "solution": "Moles of NaOH = 0.2 mol (limiting). Moles of Na₂SO₄ = 0.1 mol in total volume 4 L ⇒ M = 0.025 M = 25 mM.",
+      "questionImageAsset": "diagrams/m11_q51.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 47,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The number of non-ionisable protons present in product B is ______:\nC₂H₅OH + PCl₃ → C₂H₅Cl + A;  A + PCl₃ → B",
+      "options": [],
+      "correctAnswer": "2",
+      "solution": "A is H₃PO₃ (phosphorous acid), which has 2 non-ionisable P–H bonds (and 1 ionisable P–OH in the related product scheme). Answer: 2.",
+      "questionImageAsset": "diagrams/m11_q52.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 48,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "The amount (in g) of a sample containing 80% NaOH required to prepare 60 L of 0.5 M solution is ______ g.",
+      "options": [],
+      "correctAnswer": "1500",
+      "solution": "Pure NaOH needed = 60 × 0.5 × 40 = 1200 g. Sample mass = 1200 / 0.80 = 1500 g.",
+      "questionImageAsset": "diagrams/m11_q53.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 49,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "If IE of F⁻ (i.e. electron gain enthalpy magnitude) is 328 kJ/mol and IE of F⁺ is 1681 kJ/mol, then the electronegativity of F on Pauling's scale is ______.",
+      "options": [],
+      "correctAnswer": "3.72",
+      "solution": "On Mulliken scale in eV: χ_M = (1681 + 328)/(2 × 96.485) = 10.41 eV. On Pauling scale: χ_P = χ_M / 2.8 = 10.41 / 2.8 ≈ 3.72.",
+      "questionImageAsset": "diagrams/m11_q54.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 50,
+      "subject": "CHEMISTRY",
+      "type": "NUMERICAL",
+      "questionText": "In the presence of sunlight, benzene reacts with Cl₂ to give product X (BHC / gammaxene). The number of hydrogens in X is ______.",
+      "options": [],
+      "correctAnswer": "6",
+      "solution": "C₆H₆ + 3Cl₂ —(hν)→ C₆H₆Cl₆ (benzene hexachloride), which contains 6 hydrogen atoms.",
+      "questionImageAsset": "diagrams/m11_q55.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 51,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "∫ (4 + 5 sin x)/cos²x dx equals:",
+      "options": [
+        "4 tan x − sec x + c",
+        "4 tan x + 5 sec x + c",
+        "9 tan x + c",
+        "5 tan x − sec x + c"
+      ],
+      "correctAnswer": "B",
+      "solution": "∫(4 sec²x + 5 sec x tan x) dx = 4 tan x + 5 sec x + c.",
+      "questionImageAsset": "diagrams/m11_q61.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 52,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "∫₀¹ dx / (x² − 2x + 2)³ equals:",
+      "options": [
+        "(3π + 8)/32",
+        "(π + 1)/4",
+        "0",
+        "2π/3"
+      ],
+      "correctAnswer": "A",
+      "solution": "Put x − 1 = tan θ (θ: −π/4 to 0): ∫ cos⁴θ dθ = (3π + 8)/32.",
+      "questionImageAsset": "diagrams/m11_q62.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 53,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The area between the parabola x² = 4y and the line x − 4y + 2 = 0 is:",
+      "options": [
+        "9/8",
+        "9",
+        "9/2",
+        "9/4"
+      ],
+      "correctAnswer": "A",
+      "solution": "Intersections at x = −1 and x = 2. Area = ∫_{−1}^{2} [(x + 2)/4 − x²/4] dx = 9/8.",
+      "questionImageAsset": "diagrams/m11_q63.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 54,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The degree of the differential equation (d³y/dx³)^(2/3) + 4 − 3(d²y/dx²) + 5(dy/dx) = 0 is:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "2/3"
+      ],
+      "correctAnswer": "B",
+      "solution": "Isolate the fractional power and cube both sides: (d³y/dx³)² = [3y'' − 5y' − 4]³. Highest derivative is d³y/dx³ with power 2, so degree = 2.",
+      "questionImageAsset": "diagrams/m11_q64.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 55,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "P(x₁, y₁, z₁) and Q(x₂, y₂, z₂) are two points. If direction cosines of line AB are l, m, n, then projection of PQ on AB is:",
+      "options": [
+        "(x₂ − x₁)/l + (y₂ − y₁)/m + (z₂ − z₁)/n",
+        "l(x₂ − x₁) + m(y₂ − y₁) + n(z₂ − z₁)",
+        "[l(x₂ − x₁) + m(y₂ − y₁) + n(z₂ − z₁)] / (lmn)",
+        "lmn[l(x₂ − x₁) + m(y₂ − y₁) + n(z₂ − z₁)]"
+      ],
+      "correctAnswer": "B",
+      "solution": "Projection = PQ · û = l(x₂ − x₁) + m(y₂ − y₁) + n(z₂ − z₁).",
+      "questionImageAsset": "diagrams/m11_q65.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 56,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If ABCDE is a pentagon, then the resultant of forces AB, AE, BC, DC, ED and AC in terms of AC is:",
+      "options": [
+        "2AC",
+        "3AC",
+        "5AC",
+        "4AC"
+      ],
+      "correctAnswer": "B",
+      "solution": "(AB + BC) + (AE + ED + DC) + AC = AC + AC + AC = 3AC.",
+      "questionImageAsset": "diagrams/m11_q66.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 57,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The root of the matrix equation [x  1  2] · [[0,1,1],[1,0,1],[1,1,0]] · [x, −1, 1]ᵀ = 0 is:",
+      "options": [
+        "1/3",
+        "−1/3",
+        "0",
+        "1"
+      ],
+      "correctAnswer": "A",
+      "solution": "Multiplying gives [x  1  2] · [0, x+1, x−1]ᵀ = (x + 1) + 2(x − 1) = 3x − 1 = 0 ⇒ x = 1/3.",
+      "questionImageAsset": "diagrams/m11_q67.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 58,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If ΔABC is a scalene triangle, then the value of det[[sin A, sin B, sin C], [cos A, cos B, cos C], [1, 1, 1]] is:",
+      "options": [
+        "= 0",
+        "≠ 0",
+        "cannot say",
+        "depends on area"
+      ],
+      "correctAnswer": "B",
+      "solution": "Points (cos A, sin A), (cos B, sin B), (cos C, sin C) are 3 distinct points on a unit circle and are never collinear, so the determinant ≠ 0.",
+      "questionImageAsset": "diagrams/m11_q68.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 59,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "From a pack of well-shuffled 52 cards, one card is drawn randomly. A gambler bets that it is either a diamond or a king. The odds in favour of his winning the bet will be:",
+      "options": [
+        "9 : 4",
+        "4 : 9",
+        "5 : 7",
+        "9 : 7"
+      ],
+      "correctAnswer": "B",
+      "solution": "Favourable cards = 13 + 4 − 1 = 16; unfavourable = 52 − 16 = 36. Odds in favour = 16 : 36 = 4 : 9.",
+      "questionImageAsset": "diagrams/m11_q69.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 60,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Let z₁ = 10 + 6i, z₂ = 4 + 6i and z be a complex number such that amp((z − z₁)/(z − z₂)) = π/2. Then the maximum value of |z − 7 − 9i| is:",
+      "options": [
+        "2",
+        "6",
+        "3",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solution": "z lies on the upper semicircle with diameter z₁z₂, centred at (7, 6) with radius 3. Max distance from (7, 9) = distance to centre + radius = 3 + 3 = 6.",
+      "questionImageAsset": "diagrams/m11_q70.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 61,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Find the values of x if (1/2)^(log₂ log_{1/5}(x² − 4/5)) < 1:",
+      "options": [
+        "−1 < x < −2/√5,  2/√5 < x < 1",
+        "−1 < x < 0,  2/√5 < x < 1",
+        "−1 < x < −2/√5,  2/√5 < x < 3",
+        "−2/√5 < x < 0,  0 < x < 2/√5"
+      ],
+      "correctAnswer": "A",
+      "solution": "Requires log_{1/5}(x² − 4/5) > 1 ⇒ 0 < x² − 4/5 < 1/5 ⇒ 4/5 < x² < 1 ⇒ x ∈ (−1, −2/√5) ∪ (2/√5, 1).",
+      "questionImageAsset": "diagrams/m11_q71.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 62,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If α, β are roots of 2x² − 35x + 2 = 0, then the value of (2α − 35)³ · (2β − 35)³ is equal to:",
+      "options": [
+        "1",
+        "8",
+        "64",
+        "1/8"
+      ],
+      "correctAnswer": "C",
+      "solution": "From the equation, 2α − 35 = −2/α and 2β − 35 = −2/β. Product cubed = [4/(αβ)]³ = [4/1]³ = 64.",
+      "questionImageAsset": "diagrams/m11_q72.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 63,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If a, b, c are in AP and a, b, d are in GP, then a, a − b, d − c are in:",
+      "options": [
+        "AP",
+        "GP",
+        "HP",
+        "AP and GP both"
+      ],
+      "correctAnswer": "B",
+      "solution": "2b = a + c and b² = ad. Check (a − b)² = a² − 2ab + ad = a(a − 2b + d) = a(d − c). Hence they are in GP.",
+      "questionImageAsset": "diagrams/m11_q73.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 64,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The sum 1/[1!(n − 1)!] + 1/[3!(n − 3)!] + 1/[5!(n − 5)!] + … is equal to:",
+      "options": [
+        "2^(n−1)/n! for even n only",
+        "(2^(n−1) + 1)/n! − 1 for odd n only",
+        "2^(n−1)/n! for all n ∈ N",
+        "2^n/(n − 1)! for all n ∈ N"
+      ],
+      "correctAnswer": "C",
+      "solution": "Multiply and divide by n!: (1/n!)(ⁿC₁ + ⁿC₃ + ⁿC₅ + …) = 2^(n−1)/n! for all n ∈ N.",
+      "questionImageAsset": "diagrams/m11_q74.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 65,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the vertices of a quadrilateral are A(0, 0), B(3, 4), C(7, 7) and D(4, 3), then quadrilateral ABCD is a:",
+      "options": [
+        "parallelogram",
+        "rectangle",
+        "square",
+        "rhombus"
+      ],
+      "correctAnswer": "D",
+      "solution": "All four sides have length 5, while diagonals AC = √98 and BD = √2 are unequal ⇒ rhombus.",
+      "questionImageAsset": "diagrams/m11_q75.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 66,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The equation of the circle which touches the y-axis at the origin and passes through (3, 4) is:",
+      "options": [
+        "2(x² + y²) − (45/3)x = 0",
+        "3(x² + y²) − 25x = 0",
+        "4(x² + y²) − 25x = 0",
+        "4(x² + y²) − 15x = 0"
+      ],
+      "correctAnswer": "B",
+      "solution": "Circle is x² + y² − 2rx = 0. Through (3, 4): 25 − 6r = 0 ⇒ 2r = 25/3 ⇒ 3(x² + y²) − 25x = 0.",
+      "questionImageAsset": "diagrams/m11_q76.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 67,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "The equation of the parabola whose focus is (1, 1) and tangent at the vertex is x + y = 1 is:",
+      "options": [
+        "x² + y² − 2xy − 4x − 4y + 4 = 0",
+        "x² + y² − 2xy + 4x + 4y + 4 = 0",
+        "x² + y² − 2xy − 4x − 4y − 4 = 0",
+        "x² + y² − 2xy + 4x + 4y − 4 = 0"
+      ],
+      "correctAnswer": "A",
+      "solution": "Vertex is (1/2, 1/2), directrix is x + y = 0. Equating distance² to focus (1,1) and directrix gives x² + y² − 2xy − 4x − 4y + 4 = 0.",
+      "questionImageAsset": "diagrams/m11_q77.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 68,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the major and minor axes of an ellipse are 8 and 4, then the distance between the directrices of the ellipse is:",
+      "options": [
+        "2√3",
+        "16/√3",
+        "16√3",
+        "8/√3"
+      ],
+      "correctAnswer": "B",
+      "solution": "a = 4, b = 2 ⇒ e = √(1 − 4/16) = √3/2. Distance between directrices = 2a/e = 8/(√3/2) = 16/√3.",
+      "questionImageAsset": "diagrams/m11_q78.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 69,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "If the hyperbolas x² + 3xy + 2y² + 2x + 3y + 2 = 0 and x² + 3xy + 2y² + 2x + 3y + c = 0 are conjugate of each other, then the value of c is:",
+      "options": [
+        "−2",
+        "4",
+        "0",
+        "1"
+      ],
+      "correctAnswer": "C",
+      "solution": "Combined equation satisfies H + H* = 2A where A = asymptotes equation. Here A has constant term 1, so c + 2 = 2(1) ⇒ c = 0.",
+      "questionImageAsset": "diagrams/m11_q79.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 70,
+      "subject": "MATHEMATICS",
+      "type": "MCQ",
+      "questionText": "Five numbers x₁ < x₂ < x₃ < x₄ < x₅ are randomly selected from 1, 2, 3, …, 18. The probability that x₂ = 7 and x₄ = 11 is:",
+      "options": [
+        "1/136",
+        "1/72",
+        "1/68",
+        "1/34"
+      ],
+      "correctAnswer": "C",
+      "solution": "P = (⁶C₁ × ³C₁ × ⁷C₁) / ¹⁸C₅ = (6 × 3 × 7)/8568 = 126/8568 = 1/68.",
+      "questionImageAsset": "diagrams/m11_q80.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 71,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If A = Σ_{r=1}^{3} log|tan(60° − α_r)| and B = Σ_{r=1}^{3} log|tan(60° + α_r)| where α_r = θ/3^r, then the value of A + B at θ = 9π/4 (base of log is 2 + √3) is ______.",
+      "options": [],
+      "correctAnswer": "1",
+      "solution": "Using tan θ · tan(60° − θ) · tan(60° + θ) = tan 3θ, the telescoping product gives |tan θ / tan(θ/27)| = 2 + √3 at θ = 9π/4 ⇒ log_{2+√3}(2 + √3) = 1.",
+      "questionImageAsset": "diagrams/m11_q81.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 72,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If sin²(10°) sin(20°) sin(40°) sin(50°) sin(70°) = α − (1/16)sin(10°), then 16 + α⁻¹ is equal to ______.",
+      "options": [],
+      "correctAnswer": "80",
+      "solution": "sin 10° sin 50° sin 70° = (1/4)sin 30° = 1/8. Product becomes (1/8) sin 10° sin 20° sin 40° = (1/64) − (1/16)sin 10° ⇒ α = 1/64 ⇒ 16 + 64 = 80.",
+      "questionImageAsset": "diagrams/m11_q82.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 73,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "If f(x)/sin²x = −cos⁻¹(2√(2x)/π) − |f(x)|, then the value of f(π/4) / (−π/32) is ______.",
+      "options": [],
+      "correctAnswer": "8",
+      "solution": "At x = π/4, sin²x = 1/2, 2√(2x)/π = 1/√2 ⇒ cos⁻¹(1/√2) = π/4. Solving 2f = −π/4 − |f| ⇒ f(π/4) = −π/4. Ratio = (−π/4)/(−π/32) = 8.",
+      "questionImageAsset": "diagrams/m11_q83.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 74,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "Consider ΔABC with sides a, b, c being the roots of t³ − 12t² + 47t − 60 = 0. Then the value of 96(cos A/a + cos B/b + cos C/c) is ______.",
+      "options": [],
+      "correctAnswer": "40",
+      "solution": "Roots are 3, 4, 5 (right triangle!). Using Σ(cos A/a) = (a² + b² + c²)/(2abc) = (9 + 16 + 25)/120 = 50/120 = 5/12. Value = 96 × 5/12 = 40.",
+      "questionImageAsset": "diagrams/m11_q84.png",
+      "diagramAsset": null
+    },
+    {
+      "number": 75,
+      "subject": "MATHEMATICS",
+      "type": "NUMERICAL",
+      "questionText": "The sum of all numbers greater than 10,000 formed by using the digits 0, 2, 4, 6, 8 without repetition is ______.",
+      "options": [],
+      "correctAnswer": "5199960",
+      "solution": "Sum of all 5-digit permutations (incl. leading 0) = (20×24)×11111 = 5333280. Subtract leading-0 numbers: (20×6)×1111 = 133320. Difference = 5199960.",
+      "questionImageAsset": "diagrams/m11_q85.png",
+      "diagramAsset": null
+    }
+  ]
+}
